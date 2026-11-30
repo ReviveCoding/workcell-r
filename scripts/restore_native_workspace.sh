@@ -151,7 +151,12 @@ try:
         uri = within(bundle, item['file']).as_uri()
         lines.append(uri + ('#' + item['md5'] if item.get('md5') else ''))
     explicit.write_text('\n'.join(lines) + '\n')
-    manager = within(bundle, manifest['micromamba'])
+    manager = destination / 'bin' / 'micromamba'
+    manager.parent.mkdir()
+    shutil.copy2(within(bundle, manifest['micromamba']), manager)
+    if digest(manager) != manifest['files'][manifest['micromamba']]['sha256']:
+        raise RuntimeError('Copied package manager differs from the verified bundle.')
+    manager.chmod(0o755)
     clean = os.environ.copy()
     for name in ('LD_LIBRARY_PATH', 'LD_PRELOAD', 'PYTHONPATH'):
         clean.pop(name, None)
@@ -174,6 +179,7 @@ try:
     shutil.copy2(within(bundle, manifest['runtime_binary']), binary)
     if digest(binary) != manifest['files'][manifest['runtime_binary']]['sha256']:
         raise RuntimeError('Copied executable differs from the bundle.')
+    binary.chmod(0o755)
     ldd = run_logged('relocated_ldd', ['ldd', str(binary)], clean)
     resolved = re.findall(r'=>\s+(/\S+)', ldd)
     allowed_system = ('/lib/', '/lib64/', '/usr/lib/', '/usr/lib64/')

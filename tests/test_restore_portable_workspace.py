@@ -216,10 +216,12 @@ def test_research_mirror_preserves_every_ref_without_a_push_remote(tmp_path, dif
     result = restore.restore_research(log, git, bundle, destination)
     assert result["checkout"] == checkpoint
     assert result["remotes"] == []
-    assert set(result["preserved_refs"]) == {
+    assert set(result["canonical_refs"]) == {
         "refs/heads/main", "refs/heads/" + restore.RESEARCH_BRANCH,
         "refs/heads/experiment/retained", "refs/tags/retained-tag", "refs/remotes/historical/main",
     }
+    assert result["auxiliary_heads"]["HEAD"]["archive_ref"] == "refs/archive/bundle-heads/HEAD"
+    assert result["preserved_refs"]["refs/archive/bundle-heads/HEAD"] == command("rev-parse", "HEAD")
     assert (destination / "research/tracked.txt").read_text() == "checkpoint"
     assert not any("push" in row["argv"] or "gc" in row["argv"] for row in log.commands)
     for key, expected in (("core.autocrlf", "false"), ("core.longpaths", "true")):
@@ -249,3 +251,50 @@ def test_scoped_git_trusts_only_the_named_repository(tmp_path):
     assert denied.returncode == 128 and "dubious ownership" in denied.stderr
     assert (config.read_bytes(), config.stat().st_mtime_ns) == before
     assert "safe.directory=*" not in trusted
+
+
+@pytest.mark.parametrize("bundle_from_detached", [False, True])
+def test_bundle_auxiliary_heads_preserve_detached_orphan_commit(tmp_path, bundle_from_detached):
+    git = Path(shutil.which("git"))
+    source, detached = tmp_path / "source", tmp_path / "detached"
+    source.mkdir()
+    env = restore.clean_environment(tmp_path, Path(sys.executable), git)
+
+    def command(directory, *args):
+        return subprocess.check_output([*restore.scoped_git(git, source, detached),
+            "-c", "user.name=Restore Fixture", "-c", "user.email=restore-fixture@example.invalid",
+            "-C", directory, *map(str, args)], env=env, text=True, stderr=subprocess.PIPE).strip()
+
+    command(source, "init", "--initial-branch=main")
+    (source / "base.txt").write_text("canonical source")
+    command(source, "add", "base.txt")
+    command(source, "commit", "-m", "canonical fixture")
+    command(source, "branch", restore.RESEARCH_BRANCH)
+    command(source, "worktree", "add", "--detach", detached, "HEAD")
+    command(detached, "switch", "--orphan", "orphan-evidence")
+    (detached / "evidence.txt").write_text("detached evidence only")
+    command(detached, "add", "evidence.txt")
+    command(detached, "commit", "-m", "detached orphan fixture")
+    orphan = command(detached, "rev-parse", "HEAD")
+    command(detached, "switch", "--detach", "HEAD")
+    command(source, "branch", "-D", "orphan-evidence")
+    assert orphan not in command(source, "rev-list", "--branches", "--tags", "--remotes").splitlines()
+    bundle = tmp_path / "all.bundle"
+    command(detached if bundle_from_detached else source, "bundle", "create", bundle, "--all")
+    before = restore.sha256(bundle)
+    destination = tmp_path / "restored"
+    destination.mkdir()
+    env["GIT_TEST_ASSUME_DIFFERENT_OWNER"] = "1"
+    result = restore.restore_research(restore.CommandLog(destination, env), git, bundle, destination)
+    auxiliary_name = "HEAD" if bundle_from_detached else "worktrees/detached/HEAD"
+    archived = result["auxiliary_heads"][auxiliary_name]
+    assert archived["object_id"] == orphan
+    assert result["preserved_refs"][archived["archive_ref"]] == orphan
+    assert len(result["canonical_refs"]) == 2
+    assert len(result["auxiliary_heads"]) == 2
+    assert result["advertised_heads"] == len(result["preserved_refs"]) == 4
+    mirror = destination / "research.git"
+    content = subprocess.check_output([*restore.scoped_git(git, mirror), "-C", mirror,
+        "show", archived["archive_ref"] + ":evidence.txt"], env=env, text=True)
+    assert content == "detached evidence only"
+    assert restore.sha256(bundle) == before

@@ -302,22 +302,36 @@ class CommandLog:
         return result.stdout.strip()
 
 
-def parse_refs(output: str) -> dict[str, str]:
+def parse_refs(output: str, *, auxiliary: bool = False) -> dict[str, str]:
     refs = {}
     for line in output.splitlines():
         object_id, name = line.split(maxsplit=1)
-        if name == "HEAD":
-            continue
-        if name in refs or not name.startswith("refs/") or not re.fullmatch(r"(?:[0-9a-f]{40}|[0-9a-f]{64})", object_id):
+        auxiliary_name = name in {"HEAD", "main-worktree/HEAD"} or re.fullmatch(r"worktrees/[^/]+/HEAD", name)
+        if (name in refs or not (name.startswith("refs/") or auxiliary and auxiliary_name)
+                or not re.fullmatch(r"(?:[0-9a-f]{40}|[0-9a-f]{64})", object_id)):
             raise RestoreError("Unexpected bundle reference inventory")
         refs[name] = object_id
     return refs
 
 
+def archive_head_name(name: str) -> str:
+    # Encode every non-alphanumeric separator inside a component, including
+    # dots and percent signs, so the mapping is reversible and ref-name safe.
+    allowed = b"ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789_-"
+    encoded = ["".join(chr(byte) if byte in allowed else f"%{byte:02X}"
+                       for byte in component.encode("utf-8")) for component in name.split("/")]
+    return "refs/archive/bundle-heads/" + "/".join(encoded)
+
+
 def restore_research(log: CommandLog, git: Path, bundle: Path, destination: Path) -> dict:
     mirror, worktree = destination / "research.git", destination / "research"
     trusted = scoped_git(git, mirror, worktree)
-    expected = parse_refs(log.run("research-bundle-refs", [*trusted, "bundle", "list-heads", bundle]))
+    advertised = parse_refs(log.run("research-bundle-refs", [*trusted, "bundle", "list-heads", bundle]), auxiliary=True)
+    expected = {name: oid for name, oid in advertised.items() if name.startswith("refs/")}
+    auxiliary_heads = {name: {"object_id": oid, "archive_ref": archive_head_name(name)}
+                       for name, oid in advertised.items() if not name.startswith("refs/")}
+    if any(record["archive_ref"] in expected for record in auxiliary_heads.values()):
+        raise RestoreError("Bundle auxiliary-head archive namespace collides with an existing reference")
     branch = "refs/heads/" + RESEARCH_BRANCH
     if branch not in expected:
         raise RestoreError(f"Research bundle lacks {branch}")
@@ -329,15 +343,28 @@ def restore_research(log: CommandLog, git: Path, bundle: Path, destination: Path
     before = parse_refs(log.run("research-refs-before", refs_command))
     if before != expected:
         raise RestoreError("Research mirror did not retain the complete bundle reference inventory")
+    for number, record in enumerate(auxiliary_heads.values(), 1):
+        oid = record["object_id"]
+        kind = log.run(f"research-head-object-{number}", [*trusted, "-C", mirror, "cat-file", "-t", oid])
+        if kind != "commit":
+            raise RestoreError("An advertised auxiliary HEAD does not name a commit")
+        log.run(f"research-archive-head-{number}", [*trusted, "-C", mirror, "update-ref", "--no-deref",
+                                                   record["archive_ref"], oid, "0" * len(oid)])
+    retained = expected | {record["archive_ref"]: record["object_id"] for record in auxiliary_heads.values()}
+    pinned = parse_refs(log.run("research-refs-pinned", refs_command))
+    if pinned != retained:
+        raise RestoreError("An advertised bundle HEAD was not preserved as a durable reference")
     # Removing configuration preserves all mirrored refs, including historical
     # remote-tracking refs. No pruning, fetch, push, or garbage collection runs.
     log.run("research-remove-remote", [*trusted, "-C", mirror, "config", "--local", "--remove-section", "remote.origin"])
     log.run("research-worktree", [*trusted, "-C", mirror, "worktree", "add", "--detach", worktree, branch])
     after = parse_refs(log.run("research-refs-after", refs_command))
-    if after != before or log.run("research-remotes", [*trusted, "-C", mirror, "remote"]):
+    if after != retained or log.run("research-remotes", [*trusted, "-C", mirror, "remote"]):
         raise RestoreError("Research references or remote configuration changed unexpectedly")
     return {"mirror": str(mirror), "worktree": str(worktree), "checkout": expected[branch],
-            "preserved_refs": after, "remotes": [], "detached_worktree": True}
+            "canonical_refs": expected, "auxiliary_heads": auxiliary_heads,
+            "advertised_heads": len(advertised), "preserved_refs": after,
+            "remotes": [], "detached_worktree": True}
 
 
 def read_pins(path: Path, *, hashes: bool = False) -> dict[str, str]:
@@ -422,7 +449,7 @@ def restore(args: argparse.Namespace, verified: dict) -> dict:
         repo = destination / "repo"
         trusted = scoped_git(git, repo)
         receipt["git_version"] = log.run("git-version", [*trusted, "--version"])
-        refs = parse_refs(log.run("source-bundle-refs", [*trusted, "bundle", "list-heads", source]))
+        refs = parse_refs(log.run("source-bundle-refs", [*trusted, "bundle", "list-heads", source]), auxiliary=True)
         if "refs/heads/main" not in refs:
             raise RestoreError("Source bundle lacks main")
         log.run("source-clone", [*trusted, "-c", "core.autocrlf=false", "-c", "core.longpaths=true",
