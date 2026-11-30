@@ -190,12 +190,49 @@ def copy_runtime(verified: dict, relative: str, destination: Path) -> dict:
             "all_copied_hashes_match_manifest": True, "elapsed_seconds": time.monotonic() - started}
 
 
-def write_launcher(destination: Path, *, external_git: Path | None = None) -> Path:
+def scoped_git(git: Path, *repositories: Path) -> list[str | Path]:
+    """Trust only the named restored repositories for this Git invocation."""
+    command: list[str | Path] = [git, "-c", "safe.directory="]
+    for repository in repositories:
+        command.extend(["-c", "safe.directory=" + repository.resolve().as_posix()])
+    return command
+
+
+def write_launcher(destination: Path, *, external_git: Path | None = None, research: bool = False) -> Path:
     git_directory = ("Join-Path $workcellWorkspace 'runtime\\windows-git\\cmd'" if external_git is None
                      else "'" + str(external_git.parent).replace("'", "''") + "'")
     content = "\n".join([
         "$ErrorActionPreference = 'Stop'",
         "$workcellWorkspace = $PSScriptRoot",
+        "$workcellConfigCount = 0",
+        "if (-not [string]::IsNullOrEmpty($env:GIT_CONFIG_COUNT)) {",
+        "    if (-not [int]::TryParse($env:GIT_CONFIG_COUNT, [ref]$workcellConfigCount) -or $workcellConfigCount -lt 0 -or $workcellConfigCount -gt 10000) {",
+        "        throw 'Existing GIT_CONFIG_COUNT is invalid; no Git configuration was changed.'",
+        "    }",
+        "}",
+        "$workcellPairs = @()",
+        "for ($workcellIndex = 0; $workcellIndex -lt $workcellConfigCount; $workcellIndex++) {",
+        "    $workcellKey = [Environment]::GetEnvironmentVariable(\"GIT_CONFIG_KEY_$workcellIndex\", 'Process')",
+        "    $workcellValue = [Environment]::GetEnvironmentVariable(\"GIT_CONFIG_VALUE_$workcellIndex\", 'Process')",
+        "    if ([string]::IsNullOrEmpty($workcellKey) -or $null -eq $workcellValue) {",
+        "        throw 'Existing Git process configuration is incomplete; no entries were overwritten.'",
+        "    }",
+        "    $workcellPairs += ,@($workcellKey, $workcellValue)",
+        "}",
+        "$workcellRepositories = @('repo'" + (", 'research.git', 'research'" if research else "") + ")",
+        "foreach ($workcellRelative in $workcellRepositories) {",
+        "    $workcellRepository = [IO.Path]::GetFullPath((Join-Path $workcellWorkspace $workcellRelative)).Replace('\\', '/')",
+        "    $workcellPresent = $false",
+        "    foreach ($workcellPair in $workcellPairs) {",
+        "        if ($workcellPair[0] -eq 'safe.directory' -and $workcellPair[1] -eq $workcellRepository) { $workcellPresent = $true }",
+        "    }",
+        "    if (-not $workcellPresent) { $workcellPairs += ,@('safe.directory', $workcellRepository) }",
+        "}",
+        "for ($workcellIndex = $workcellConfigCount; $workcellIndex -lt $workcellPairs.Count; $workcellIndex++) {",
+        "    [Environment]::SetEnvironmentVariable(\"GIT_CONFIG_KEY_$workcellIndex\", $workcellPairs[$workcellIndex][0], 'Process')",
+        "    [Environment]::SetEnvironmentVariable(\"GIT_CONFIG_VALUE_$workcellIndex\", $workcellPairs[$workcellIndex][1], 'Process')",
+        "}",
+        "[Environment]::SetEnvironmentVariable('GIT_CONFIG_COUNT', [string]$workcellPairs.Count, 'Process')",
         "$workcellScripts = Join-Path $workcellWorkspace 'repo\\.venv\\Scripts'",
         "$workcellGit = " + git_directory,
         "$env:Path = \"$workcellScripts;$workcellGit;$env:Path\"",
@@ -278,25 +315,26 @@ def parse_refs(output: str) -> dict[str, str]:
 
 
 def restore_research(log: CommandLog, git: Path, bundle: Path, destination: Path) -> dict:
-    expected = parse_refs(log.run("research-bundle-refs", [git, "bundle", "list-heads", bundle]))
+    mirror, worktree = destination / "research.git", destination / "research"
+    trusted = scoped_git(git, mirror, worktree)
+    expected = parse_refs(log.run("research-bundle-refs", [*trusted, "bundle", "list-heads", bundle]))
     branch = "refs/heads/" + RESEARCH_BRANCH
     if branch not in expected:
         raise RestoreError(f"Research bundle lacks {branch}")
-    mirror, worktree = destination / "research.git", destination / "research"
-    log.run("research-mirror", [git, "-c", "core.autocrlf=false", "-c", "core.longpaths=true",
+    log.run("research-mirror", [*trusted, "-c", "core.autocrlf=false", "-c", "core.longpaths=true",
                                "clone", "--mirror", "--", bundle, mirror])
-    log.run("research-line-endings", [git, "-C", mirror, "config", "--local", "core.autocrlf", "false"])
-    log.run("research-long-paths", [git, "-C", mirror, "config", "--local", "core.longpaths", "true"])
-    refs_command = [git, "-C", mirror, "for-each-ref", "--format=%(objectname) %(refname)"]
+    log.run("research-line-endings", [*trusted, "-C", mirror, "config", "--local", "core.autocrlf", "false"])
+    log.run("research-long-paths", [*trusted, "-C", mirror, "config", "--local", "core.longpaths", "true"])
+    refs_command = [*trusted, "-C", mirror, "for-each-ref", "--format=%(objectname) %(refname)"]
     before = parse_refs(log.run("research-refs-before", refs_command))
     if before != expected:
         raise RestoreError("Research mirror did not retain the complete bundle reference inventory")
     # Removing configuration preserves all mirrored refs, including historical
     # remote-tracking refs. No pruning, fetch, push, or garbage collection runs.
-    log.run("research-remove-remote", [git, "-C", mirror, "config", "--local", "--remove-section", "remote.origin"])
-    log.run("research-worktree", [git, "-C", mirror, "worktree", "add", "--detach", worktree, branch])
+    log.run("research-remove-remote", [*trusted, "-C", mirror, "config", "--local", "--remove-section", "remote.origin"])
+    log.run("research-worktree", [*trusted, "-C", mirror, "worktree", "add", "--detach", worktree, branch])
     after = parse_refs(log.run("research-refs-after", refs_command))
-    if after != before or log.run("research-remotes", [git, "-C", mirror, "remote"]):
+    if after != before or log.run("research-remotes", [*trusted, "-C", mirror, "remote"]):
         raise RestoreError("Research references or remote configuration changed unexpectedly")
     return {"mirror": str(mirror), "worktree": str(worktree), "checkout": expected[branch],
             "preserved_refs": after, "remotes": [], "detached_worktree": True}
@@ -381,17 +419,18 @@ def restore(args: argparse.Namespace, verified: dict) -> dict:
         if not args.python and not all(Path(path).resolve().is_relative_to(destination) for path in
                                        [runtime["executable"], runtime["base_prefix"], *runtime["sys_path"]] if path):
             raise RestoreError("Copied Python still depends on a path outside the restored workspace")
-        receipt["git_version"] = log.run("git-version", [git, "--version"])
-        refs = parse_refs(log.run("source-bundle-refs", [git, "bundle", "list-heads", source]))
+        repo = destination / "repo"
+        trusted = scoped_git(git, repo)
+        receipt["git_version"] = log.run("git-version", [*trusted, "--version"])
+        refs = parse_refs(log.run("source-bundle-refs", [*trusted, "bundle", "list-heads", source]))
         if "refs/heads/main" not in refs:
             raise RestoreError("Source bundle lacks main")
-        repo = destination / "repo"
-        log.run("source-clone", [git, "-c", "core.autocrlf=false", "-c", "core.longpaths=true",
+        log.run("source-clone", [*trusted, "-c", "core.autocrlf=false", "-c", "core.longpaths=true",
                                  "clone", "--branch", "main", "--", source, repo])
-        log.run("source-line-endings", [git, "-C", repo, "config", "--local", "core.autocrlf", "false"])
-        log.run("source-long-paths", [git, "-C", repo, "config", "--local", "core.longpaths", "true"])
-        log.run("source-origin", [git, "-C", repo, "remote", "set-url", "origin", SOURCE_URL])
-        receipt["source_commit"] = log.run("source-commit", [git, "-C", repo, "rev-parse", "HEAD"])
+        log.run("source-line-endings", [*trusted, "-C", repo, "config", "--local", "core.autocrlf", "false"])
+        log.run("source-long-paths", [*trusted, "-C", repo, "config", "--local", "core.longpaths", "true"])
+        log.run("source-origin", [*trusted, "-C", repo, "remote", "set-url", "origin", SOURCE_URL])
+        receipt["source_commit"] = log.run("source-commit", [*trusted, "-C", repo, "rev-parse", "HEAD"])
         if receipt["source_commit"] != refs["refs/heads/main"]:
             raise RestoreError("Source checkout identity differs from the verified bundle")
         required = read_pins(repo / "requirements.txt")
@@ -438,7 +477,7 @@ def restore(args: argparse.Namespace, verified: dict) -> dict:
         if not args.python and not Path(installed["base_prefix"]).resolve().is_relative_to(destination):
             raise RestoreError("Virtual environment depends on Python outside the restored workspace")
         if os.name == "nt":
-            launcher = write_launcher(destination, external_git=git if args.git else None)
+            launcher = write_launcher(destination, external_git=git if args.git else None, research=bool(args.research))
             receipt["workspace_launcher"] = {"path": str(launcher), "sha256": sha256(launcher)}
         receipt.update(installed=installed, environment_rebuilt=True, status="PASS")
     except Exception as exc:

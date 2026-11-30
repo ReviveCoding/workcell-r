@@ -162,6 +162,8 @@ def test_windows_launcher_uses_workspace_paths_and_does_not_overwrite(tmp_path):
     assert "repo\\.venv\\Scripts" in content
     assert str(tmp_path) not in content
     assert "$env:Path" in content
+    assert "$workcellRepositories = @('repo')" in content
+    assert "GIT_CONFIG_COUNT" in content and "SetEnvironmentVariable" in content
     with pytest.raises(FileExistsError):
         restore.write_launcher(tmp_path)
 
@@ -176,7 +178,8 @@ def test_verify_only_cli_writes_no_receipt_or_bytecode(tmp_path):
     assert restore.inventory(kit) == before
 
 
-def test_research_mirror_preserves_every_ref_without_a_push_remote(tmp_path):
+@pytest.mark.parametrize("different_owner", [False, True])
+def test_research_mirror_preserves_every_ref_without_a_push_remote(tmp_path, different_owner):
     git = shutil.which("git")
     assert git, "Git is required for the restoration checks"
     git = Path(git)
@@ -185,7 +188,7 @@ def test_research_mirror_preserves_every_ref_without_a_push_remote(tmp_path):
     env = restore.clean_environment(tmp_path, Path(sys.executable), git)
 
     def command(*args):
-        return subprocess.check_output([str(git), "-c", "user.name=Restore Fixture", "-c",
+        return subprocess.check_output([*restore.scoped_git(git, source), "-c", "user.name=Restore Fixture", "-c",
             "user.email=restore-fixture@example.invalid", "-C", str(source), *map(str, args)],
             env=env, text=True, stderr=subprocess.PIPE).strip()
 
@@ -204,6 +207,11 @@ def test_research_mirror_preserves_every_ref_without_a_push_remote(tmp_path):
     command("bundle", "create", bundle, "--all")
     destination = tmp_path / "restored workspace"
     destination.mkdir()
+    if different_owner:
+        env["GIT_TEST_ASSUME_DIFFERENT_OWNER"] = "1"
+        denied = subprocess.run([str(git), "-C", str(source), "rev-parse", "--show-toplevel"],
+                                env=env, text=True, capture_output=True)
+        assert denied.returncode == 128 and "dubious ownership" in denied.stderr
     log = restore.CommandLog(destination, env)
     result = restore.restore_research(log, git, bundle, destination)
     assert result["checkout"] == checkpoint
@@ -215,6 +223,29 @@ def test_research_mirror_preserves_every_ref_without_a_push_remote(tmp_path):
     assert (destination / "research/tracked.txt").read_text() == "checkpoint"
     assert not any("push" in row["argv"] or "gc" in row["argv"] for row in log.commands)
     for key, expected in (("core.autocrlf", "false"), ("core.longpaths", "true")):
-        actual = subprocess.check_output([str(git), "-C", str(destination / "research.git"),
+        actual = subprocess.check_output([*restore.scoped_git(git, destination / "research.git", destination / "research"),
+                                          "-C", str(destination / "research.git"),
                                           "config", "--local", key], env=env, text=True).strip()
         assert actual == expected
+
+
+def test_scoped_git_trusts_only_the_named_repository(tmp_path):
+    git = Path(shutil.which("git"))
+    env = restore.clean_environment(tmp_path, Path(sys.executable), git)
+    repo, other = tmp_path / "repo", tmp_path / "unrelated"
+    for path in (repo, other):
+        subprocess.run([str(git), "init", "--initial-branch=main", str(path)], env=env,
+                       check=True, capture_output=True)
+    config = tmp_path / "global-config"
+    config.write_text("[user]\n\tname = preserved\n")
+    before = (config.read_bytes(), config.stat().st_mtime_ns)
+    env.update(GIT_CONFIG_GLOBAL=str(config), GIT_TEST_ASSUME_DIFFERENT_OWNER="1")
+    trusted = restore.scoped_git(git, repo)
+    good = subprocess.run([*trusted, "-C", repo, "config", "--local", "core.longpaths", "true"],
+                          env=env, capture_output=True, text=True)
+    denied = subprocess.run([*trusted, "-C", other, "rev-parse", "--show-toplevel"],
+                            env=env, capture_output=True, text=True)
+    assert good.returncode == 0, good.stderr
+    assert denied.returncode == 128 and "dubious ownership" in denied.stderr
+    assert (config.read_bytes(), config.stat().st_mtime_ns) == before
+    assert "safe.directory=*" not in trusted

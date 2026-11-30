@@ -7,6 +7,8 @@
   registered inputs and original source identity; a Python wheel is insufficient.
 - Added verified-manifest restoration of the separate portable workspace, an
   offline dependency lock, fresh environment creation and preserved research refs.
+- Scoped Git trust to restored repositories so external filesystems without
+  ownership metadata can be used without changing global Git configuration.
 - Added transfer checks for changed paths, archive completeness and native
   runtime dependencies. The portable kit remains separate from GitHub source
   archives and includes operating-system-specific materials.

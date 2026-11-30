@@ -141,6 +141,11 @@ bash "$kit/scripts/restore_native_workspace.sh" \
 구체적인 파일 목록과 복구 검수는 native manifest와 receipt에 기록합니다.
 원래 association·설정 파일을 보존하고, 새 입력 경로는 별도 기록으로 만듭니다.
 Windows 데이터 경로는 WSL에서 해당 드라이브의 `/mnt/` 경로로 지정합니다.
+실행 파일, 의존성, vocabulary와 작은 입력 파일은 새 Linux 작업 폴더에
+복사됩니다. RGB·depth 원영상은 `--kit-root`의 `datasets` 경로를 계속 사용하므로
+replay 중 해당 경로를 유지하거나 별도 데이터 사본의 경로를 새로 기록합니다.
+보관된 CMake cache는 원래 경로를 담고 있으므로 재빌드는 새 build 디렉터리에서
+configure합니다.
 
 컴파일러나 경로가 바뀐 재빌드는 새로운 산출물 identity를 갖습니다. 로더 검사와
 복구 성공은 과거 타이밍 결과를 새 장비에서도 보장한다는 뜻이 아닙니다.

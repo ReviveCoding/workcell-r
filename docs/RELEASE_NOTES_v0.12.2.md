@@ -16,6 +16,8 @@ claim is introduced.
 - Added manifest-based transfer verification, offline installation from a
   complete hashed dependency lock, fresh environment creation and preservation
   of the original research refs.
+- Added exact repository trust settings for external filesystems that do not
+  record ownership, without changing global Git configuration.
 - Added a separate native restoration path and explicit Linux prerequisites.
 - Updated the English and Korean entry points, package description and backup
   guidance while retaining historical source documents.
