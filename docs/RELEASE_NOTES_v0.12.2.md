@@ -35,7 +35,10 @@ experiment receipts remain unchanged. The published release validation asset
 records the checks completed for this tag.
 
 The Windows transfer kit targets x64 and uses Python 3.13.14. Native restoration
-requires a compatible Linux operating system. A loader check or successful
+requires a compatible Linux operating system and CPU. Preserved ORB-SLAM3 and
+g2o libraries were built with `-march=native`; another CPU may require a fresh
+build from the preserved sources with suitable architecture flags. Relocation
+was checked on the original host, not on different hardware. A loader check or successful
 restoration does not establish hardware timing equivalence or physical
 qualification.
 
