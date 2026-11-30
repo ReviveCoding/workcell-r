@@ -1,5 +1,9 @@
 # Workcell-R
 
+[한국어 시작 안내](START_HERE_KO.md) ·
+[Releases](https://github.com/ReviveCoding/workcell-r/releases) ·
+[Moving to another computer](docs/PORTABLE_WORKSPACE_KO.md)
+
 Workcell-R studies how motion uncertainty, actuator response, sensor freshness,
 and computation deadlines affect task completion in a simulated workcell. It
 also evaluates online pose publication through native ORB-SLAM3 RGB-D replay.
@@ -60,19 +64,28 @@ Their scope is documented in [baseline facts](docs/BASELINE_FACTS.md) and
 ## Quick start
 
 Run these commands from the repository root in a new virtual environment.
-Supported Python versions are 3.12 and 3.13. The recorded Windows checkpoint
-validation used Python 3.13.14. Git must be available for preflight checks.
+The package accepts Python 3.12 and 3.13; current CI and the Windows transfer
+kit use Python 3.13.14. Git must be available for preflight checks.
+This is a source-checkout workflow: the root command, experiment protocols,
+and frozen baseline files are needed alongside the Python packages. A wheel
+alone does not contain the complete research workspace.
+
+```bash
+git clone https://github.com/ReviveCoding/workcell-r.git
+cd workcell-r
+```
+
+The repository is private. Authenticate with an account that has access before
+cloning. The transfer kit supports local restoration without GitHub access.
 
 ### Windows PowerShell
 
 ```powershell
 py -3.13 -m venv .venv
-.\.venv\Scripts\Activate.ps1
-python -m pip install --upgrade pip
-python -m pip install -e .
-python workcell.py preflight
-python workcell.py test
-python workcell.py verify-baseline
+.\.venv\Scripts\python.exe -m pip install -e .
+.\.venv\Scripts\python.exe workcell.py preflight
+.\.venv\Scripts\python.exe workcell.py test
+.\.venv\Scripts\python.exe workcell.py verify-baseline
 ```
 
 ### Linux or WSL
@@ -80,7 +93,6 @@ python workcell.py verify-baseline
 ```bash
 python3.13 -m venv .venv
 source .venv/bin/activate
-python -m pip install --upgrade pip
 python -m pip install -e .
 python workcell.py preflight
 python workcell.py test
@@ -88,7 +100,8 @@ python workcell.py verify-baseline
 ```
 
 The optional compiled timing path requires the versions in
-`requirements-kernels.txt`:
+`requirements-kernels.txt`. Use the environment's Python executable; on Windows
+that is `.\.venv\Scripts\python.exe` if the environment is not activated.
 
 ```bash
 python -m pip install -r requirements-kernels.txt
@@ -110,6 +123,14 @@ RGB-D images, native executables, vocabulary, and external runtime dependencies
 remain external. Native replay requires a compatible Linux C++ build environment,
 the pinned ORB-SLAM3 dependencies, and the documented TUM inputs. See
 [distribution contents and provenance](docs/DISTRIBUTION.md).
+
+For another computer, use the separate
+[portable workspace](docs/PORTABLE_WORKSPACE_KO.md). It preserves the original
+packages, registered source history, raw checkpoint and image inputs, and
+provides a fresh offline Windows environment. Native Linux restoration has
+separate operating-system prerequisites. Source package READMEs under `src/`
+are historical records; the current overview and results index take precedence
+for the status of the integrated project.
 
 Original registered source histories and complete evidence archives are
 preserved in the existing local research checkpoint. Historical commit IDs and

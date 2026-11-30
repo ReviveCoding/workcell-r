@@ -1,7 +1,8 @@
 # Distribution and research provenance
 
-Version 0.12.1 distributes the integrated research checkpoint as a standalone
-source tree. The original checkpoint remains the authority for historical
+Version 0.12.1 introduced the integrated research checkpoint as a standalone
+source tree. Version 0.12.2 adds transfer tooling and setup documentation.
+The original checkpoint remains the authority for historical
 experiment sources, raw measurements, and their recorded hashes.
 
 The source export begins from research commit
@@ -42,6 +43,12 @@ Original TUM image datasets, the ORB vocabulary, third-party runtime libraries,
 and the full historical source bundles are not part of these distribution
 archives. Native replay requires the separately documented inputs and runtime.
 Existing upstream license files and attribution are retained.
+
+The separate private transfer kit contains the original packages, full research
+bundles and raw checkpoint, TUM image inputs and platform-specific dependencies.
+It is not a GitHub source or evidence-export asset. Its own manifest defines
+its contents and verifies every file. See the
+[portable workspace guide](PORTABLE_WORKSPACE_KO.md) for restoration and limits.
 
 For historical restoration and experiment-specific source requirements, see
 [checkpoint recovery](CONTINUATION_20261130_RECOVERY.md). Use a new output

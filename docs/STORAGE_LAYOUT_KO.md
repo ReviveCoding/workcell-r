@@ -1,5 +1,9 @@
 # E: 드라이브와 WSL 저장 구조
 
+아래 구조는 새 작업 공간을 배치할 때의 예시입니다. 현재 원본 보존 위치와
+다른 컴퓨터로 옮기는 절차는 [이동 패키지 안내](PORTABLE_WORKSPACE_KO.md)를
+따릅니다. 과거 보고서의 절대 경로를 새 환경의 실행 경로로 사용하지 않습니다.
+
 ## Windows
 
 권장 구조:
@@ -29,4 +33,7 @@ E:\Research\Workcell-R\
 
 Linux 도구로 반복적인 Git·pytest·Python 작업을 한다면 active repo는 WSL Linux filesystem에 두는 편이 좋습니다.
 
-설치 스크립트는 repo의 `local/` 아래에 데이터·결과 경로 링크 또는 경로 기록을 생성합니다. `local/`은 Git에 포함되지 않습니다.
+Windows 이동 복구기는 지정한 작업 폴더 안에 `repo`, `runtime`, 복구 receipt와
+`Use-Workspace.ps1`을 만듭니다. 원본 archive와 Git bundle은 이동 패키지에
+그대로 보존합니다. 실험 결과는 별도의 새 출력 디렉터리에 기록합니다.
+`local/`은 Git에 포함되지 않는 작업용 경로입니다.

@@ -1,5 +1,21 @@
 # Changelog
 
+## v0.12.2 research prerelease, 2026-11-30
+
+- Corrected clone, branch and recovery guidance for the published repository.
+- Clarified that experiment reproduction requires the complete source checkout,
+  registered inputs and original source identity; a Python wheel is insufficient.
+- Added verified-manifest restoration of the separate portable workspace, an
+  offline dependency lock, fresh environment creation and preserved research refs.
+- Added transfer checks for changed paths, archive completeness and native
+  runtime dependencies. The portable kit remains separate from GitHub source
+  archives and includes operating-system-specific materials.
+- Preserved scientific source, physical assumptions, frozen results and
+  experiment receipts. This maintenance release introduces no new experiment.
+
+See [transfer instructions](docs/PORTABLE_WORKSPACE_KO.md) and
+[release notes](docs/RELEASE_NOTES_v0.12.2.md).
+
 ## v0.12.1 research prerelease, 2026-11-30
 
 ### Research checkpoint

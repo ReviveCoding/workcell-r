@@ -4,8 +4,9 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "workcell-r-research"
-version = "0.12.1"
+version = "0.12.2"
 description = "Workcell motion supervision, RGB-D pose freshness, and reproducible evaluation"
+readme = "README.md"
 requires-python = ">=3.12,<3.14"
 dependencies = [
   "numpy==2.3.5",

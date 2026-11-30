@@ -1,5 +1,10 @@
 # Historical continuation checkpoint recovery
 
+For a new computer or a changed drive letter, start with the
+[portable workspace guide](PORTABLE_WORKSPACE_KO.md). The paths below identify
+the original research machine. The transfer kit preserves those archives and
+their identities while restoring a new working environment.
+
 ## Checkpoint contents
 
 The durable checkpoint root is
