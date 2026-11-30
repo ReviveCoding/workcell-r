@@ -1,0 +1,30 @@
+{
+  "collected_utc": "2026-11-26T15:38:36.498555+00:00",
+  "repositories": {
+    "ORB_SLAM3": {
+      "origin": "https://github.com/UZ-SLAMLab/ORB_SLAM3.git",
+      "commit": "4452a3c4ab75b1cde34e5505a36ec3f9edcdc4c4",
+      "tree": "e7df4d317c8e7d8cd2efd8d0ec84079e537e922b",
+      "modified_source_files": [
+        "CMakeLists.txt",
+        "include/System.h",
+        "src/LoopClosing.cc",
+        "src/System.cc"
+      ]
+    },
+    "Pangolin": {
+      "origin": "https://github.com/stevenlovegrove/Pangolin.git",
+      "commit": "dd801d244db3a8e27b7fe8020cd751404aa818fd",
+      "tree": "3ed633d27c39e786b48df96f84247caa54ba59b7",
+      "modified_source_files": []
+    }
+  },
+  "patch_sha256": "2481733afca082602749672048fc7dcac2e8dd1385297666c8368910282e076b",
+  "reference_ate_source_sha256": "31a1a4f5de7d88f4c24b1f791cc291af71d1a8ab973a0fcf4102b7f262e85e65",
+  "v08_adapter_original_sha256": "9057fb91d7f34d6cce214ad7d934c11a5697d5fcd6466e7b54a376c2db52de62",
+  "system_package_installation_performed": false,
+  "gpu_used": false,
+  "viewer_opened": false,
+  "primary_source_retrieval": "official GitHub repositories and TUM CVG URLs; no external uploads or repository writes",
+  "portable_gt_license": "TUM CC BY 4.0 attribution in licenses/TUM_DATA_ATTRIBUTION.md"
+}

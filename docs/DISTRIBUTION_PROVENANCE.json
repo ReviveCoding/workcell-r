@@ -1,0 +1,46 @@
+{
+  "schema": "workcell-distribution-provenance-v1",
+  "release": "v0.12.1",
+  "canonical_research_commit": "9dc4ba2ac5a8cff4788fda0fd302ca0b2bfc5263",
+  "canonical_checkpoint": {
+    "filename": "Workcell_R_20261130_checkpoint.zip",
+    "sha256": "9411381708dd3380e3c4d2952e79bbdf8d0c30124427c1a29adf497b19ad2a56"
+  },
+  "original_checkpoint_modified": false,
+  "historical_git_history_in_distribution": false,
+  "unchanged_research_file_count": 433,
+  "unchanged_research_scope": [
+    "src/",
+    "baselines/",
+    "configs/",
+    "experiments/*.py (recursive)",
+    "requirements.txt",
+    "requirements-kernels.txt"
+  ],
+  "unchanged_research_file_inventory_sha256": "3362b32ccb60fdef0444f88e1c3456addd7139622cf78736be6cc5b7fb86d2a0",
+  "derived_receipts": [
+    {
+      "path": "experiments/receipts/actuator-full-episode-v2.json",
+      "original_sha256": "7a03e8f9d4345570e30adf65d286df10a109172d50e5b91b97601e11a723e3ba",
+      "distribution_sha256": "cf26c2a136905c3601c3f2ba9af17e2577c055e6a389fdc01c7f6b601dcec6cc",
+      "omitted_json_pointer": "/validation/log_text/preflight",
+      "remaining_json_content_equal": true,
+      "recorded_original_log_digests_retained": true
+    }
+  ],
+  "omitted_historical_inventory": {
+    "path": "manifests/repo_manifest_v0.12-g2-extended-baseline.json",
+    "original_sha256": "41b6c3967c44491793d2e9feceb54d4663c3413c45e78aef2b35dafac7eee96e",
+    "reason": "The historical worktree inventory describes development files outside this distribution."
+  },
+  "distribution_changes": [
+    "Project overview and contributor documentation",
+    "Portable environment validation",
+    "GitHub Actions validation workflow",
+    "Package metadata",
+    "Research-only evidence backup inventory",
+    "Removal of development task instructions and machine-specific diagnostic stdout"
+  ],
+  "digest_semantics": "Original hashes identify sealed research artifacts. Distribution hashes identify this export and do not relabel historical evidence.",
+  "unchanged_research_inventory_serialization": "Git relative paths sorted lexicographically, joined with LF, encoded as UTF-8, without a trailing LF."
+}

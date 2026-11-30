@@ -1,0 +1,49 @@
+{
+  "report_sha256": "efa0c48fa39344e02ed7491b4e0a3c78b8943f58bfb05c127d940403c403feae",
+  "builder_sha256": "ce96c7c237959eab75693d470fa09f7c19c40ac20d9fa8e8dc66d0f711cef667",
+  "inputs": {
+    "results/analysis_v09/report_data.json": {
+      "bytes": 4121389,
+      "sha256": "02c9655ff28b04541e5182707dbe40f58feb939a6092938f92b8ed96487d1c10"
+    },
+    "results/locked_v09/verification.json": {
+      "bytes": 9199,
+      "sha256": "b5c6408433761acd5ca26e2f5b367f2061334e4c35c49d4fa934c65bcacc45da"
+    },
+    "results/locked_v09/protocol.json": {
+      "bytes": 9722,
+      "sha256": "5aa6d6d980f2e5f2c8795355996a731c0e48b20acba0f1e590a534c19836fe02"
+    },
+    "baseline_preservation_final.json": {
+      "bytes": 339,
+      "sha256": "adc57bc18271ecc9257ed663213b11f8239cebb2465686f4d9725ad1328fc418"
+    },
+    "results/diagnostic_analysis_v09/diagnostic_report_data.json": {
+      "bytes": 2529982,
+      "sha256": "8a92a674a9252a1296f68ab4f4ac0dcf31bd95d1dcb6d0c80de8634998788473"
+    },
+    "real_slam/results/summary.json": {
+      "bytes": 35001,
+      "sha256": "25f15bb383eec19f45d31ea2bffcbc32044488ef2e4671e01d2e690073d4f1ad"
+    },
+    "real_slam/results/verification.json": {
+      "bytes": 2883,
+      "sha256": "1ab02178693da66cc64ab521974c10eadb03a4b5060c73f133ee5d5955f6b596"
+    },
+    "results/measured_runtime/timing_summary.json": {
+      "bytes": 15535,
+      "sha256": "576fbec26da932bd34d6585d319069e74ecc05c67b905cdab2b4806781f514d9"
+    },
+    "results/measured_runtime/replay_checks.json": {
+      "bytes": 241248,
+      "sha256": "3231e7b5bf6b3959720719d7d2081c6c06d7fbc254a4413ddd9d5684f72b2f39"
+    },
+    "results/measured_runtime/protocol.json": {
+      "bytes": 5396,
+      "sha256": "3f626644e67ac7851c3bc5f95266e2c00748a877a39017485a7fe905de4d8671"
+    }
+  },
+  "scope": "report construction from completed saved outputs; no result mutation",
+  "original_body_sha256": "b4b9927dfa56fbd42be6c52b83052f7935158ecaf5f8cd39c2bcbdd80a31cbed",
+  "preservation_note": "Original generated body retained verbatim after an explanatory draft banner."
+}

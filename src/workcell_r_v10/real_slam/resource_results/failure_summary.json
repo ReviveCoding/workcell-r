@@ -1,0 +1,19 @@
+{
+  "status": "INCOMPLETE_NATIVE_FAILURE",
+  "returncode": -9,
+  "signal": "SIGKILL",
+  "signal_cause": "not established",
+  "elapsed_seconds": 38.873953098998754,
+  "saved_complete_online_rows": 0,
+  "expected_input_frames": 577,
+  "failure_stage": "after vocabulary load, during Atlas initialization; no online.csv created",
+  "native_run_metadata_present": false,
+  "final_trajectory_present": false,
+  "excluded_from_completed_run_metrics": true,
+  "protocol_sha256": "348cefac0c97bd41fe462ca426491686e48c1e5f2d36dc19e0516e9fb2c550e4",
+  "preserved_files": {
+    "run_receipt.json": "d7a24c4cb485ccd4d5186ca73b1c43e771410a4c9ce71743726410e1895b177b",
+    "stdout.log": "9970bae1fde84187180413dd43c6a89bc52a9b5ad3f2751882409f0f744a8567"
+  },
+  "continuation_status": "Native retries paused after second SIGKILL; software tests and old-log contract replay proceed separately."
+}

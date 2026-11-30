@@ -1,0 +1,1196 @@
+{
+  "evidence": "synthetic development",
+  "registration": {
+    "version": "global-viability-v2/radial-snapshot-1",
+    "benchmark": "v0.12-g2-global",
+    "baseline": "v0.12-g2-extended",
+    "envelope": {
+      "obstacle_speed": 4.0,
+      "obstacle_acceleration": 16.0,
+      "obstacle_z": 0.08,
+      "clearance_radius": 0.4,
+      "required_margin": 0.005,
+      "actuator_models": [
+        [
+          0.04,
+          8.0
+        ],
+        [
+          0.1,
+          8.0
+        ],
+        [
+          0.04,
+          4.0
+        ],
+        [
+          0.1,
+          4.0
+        ]
+      ],
+      "sensor_support_inflation": 0.060621778264910706,
+      "actuator_attestation_digest": null
+    },
+    "envelope_digest": "1e570bb534892707bc65fcd6c066536d2c57a83278c52387644976c127584ce1",
+    "grid": {
+      "dz": 0.01,
+      "dv": 0.1,
+      "dt": 0.02,
+      "refinement": 4
+    },
+    "numerical_pad": 1e-09,
+    "home": 0.9,
+    "stage": 0.53,
+    "stage_speed": 0.6,
+    "down": [
+      0.4,
+      0.6,
+      0.8,
+      1.2,
+      1.6
+    ],
+    "up": [
+      0.8,
+      1.2,
+      1.6
+    ],
+    "nominal_amax": 8.0,
+    "backup_speed": 1.6,
+    "planning": 0.02,
+    "monitor": 0.1,
+    "jitter": 0.0,
+    "horizon": 5.0,
+    "deadline": 5.0,
+    "dwell": "full commanded duration at rest",
+    "protected": "at rest above slab + clearance + margin",
+    "task_complete": "full dwell followed by rest at home by deadline"
+  },
+  "source_sha256_lf": {
+    "requirements.txt": "79eb8767388225e6ba8434c431a945aae217f7e4797ca453b811d949f301a819",
+    "configs/frozen_v12_global_g2.json": "0947946eed88e7b5dc3bfbe4edadf5498100d3af0a8f28f3c74f54c4bed4a23b",
+    "experiments/actuator_study_protocol.py": "2e790dfe79063e732ae4457c06f848cf5f36e9255f3f6a1c5daebb29ae737d1b",
+    "experiments/run_global_viability.py": "534234639081d4d44b5920c91c2163838d981d23cd55f952e266a00fda70f35b",
+    "experiments/verify_global_viability.py": "ab29d2e08e6be0bc4525bbb9a58d96f4949f1b60365df38b6433c9e81f54fb2d",
+    "src/workcell_r_v08/physics.py": "14506f85ccbe09ee16b721e901212a469a955627e2fa2a24c718bd006da0dd97",
+    "src/workcell_r_v08/runtime.py": "9bca11894733456edff45e12e49a4805faa04b6f173c023447d9254ba37245da",
+    "src/workcell_r_v08/environment.py": "651cd8858b97457ecc0656ae14a1123d20075c1e3f075d445790cf77c92d83ee",
+    "src/workcell_r_v10/state_bounds.py": "55c4185989babd063382a374975a8f6b9b5a56d6ab1a00a17a092918e0f82c34",
+    "src/workcell_r_v12/contracts.py": "dba64dfeb0f9c3e6dbcae4c3182f831e881f1b0d086673437b828444bbc0ac72",
+    "src/workcell_r_v12/controller.py": "30fff77fc6fc2e67a6d417f1e84f44f3653efc244d7443ef34ccef38ba19f3d8",
+    "src/workcell_r_v12/geometry.py": "c1b0a64d0ce7e6841477706af6e7d37d76ffe33c989dd6da62eb112ab495a383",
+    "src/workcell_r_v12/planning.py": "d8cb02a5ed32d427b5314252cebc13e4d9a44a78c766bc74247edefae07aed8c",
+    "src/workcell_r_v12/actuator_qualification.py": "385fe8ac32103a57bcaf68993f661de38ddc03a9c6523116e192ae8142ba48fe",
+    "src/workcell_r_v12/actuator_episode.py": "5da54c18fa417d83cfc63e8385decc3ad8dc39c1fc5bfb84898f3545845b2703",
+    "src/workcell_r_v12/supervisor.py": "a14d91be6fe68038c415f0f8df912f9a2523a32bf52344ea70cac9424a5afc91",
+    "src/workcell_r_v12/state_bounds.py": "502f24f917440b818d1d656b9dbfc13fd11023f48fe84ee6fa307877290d0f77",
+    "src/workcell_r_v12/feasibility_v12.py": "0b94d58b97b26909baa453e19c6b54a8d7cc5893e1f4bcf7ec73e47d9902b65d",
+    "src/workcell_r_v12/global_viability.py": "e945657857344aa69828719bbfac359638bdc04c297903237ca2a733f7423fbd",
+    "src/workcell_r_v12/global_viability_episode.py": "697f9184c7e18bd1feb44cd8b73109211358a4281c030a542fbae82a0c1a1700",
+    "src/workcell_r_v12/tests/test_global_viability.py": "089e66bb58d8d31124e230b852937cb877630d4d85e0dab308d95e64ac9b6876"
+  },
+  "source_digest": "2ce27233c264b9d49f83e14946772b4cf67df4a0a2639744541aa3c7d4a7bd1b",
+  "seed_audit": {
+    "fresh": 28,
+    "historical_checked": 2989,
+    "overlap": 0,
+    "namespaces": {
+      "smoke": 1450,
+      "pilot": 1451
+    }
+  },
+  "fixtures": [
+    {
+      "grid": "primary",
+      "z": 0.484,
+      "status": "blocked",
+      "cells": 10,
+      "refined_cells": 0
+    },
+    {
+      "grid": "primary",
+      "z": 0.485,
+      "status": "unresolved",
+      "cells": 70,
+      "refined_cells": 60
+    },
+    {
+      "grid": "primary",
+      "z": 0.488,
+      "status": "safe",
+      "cells": 70,
+      "refined_cells": 60
+    },
+    {
+      "grid": "primary",
+      "z": 0.51,
+      "status": "safe",
+      "cells": 10,
+      "refined_cells": 0
+    },
+    {
+      "grid": "coarse",
+      "z": 0.484,
+      "status": "blocked",
+      "cells": 5,
+      "refined_cells": 0
+    },
+    {
+      "grid": "coarse",
+      "z": 0.485,
+      "status": "unresolved",
+      "cells": 35,
+      "refined_cells": 30
+    },
+    {
+      "grid": "coarse",
+      "z": 0.488,
+      "status": "unresolved",
+      "cells": 35,
+      "refined_cells": 30
+    },
+    {
+      "grid": "coarse",
+      "z": 0.51,
+      "status": "safe",
+      "cells": 5,
+      "refined_cells": 0
+    },
+    {
+      "grid": "fine",
+      "z": 0.484,
+      "status": "blocked",
+      "cells": 20,
+      "refined_cells": 0
+    },
+    {
+      "grid": "fine",
+      "z": 0.485,
+      "status": "unresolved",
+      "cells": 140,
+      "refined_cells": 120
+    },
+    {
+      "grid": "fine",
+      "z": 0.488,
+      "status": "safe",
+      "cells": 60,
+      "refined_cells": 40
+    },
+    {
+      "grid": "fine",
+      "z": 0.51,
+      "status": "safe",
+      "cells": 20,
+      "refined_cells": 0
+    }
+  ],
+  "phases": {
+    "smoke-primary": {
+      "before": "2ce27233c264b9d49f83e14946772b4cf67df4a0a2639744541aa3c7d4a7bd1b",
+      "after": "2ce27233c264b9d49f83e14946772b4cf67df4a0a2639744541aa3c7d4a7bd1b",
+      "summary": {
+        "parents": 4,
+        "started": 4,
+        "completed": 0,
+        "failed": 0,
+        "safe_abort": 4,
+        "deferred": 0,
+        "completion_rate": 0.0,
+        "failure_rate": 0.0,
+        "started_failure_rate": 0.0,
+        "classifications": {
+          "INFEASIBLE_WITHIN_REGISTERED_ABSTRACTION": 4
+        },
+        "distinct_captures_summed": 267,
+        "guards": 101,
+        "future_information_uses": 0,
+        "controller_samples": 105,
+        "controller_ms": {
+          "p50": 90.60869994573295,
+          "p95": 103.51848003920168,
+          "p99": 108.72070809360594
+        },
+        "controller_over_20ms": 98,
+        "selector": {
+          "calls": 0,
+          "p50_ms": null,
+          "p95_ms": null,
+          "p99_ms": null,
+          "deadline_misses": 0
+        },
+        "original_ball_witnesses": 101,
+        "cut_counts": {
+          "mandatory_return_crossing": 101,
+          "deadline": 4
+        }
+      },
+      "by_domain": {
+        "joint_shift": {
+          "parents": 2,
+          "started": 2,
+          "completed": 0,
+          "failed": 0,
+          "safe_abort": 2,
+          "deferred": 0,
+          "completion_rate": 0.0,
+          "failure_rate": 0.0,
+          "started_failure_rate": 0.0,
+          "classifications": {
+            "INFEASIBLE_WITHIN_REGISTERED_ABSTRACTION": 2
+          },
+          "distinct_captures_summed": 136,
+          "guards": 52,
+          "future_information_uses": 0,
+          "controller_samples": 54,
+          "controller_ms": {
+            "p50": 91.01895004278049,
+            "p95": 102.71700501907617,
+            "p99": 107.65571899595669
+          },
+          "controller_over_20ms": 49,
+          "selector": {
+            "calls": 0,
+            "p50_ms": null,
+            "p95_ms": null,
+            "p99_ms": null,
+            "deadline_misses": 0
+          },
+          "original_ball_witnesses": 52,
+          "cut_counts": {
+            "mandatory_return_crossing": 52,
+            "deadline": 2
+          }
+        },
+        "nominal": {
+          "parents": 2,
+          "started": 2,
+          "completed": 0,
+          "failed": 0,
+          "safe_abort": 2,
+          "deferred": 0,
+          "completion_rate": 0.0,
+          "failure_rate": 0.0,
+          "started_failure_rate": 0.0,
+          "classifications": {
+            "INFEASIBLE_WITHIN_REGISTERED_ABSTRACTION": 2
+          },
+          "distinct_captures_summed": 131,
+          "guards": 49,
+          "future_information_uses": 0,
+          "controller_samples": 51,
+          "controller_ms": {
+            "p50": 90.3868000023067,
+            "p95": 105.65350000979379,
+            "p99": 108.60580002190545
+          },
+          "controller_over_20ms": 49,
+          "selector": {
+            "calls": 0,
+            "p50_ms": null,
+            "p95_ms": null,
+            "p99_ms": null,
+            "deadline_misses": 0
+          },
+          "original_ball_witnesses": 49,
+          "cut_counts": {
+            "mandatory_return_crossing": 49,
+            "deadline": 2
+          }
+        }
+      },
+      "certificates": [
+        {
+          "parent": "15642350056750120274",
+          "domain": "nominal",
+          "classification": "INFEASIBLE_WITHIN_REGISTERED_ABSTRACTION",
+          "outcome": "safe_abort",
+          "certificate_digest": "4484930f0669680a86a5700cfce34f39eff2564c819d039e010b89861b7ea284"
+        },
+        {
+          "parent": "13561113919410557354",
+          "domain": "nominal",
+          "classification": "INFEASIBLE_WITHIN_REGISTERED_ABSTRACTION",
+          "outcome": "safe_abort",
+          "certificate_digest": "02a9fbd1b9946039ddac9508bd2495c4fc783684c4742e5f066725a0d0264bf9"
+        },
+        {
+          "parent": "14132589490182043609",
+          "domain": "joint_shift",
+          "classification": "INFEASIBLE_WITHIN_REGISTERED_ABSTRACTION",
+          "outcome": "safe_abort",
+          "certificate_digest": "0829d0892b548d3d1fd8309851b689c16284eda72d74951bd51386aae8bd865a"
+        },
+        {
+          "parent": "12371043758272829643",
+          "domain": "joint_shift",
+          "classification": "INFEASIBLE_WITHIN_REGISTERED_ABSTRACTION",
+          "outcome": "safe_abort",
+          "certificate_digest": "000c3c477f7844ade9dd0e954857c44625c9a974aa80548f035db68da7d89a9f"
+        }
+      ]
+    },
+    "pilot-primary": {
+      "before": "2ce27233c264b9d49f83e14946772b4cf67df4a0a2639744541aa3c7d4a7bd1b",
+      "after": "2ce27233c264b9d49f83e14946772b4cf67df4a0a2639744541aa3c7d4a7bd1b",
+      "summary": {
+        "parents": 24,
+        "started": 24,
+        "completed": 0,
+        "failed": 0,
+        "safe_abort": 24,
+        "deferred": 0,
+        "completion_rate": 0.0,
+        "failure_rate": 0.0,
+        "started_failure_rate": 0.0,
+        "classifications": {
+          "INFEASIBLE_WITHIN_REGISTERED_ABSTRACTION": 24
+        },
+        "distinct_captures_summed": 1544,
+        "guards": 588,
+        "future_information_uses": 0,
+        "controller_samples": 614,
+        "controller_ms": {
+          "p50": 81.37200004421175,
+          "p95": 110.69457001285627,
+          "p99": 121.67337402235717
+        },
+        "controller_over_20ms": 576,
+        "selector": {
+          "calls": 0,
+          "p50_ms": null,
+          "p95_ms": null,
+          "p99_ms": null,
+          "deadline_misses": 0
+        },
+        "original_ball_witnesses": 588,
+        "cut_counts": {
+          "mandatory_return_crossing": 588,
+          "deadline": 24,
+          "invalid_evidence": 2
+        }
+      },
+      "by_domain": {
+        "joint_shift": {
+          "parents": 12,
+          "started": 12,
+          "completed": 0,
+          "failed": 0,
+          "safe_abort": 12,
+          "deferred": 0,
+          "completion_rate": 0.0,
+          "failure_rate": 0.0,
+          "started_failure_rate": 0.0,
+          "classifications": {
+            "INFEASIBLE_WITHIN_REGISTERED_ABSTRACTION": 12
+          },
+          "distinct_captures_summed": 775,
+          "guards": 296,
+          "future_information_uses": 0,
+          "controller_samples": 309,
+          "controller_ms": {
+            "p50": 77.65189989004284,
+            "p95": 109.72697997931391,
+            "p99": 120.55407603271311
+          },
+          "controller_over_20ms": 287,
+          "selector": {
+            "calls": 0,
+            "p50_ms": null,
+            "p95_ms": null,
+            "p99_ms": null,
+            "deadline_misses": 0
+          },
+          "original_ball_witnesses": 296,
+          "cut_counts": {
+            "mandatory_return_crossing": 296,
+            "deadline": 12,
+            "invalid_evidence": 1
+          }
+        },
+        "nominal": {
+          "parents": 12,
+          "started": 12,
+          "completed": 0,
+          "failed": 0,
+          "safe_abort": 12,
+          "deferred": 0,
+          "completion_rate": 0.0,
+          "failure_rate": 0.0,
+          "started_failure_rate": 0.0,
+          "classifications": {
+            "INFEASIBLE_WITHIN_REGISTERED_ABSTRACTION": 12
+          },
+          "distinct_captures_summed": 769,
+          "guards": 292,
+          "future_information_uses": 0,
+          "controller_samples": 305,
+          "controller_ms": {
+            "p50": 85.19369992427528,
+            "p95": 111.75989999901505,
+            "p99": 123.75792000442742
+          },
+          "controller_over_20ms": 289,
+          "selector": {
+            "calls": 0,
+            "p50_ms": null,
+            "p95_ms": null,
+            "p99_ms": null,
+            "deadline_misses": 0
+          },
+          "original_ball_witnesses": 292,
+          "cut_counts": {
+            "mandatory_return_crossing": 292,
+            "deadline": 12,
+            "invalid_evidence": 1
+          }
+        }
+      },
+      "certificates": [
+        {
+          "parent": "14385251445947150543",
+          "domain": "nominal",
+          "classification": "INFEASIBLE_WITHIN_REGISTERED_ABSTRACTION",
+          "outcome": "safe_abort",
+          "certificate_digest": "39d63747b2f0b864904f9c90b4f8dd0bf7c116fc592b848c32e91eee3b0aad3c"
+        },
+        {
+          "parent": "12815951774618728986",
+          "domain": "nominal",
+          "classification": "INFEASIBLE_WITHIN_REGISTERED_ABSTRACTION",
+          "outcome": "safe_abort",
+          "certificate_digest": "95ff27052a22761b671a0d214d365f7332bf42a12e60dcdf851085b446e4fe46"
+        },
+        {
+          "parent": "16246267517250626213",
+          "domain": "nominal",
+          "classification": "INFEASIBLE_WITHIN_REGISTERED_ABSTRACTION",
+          "outcome": "safe_abort",
+          "certificate_digest": "9bbe1e140d7a8d5a96590858b32fb23fff5335fae53882c11fdf22050ece34aa"
+        },
+        {
+          "parent": "2216003245303162629",
+          "domain": "nominal",
+          "classification": "INFEASIBLE_WITHIN_REGISTERED_ABSTRACTION",
+          "outcome": "safe_abort",
+          "certificate_digest": "936638625bd372d965476061f3f94b1f090a2e8e026f4641e9c629153f595231"
+        },
+        {
+          "parent": "9411531237591289382",
+          "domain": "nominal",
+          "classification": "INFEASIBLE_WITHIN_REGISTERED_ABSTRACTION",
+          "outcome": "safe_abort",
+          "certificate_digest": "7936161fca666d438f23fdf6afbb9a0fb11fd2701ecd1eafb2af9c65580ac8fa"
+        },
+        {
+          "parent": "3219118179616381774",
+          "domain": "nominal",
+          "classification": "INFEASIBLE_WITHIN_REGISTERED_ABSTRACTION",
+          "outcome": "safe_abort",
+          "certificate_digest": "d4a93abbac7c466c3064634e207320fa0c8338f02584e512d8efe44234659165"
+        },
+        {
+          "parent": "521583918405391297",
+          "domain": "nominal",
+          "classification": "INFEASIBLE_WITHIN_REGISTERED_ABSTRACTION",
+          "outcome": "safe_abort",
+          "certificate_digest": "f672a7acc3f3ce20e975982f89bba0baf7116c5b8503dfbfde2b5bef2c54cc0d"
+        },
+        {
+          "parent": "9240404781046597380",
+          "domain": "nominal",
+          "classification": "INFEASIBLE_WITHIN_REGISTERED_ABSTRACTION",
+          "outcome": "safe_abort",
+          "certificate_digest": "ca0e4d40fead860829556b3a5c2125079fe9b290f17c55b9024f9cd2961c6c15"
+        },
+        {
+          "parent": "9756530694593991550",
+          "domain": "nominal",
+          "classification": "INFEASIBLE_WITHIN_REGISTERED_ABSTRACTION",
+          "outcome": "safe_abort",
+          "certificate_digest": "2c59ca7b2d6ce046cc777ebdb4f4f258efc70984a436bbcc35d3131c98eb6657"
+        },
+        {
+          "parent": "15824313000238673055",
+          "domain": "nominal",
+          "classification": "INFEASIBLE_WITHIN_REGISTERED_ABSTRACTION",
+          "outcome": "safe_abort",
+          "certificate_digest": "0828dcde9e3eb0b1be4a460f7938937334c226b092029ae6bdfc66fe1e6048dc"
+        },
+        {
+          "parent": "17801212079715824688",
+          "domain": "nominal",
+          "classification": "INFEASIBLE_WITHIN_REGISTERED_ABSTRACTION",
+          "outcome": "safe_abort",
+          "certificate_digest": "69347d78d556ad1f535f0f6809511601f4544ba98deb919f3f70dca3815b4895"
+        },
+        {
+          "parent": "183344780193919326",
+          "domain": "nominal",
+          "classification": "INFEASIBLE_WITHIN_REGISTERED_ABSTRACTION",
+          "outcome": "safe_abort",
+          "certificate_digest": "705d0cc319335ca2091839d11b68db28543cef151ab9697fabbcec20d0403a7e"
+        },
+        {
+          "parent": "15720237347629176985",
+          "domain": "joint_shift",
+          "classification": "INFEASIBLE_WITHIN_REGISTERED_ABSTRACTION",
+          "outcome": "safe_abort",
+          "certificate_digest": "a116c13951b8619fe7fa89f951e025b0f4d0a0ff0ebfe2ee6630bbed0a6c125d"
+        },
+        {
+          "parent": "7400766013173677087",
+          "domain": "joint_shift",
+          "classification": "INFEASIBLE_WITHIN_REGISTERED_ABSTRACTION",
+          "outcome": "safe_abort",
+          "certificate_digest": "89d7a82d4143cc6033bcd508f5e70ae6a8f9ab3da5ba534c229e1152f77ee4e7"
+        },
+        {
+          "parent": "3488664325802121903",
+          "domain": "joint_shift",
+          "classification": "INFEASIBLE_WITHIN_REGISTERED_ABSTRACTION",
+          "outcome": "safe_abort",
+          "certificate_digest": "125f674984e2b48d148c3fcb85c27c9f7eecf22f3e235293b5d09265b6c74bc6"
+        },
+        {
+          "parent": "18327196203092712919",
+          "domain": "joint_shift",
+          "classification": "INFEASIBLE_WITHIN_REGISTERED_ABSTRACTION",
+          "outcome": "safe_abort",
+          "certificate_digest": "4867ee7e0ec2358e07d14c1e556f5a4e4545c7712ee094cbdb7f7c3600615c44"
+        },
+        {
+          "parent": "10089493023697364839",
+          "domain": "joint_shift",
+          "classification": "INFEASIBLE_WITHIN_REGISTERED_ABSTRACTION",
+          "outcome": "safe_abort",
+          "certificate_digest": "6d98aa863c582370ca01e1b39c3d7e11871a0d3240f1c0b23208dfaf9d201a0e"
+        },
+        {
+          "parent": "372364579476735334",
+          "domain": "joint_shift",
+          "classification": "INFEASIBLE_WITHIN_REGISTERED_ABSTRACTION",
+          "outcome": "safe_abort",
+          "certificate_digest": "5b305bacb7370301ecc9c1284f234f3b8db4586b1dfae1ec7ad56c632843634e"
+        },
+        {
+          "parent": "71063442679284971",
+          "domain": "joint_shift",
+          "classification": "INFEASIBLE_WITHIN_REGISTERED_ABSTRACTION",
+          "outcome": "safe_abort",
+          "certificate_digest": "c290653c6eea31088f2f4d5f8b72d1be052c5bc01410f41755f9c95f8e5c1c0d"
+        },
+        {
+          "parent": "10634638224580708159",
+          "domain": "joint_shift",
+          "classification": "INFEASIBLE_WITHIN_REGISTERED_ABSTRACTION",
+          "outcome": "safe_abort",
+          "certificate_digest": "fff9c9eef977b77552641e16ae31478ddf342a3bd52f702a86e69c12fa72a79c"
+        },
+        {
+          "parent": "16111536010864393987",
+          "domain": "joint_shift",
+          "classification": "INFEASIBLE_WITHIN_REGISTERED_ABSTRACTION",
+          "outcome": "safe_abort",
+          "certificate_digest": "082c937198cc046a37174ac7c5672c6964804e302b8d634d5c4bbd3bbc55a8dd"
+        },
+        {
+          "parent": "8414900714650855384",
+          "domain": "joint_shift",
+          "classification": "INFEASIBLE_WITHIN_REGISTERED_ABSTRACTION",
+          "outcome": "safe_abort",
+          "certificate_digest": "dc85ec3aeec90fa4ab5f93e8c4ba465b4f14a4c8a16af2f4e7bab703f8594f8c"
+        },
+        {
+          "parent": "16089673086121508883",
+          "domain": "joint_shift",
+          "classification": "INFEASIBLE_WITHIN_REGISTERED_ABSTRACTION",
+          "outcome": "safe_abort",
+          "certificate_digest": "614e4563cce783447bad4ea1d7d26005e5fa111567fd27cf6be9a48a1bb99da7"
+        },
+        {
+          "parent": "15626703061012548940",
+          "domain": "joint_shift",
+          "classification": "INFEASIBLE_WITHIN_REGISTERED_ABSTRACTION",
+          "outcome": "safe_abort",
+          "certificate_digest": "775c176c7c9eacadcd63a196df26e9acd78370a977124056f62b55e5c775e413"
+        }
+      ]
+    },
+    "pilot-coarse": {
+      "before": "2ce27233c264b9d49f83e14946772b4cf67df4a0a2639744541aa3c7d4a7bd1b",
+      "after": "2ce27233c264b9d49f83e14946772b4cf67df4a0a2639744541aa3c7d4a7bd1b",
+      "summary": {
+        "parents": 24,
+        "started": 24,
+        "completed": 0,
+        "failed": 0,
+        "safe_abort": 24,
+        "deferred": 0,
+        "completion_rate": 0.0,
+        "failure_rate": 0.0,
+        "started_failure_rate": 0.0,
+        "classifications": {
+          "INFEASIBLE_WITHIN_REGISTERED_ABSTRACTION": 24
+        },
+        "distinct_captures_summed": 1544,
+        "guards": 588,
+        "future_information_uses": 0,
+        "controller_samples": 614,
+        "controller_ms": {
+          "p50": 78.96724995225668,
+          "p95": 102.25535004865378,
+          "p99": 113.72711805161089
+        },
+        "controller_over_20ms": 546,
+        "selector": {
+          "calls": 0,
+          "p50_ms": null,
+          "p95_ms": null,
+          "p99_ms": null,
+          "deadline_misses": 0
+        },
+        "original_ball_witnesses": 588,
+        "cut_counts": {
+          "mandatory_return_crossing": 588,
+          "deadline": 24,
+          "invalid_evidence": 2
+        }
+      },
+      "by_domain": {
+        "joint_shift": {
+          "parents": 12,
+          "started": 12,
+          "completed": 0,
+          "failed": 0,
+          "safe_abort": 12,
+          "deferred": 0,
+          "completion_rate": 0.0,
+          "failure_rate": 0.0,
+          "started_failure_rate": 0.0,
+          "classifications": {
+            "INFEASIBLE_WITHIN_REGISTERED_ABSTRACTION": 12
+          },
+          "distinct_captures_summed": 775,
+          "guards": 296,
+          "future_information_uses": 0,
+          "controller_samples": 309,
+          "controller_ms": {
+            "p50": 74.66060004662722,
+            "p95": 99.37601997517048,
+            "p99": 108.78967601805927
+          },
+          "controller_over_20ms": 268,
+          "selector": {
+            "calls": 0,
+            "p50_ms": null,
+            "p95_ms": null,
+            "p99_ms": null,
+            "deadline_misses": 0
+          },
+          "original_ball_witnesses": 296,
+          "cut_counts": {
+            "mandatory_return_crossing": 296,
+            "deadline": 12,
+            "invalid_evidence": 1
+          }
+        },
+        "nominal": {
+          "parents": 12,
+          "started": 12,
+          "completed": 0,
+          "failed": 0,
+          "safe_abort": 12,
+          "deferred": 0,
+          "completion_rate": 0.0,
+          "failure_rate": 0.0,
+          "started_failure_rate": 0.0,
+          "classifications": {
+            "INFEASIBLE_WITHIN_REGISTERED_ABSTRACTION": 12
+          },
+          "distinct_captures_summed": 769,
+          "guards": 292,
+          "future_information_uses": 0,
+          "controller_samples": 305,
+          "controller_ms": {
+            "p50": 81.81579993106425,
+            "p95": 106.39517991803586,
+            "p99": 117.03112400602542
+          },
+          "controller_over_20ms": 278,
+          "selector": {
+            "calls": 0,
+            "p50_ms": null,
+            "p95_ms": null,
+            "p99_ms": null,
+            "deadline_misses": 0
+          },
+          "original_ball_witnesses": 292,
+          "cut_counts": {
+            "mandatory_return_crossing": 292,
+            "deadline": 12,
+            "invalid_evidence": 1
+          }
+        }
+      },
+      "certificates": [
+        {
+          "parent": "14385251445947150543",
+          "domain": "nominal",
+          "classification": "INFEASIBLE_WITHIN_REGISTERED_ABSTRACTION",
+          "outcome": "safe_abort",
+          "certificate_digest": "c9455e9d349ae39f9e8f8a691dc0ad8e7ab445d708295221628a797290bebeb3"
+        },
+        {
+          "parent": "12815951774618728986",
+          "domain": "nominal",
+          "classification": "INFEASIBLE_WITHIN_REGISTERED_ABSTRACTION",
+          "outcome": "safe_abort",
+          "certificate_digest": "ab0fb3c181adc3591d4245bf674e28ed6368935a86b01c829a9d671b94e81f62"
+        },
+        {
+          "parent": "16246267517250626213",
+          "domain": "nominal",
+          "classification": "INFEASIBLE_WITHIN_REGISTERED_ABSTRACTION",
+          "outcome": "safe_abort",
+          "certificate_digest": "bebebcf01db5bb8910965463108cc92b301fd320b43fe9b80c861967089211b7"
+        },
+        {
+          "parent": "2216003245303162629",
+          "domain": "nominal",
+          "classification": "INFEASIBLE_WITHIN_REGISTERED_ABSTRACTION",
+          "outcome": "safe_abort",
+          "certificate_digest": "19b5a8e5f31ad2061aec0b4d40bbf3c6506fd122800cb8cdb3971415366701d5"
+        },
+        {
+          "parent": "9411531237591289382",
+          "domain": "nominal",
+          "classification": "INFEASIBLE_WITHIN_REGISTERED_ABSTRACTION",
+          "outcome": "safe_abort",
+          "certificate_digest": "488cbbac3b567eaa7b6ca2e63a8f298db95a89b04020e0341cceb755b9b89b31"
+        },
+        {
+          "parent": "3219118179616381774",
+          "domain": "nominal",
+          "classification": "INFEASIBLE_WITHIN_REGISTERED_ABSTRACTION",
+          "outcome": "safe_abort",
+          "certificate_digest": "6f6ddd2c393a5efe8cd1e433e015c5d9843c1cbceb011d7b18cf7ebc79d2777a"
+        },
+        {
+          "parent": "521583918405391297",
+          "domain": "nominal",
+          "classification": "INFEASIBLE_WITHIN_REGISTERED_ABSTRACTION",
+          "outcome": "safe_abort",
+          "certificate_digest": "1356ed2db24c561966fb0782a0672e065d4a86a481e66e4a127c444b857f7dfe"
+        },
+        {
+          "parent": "9240404781046597380",
+          "domain": "nominal",
+          "classification": "INFEASIBLE_WITHIN_REGISTERED_ABSTRACTION",
+          "outcome": "safe_abort",
+          "certificate_digest": "788ca432f0d58fe88071670a4e56b58492cd87edd4407c5c644e09af162efbc6"
+        },
+        {
+          "parent": "9756530694593991550",
+          "domain": "nominal",
+          "classification": "INFEASIBLE_WITHIN_REGISTERED_ABSTRACTION",
+          "outcome": "safe_abort",
+          "certificate_digest": "4114e3e602b5362f3a292fbd67b26398b1b29249428467a093308399db47ef1f"
+        },
+        {
+          "parent": "15824313000238673055",
+          "domain": "nominal",
+          "classification": "INFEASIBLE_WITHIN_REGISTERED_ABSTRACTION",
+          "outcome": "safe_abort",
+          "certificate_digest": "9920ff7a0bb78be7308c003990bb2c0830ae01520875ef40abdb001352d2398a"
+        },
+        {
+          "parent": "17801212079715824688",
+          "domain": "nominal",
+          "classification": "INFEASIBLE_WITHIN_REGISTERED_ABSTRACTION",
+          "outcome": "safe_abort",
+          "certificate_digest": "d8bab78bc2b436873384d733dbb60e3457497ae6ba828577d3b30eb54ef9f806"
+        },
+        {
+          "parent": "183344780193919326",
+          "domain": "nominal",
+          "classification": "INFEASIBLE_WITHIN_REGISTERED_ABSTRACTION",
+          "outcome": "safe_abort",
+          "certificate_digest": "a7f8a23bc2c8dd2259f33a6ba04b8963b54e7922d53e9b6154fc9c7734a5993e"
+        },
+        {
+          "parent": "15720237347629176985",
+          "domain": "joint_shift",
+          "classification": "INFEASIBLE_WITHIN_REGISTERED_ABSTRACTION",
+          "outcome": "safe_abort",
+          "certificate_digest": "bcb92c4c3a0270d12b2d3d8c931c506e69e4b38e4434aa9e0aa27e9e2774b66f"
+        },
+        {
+          "parent": "7400766013173677087",
+          "domain": "joint_shift",
+          "classification": "INFEASIBLE_WITHIN_REGISTERED_ABSTRACTION",
+          "outcome": "safe_abort",
+          "certificate_digest": "b9d74709dc9748f2d9ff1a9468de8f0b7f26283677c57965e311303771204dc6"
+        },
+        {
+          "parent": "3488664325802121903",
+          "domain": "joint_shift",
+          "classification": "INFEASIBLE_WITHIN_REGISTERED_ABSTRACTION",
+          "outcome": "safe_abort",
+          "certificate_digest": "0ba979fbca0b757cec6936e96755989ac3178f4373c2560e76cbc0773d7d4737"
+        },
+        {
+          "parent": "18327196203092712919",
+          "domain": "joint_shift",
+          "classification": "INFEASIBLE_WITHIN_REGISTERED_ABSTRACTION",
+          "outcome": "safe_abort",
+          "certificate_digest": "bf504ab2f8c6521d618bd59654ec6a7289d9285f57fb6f00c477cb7b8bf1f9f2"
+        },
+        {
+          "parent": "10089493023697364839",
+          "domain": "joint_shift",
+          "classification": "INFEASIBLE_WITHIN_REGISTERED_ABSTRACTION",
+          "outcome": "safe_abort",
+          "certificate_digest": "768513d2faac27cacb1ca0859974f6d625865015f2c7d8799cf75553b2b64fdb"
+        },
+        {
+          "parent": "372364579476735334",
+          "domain": "joint_shift",
+          "classification": "INFEASIBLE_WITHIN_REGISTERED_ABSTRACTION",
+          "outcome": "safe_abort",
+          "certificate_digest": "461eb4a31b1a540554f22079610e9a4882e80f826588351c8ef936c77dd2e76e"
+        },
+        {
+          "parent": "71063442679284971",
+          "domain": "joint_shift",
+          "classification": "INFEASIBLE_WITHIN_REGISTERED_ABSTRACTION",
+          "outcome": "safe_abort",
+          "certificate_digest": "bb9f88c6a434d8cfbbbd00ff69e8f2c26c6c3c632efafc5a3e6530c11ff6dc8a"
+        },
+        {
+          "parent": "10634638224580708159",
+          "domain": "joint_shift",
+          "classification": "INFEASIBLE_WITHIN_REGISTERED_ABSTRACTION",
+          "outcome": "safe_abort",
+          "certificate_digest": "a186e999564cc2fe0a9fd71666883f4ba332e0390af0498c0005c465444f3d0b"
+        },
+        {
+          "parent": "16111536010864393987",
+          "domain": "joint_shift",
+          "classification": "INFEASIBLE_WITHIN_REGISTERED_ABSTRACTION",
+          "outcome": "safe_abort",
+          "certificate_digest": "13e251d996a1e262e2a31b04e4d8f2f98cb02fcdd8b7b1303ab98634b3ce7b85"
+        },
+        {
+          "parent": "8414900714650855384",
+          "domain": "joint_shift",
+          "classification": "INFEASIBLE_WITHIN_REGISTERED_ABSTRACTION",
+          "outcome": "safe_abort",
+          "certificate_digest": "67b61ea751156a216eab4cbae5fcaeccb81e0fcab1fcf5973aa94e996466fce3"
+        },
+        {
+          "parent": "16089673086121508883",
+          "domain": "joint_shift",
+          "classification": "INFEASIBLE_WITHIN_REGISTERED_ABSTRACTION",
+          "outcome": "safe_abort",
+          "certificate_digest": "8ce3fbd8da5fdd159395b188d89543da10a9654d2cb284fe320bc9bbb550eed9"
+        },
+        {
+          "parent": "15626703061012548940",
+          "domain": "joint_shift",
+          "classification": "INFEASIBLE_WITHIN_REGISTERED_ABSTRACTION",
+          "outcome": "safe_abort",
+          "certificate_digest": "f6c0e566084eb3824d88e4770c318fe01beaafd6c2e3ceb0ecc76571d983e869"
+        }
+      ]
+    },
+    "pilot-fine": {
+      "before": "2ce27233c264b9d49f83e14946772b4cf67df4a0a2639744541aa3c7d4a7bd1b",
+      "after": "2ce27233c264b9d49f83e14946772b4cf67df4a0a2639744541aa3c7d4a7bd1b",
+      "summary": {
+        "parents": 24,
+        "started": 24,
+        "completed": 0,
+        "failed": 0,
+        "safe_abort": 24,
+        "deferred": 0,
+        "completion_rate": 0.0,
+        "failure_rate": 0.0,
+        "started_failure_rate": 0.0,
+        "classifications": {
+          "INFEASIBLE_WITHIN_REGISTERED_ABSTRACTION": 24
+        },
+        "distinct_captures_summed": 1544,
+        "guards": 588,
+        "future_information_uses": 0,
+        "controller_samples": 614,
+        "controller_ms": {
+          "p50": 79.19399999082088,
+          "p95": 99.74214493995532,
+          "p99": 106.57390796928667
+        },
+        "controller_over_20ms": 560,
+        "selector": {
+          "calls": 0,
+          "p50_ms": null,
+          "p95_ms": null,
+          "p99_ms": null,
+          "deadline_misses": 0
+        },
+        "original_ball_witnesses": 588,
+        "cut_counts": {
+          "mandatory_return_crossing": 588,
+          "deadline": 24,
+          "invalid_evidence": 2
+        }
+      },
+      "by_domain": {
+        "joint_shift": {
+          "parents": 12,
+          "started": 12,
+          "completed": 0,
+          "failed": 0,
+          "safe_abort": 12,
+          "deferred": 0,
+          "completion_rate": 0.0,
+          "failure_rate": 0.0,
+          "started_failure_rate": 0.0,
+          "classifications": {
+            "INFEASIBLE_WITHIN_REGISTERED_ABSTRACTION": 12
+          },
+          "distinct_captures_summed": 775,
+          "guards": 296,
+          "future_information_uses": 0,
+          "controller_samples": 309,
+          "controller_ms": {
+            "p50": 75.48580004367977,
+            "p95": 94.51553996186703,
+            "p99": 100.81226003356281
+          },
+          "controller_over_20ms": 276,
+          "selector": {
+            "calls": 0,
+            "p50_ms": null,
+            "p95_ms": null,
+            "p99_ms": null,
+            "deadline_misses": 0
+          },
+          "original_ball_witnesses": 296,
+          "cut_counts": {
+            "mandatory_return_crossing": 296,
+            "deadline": 12,
+            "invalid_evidence": 1
+          }
+        },
+        "nominal": {
+          "parents": 12,
+          "started": 12,
+          "completed": 0,
+          "failed": 0,
+          "safe_abort": 12,
+          "deferred": 0,
+          "completion_rate": 0.0,
+          "failure_rate": 0.0,
+          "started_failure_rate": 0.0,
+          "classifications": {
+            "INFEASIBLE_WITHIN_REGISTERED_ABSTRACTION": 12
+          },
+          "distinct_captures_summed": 769,
+          "guards": 292,
+          "future_information_uses": 0,
+          "controller_samples": 305,
+          "controller_ms": {
+            "p50": 83.30149995163083,
+            "p95": 102.29782005771995,
+            "p99": 109.38997199758886
+          },
+          "controller_over_20ms": 284,
+          "selector": {
+            "calls": 0,
+            "p50_ms": null,
+            "p95_ms": null,
+            "p99_ms": null,
+            "deadline_misses": 0
+          },
+          "original_ball_witnesses": 292,
+          "cut_counts": {
+            "mandatory_return_crossing": 292,
+            "deadline": 12,
+            "invalid_evidence": 1
+          }
+        }
+      },
+      "certificates": [
+        {
+          "parent": "14385251445947150543",
+          "domain": "nominal",
+          "classification": "INFEASIBLE_WITHIN_REGISTERED_ABSTRACTION",
+          "outcome": "safe_abort",
+          "certificate_digest": "19cf218f1ba9db6f3d35e2881e860aafaecd7fbcc3dbe97dfcd4e8050501929f"
+        },
+        {
+          "parent": "12815951774618728986",
+          "domain": "nominal",
+          "classification": "INFEASIBLE_WITHIN_REGISTERED_ABSTRACTION",
+          "outcome": "safe_abort",
+          "certificate_digest": "8ba047683ab8fa0f76d95b31c42d5c6839addad29025fa3bf46b001a5e21863b"
+        },
+        {
+          "parent": "16246267517250626213",
+          "domain": "nominal",
+          "classification": "INFEASIBLE_WITHIN_REGISTERED_ABSTRACTION",
+          "outcome": "safe_abort",
+          "certificate_digest": "980a99b9a6b5a6926852dfca4afccfc33b79f86debae49e81369a05430b853f6"
+        },
+        {
+          "parent": "2216003245303162629",
+          "domain": "nominal",
+          "classification": "INFEASIBLE_WITHIN_REGISTERED_ABSTRACTION",
+          "outcome": "safe_abort",
+          "certificate_digest": "f70a617fb9c5bcf332fcea5871ce07860942aec0dfcf0fd609ad77cd98ce6263"
+        },
+        {
+          "parent": "9411531237591289382",
+          "domain": "nominal",
+          "classification": "INFEASIBLE_WITHIN_REGISTERED_ABSTRACTION",
+          "outcome": "safe_abort",
+          "certificate_digest": "235d00111dbe9bcdd2326972a20509321e5717418fdf3ccef0db7a0713975aba"
+        },
+        {
+          "parent": "3219118179616381774",
+          "domain": "nominal",
+          "classification": "INFEASIBLE_WITHIN_REGISTERED_ABSTRACTION",
+          "outcome": "safe_abort",
+          "certificate_digest": "8c5166134573c315fdae317acefec93eab7a5d76b3a24d2e5e8859f074878b84"
+        },
+        {
+          "parent": "521583918405391297",
+          "domain": "nominal",
+          "classification": "INFEASIBLE_WITHIN_REGISTERED_ABSTRACTION",
+          "outcome": "safe_abort",
+          "certificate_digest": "2f6a552601785abadc3c8cee8d628b832e41fec8741e660fcfb7cf7bbb427f1c"
+        },
+        {
+          "parent": "9240404781046597380",
+          "domain": "nominal",
+          "classification": "INFEASIBLE_WITHIN_REGISTERED_ABSTRACTION",
+          "outcome": "safe_abort",
+          "certificate_digest": "40d8e23b462fb542877bf69b83c52e728dc47eccd78ef1265f4e316539c91006"
+        },
+        {
+          "parent": "9756530694593991550",
+          "domain": "nominal",
+          "classification": "INFEASIBLE_WITHIN_REGISTERED_ABSTRACTION",
+          "outcome": "safe_abort",
+          "certificate_digest": "38dfd4a3f6a4580e2ebc6d8aaa7280ba56a50daad72d0a0755569e37e6edf7ea"
+        },
+        {
+          "parent": "15824313000238673055",
+          "domain": "nominal",
+          "classification": "INFEASIBLE_WITHIN_REGISTERED_ABSTRACTION",
+          "outcome": "safe_abort",
+          "certificate_digest": "f5f95dbf1491d47d83c842ccfbd33f69ec7d2bafb02957cd2271cb1599814715"
+        },
+        {
+          "parent": "17801212079715824688",
+          "domain": "nominal",
+          "classification": "INFEASIBLE_WITHIN_REGISTERED_ABSTRACTION",
+          "outcome": "safe_abort",
+          "certificate_digest": "ea5a6bd89eec17e9afc83a0bf88b628bd8bc38907526717ef6c68227c718ad92"
+        },
+        {
+          "parent": "183344780193919326",
+          "domain": "nominal",
+          "classification": "INFEASIBLE_WITHIN_REGISTERED_ABSTRACTION",
+          "outcome": "safe_abort",
+          "certificate_digest": "bab4f567f84218f18efbcec5be0d7e0a0746e5ccbb2762838e20f4cf0e9c08bd"
+        },
+        {
+          "parent": "15720237347629176985",
+          "domain": "joint_shift",
+          "classification": "INFEASIBLE_WITHIN_REGISTERED_ABSTRACTION",
+          "outcome": "safe_abort",
+          "certificate_digest": "eb1b039d66224463646328f3de492549c8fdc8fc6bcab09c986c99f5c9491612"
+        },
+        {
+          "parent": "7400766013173677087",
+          "domain": "joint_shift",
+          "classification": "INFEASIBLE_WITHIN_REGISTERED_ABSTRACTION",
+          "outcome": "safe_abort",
+          "certificate_digest": "b9c42a92107c04e5b43e67a553038a989c972a140159785ac4ed746bdf2b47bc"
+        },
+        {
+          "parent": "3488664325802121903",
+          "domain": "joint_shift",
+          "classification": "INFEASIBLE_WITHIN_REGISTERED_ABSTRACTION",
+          "outcome": "safe_abort",
+          "certificate_digest": "062b1f9b8cfddec95cfb3fd723392823033a462fb47dd4541ca4599e3e9f178b"
+        },
+        {
+          "parent": "18327196203092712919",
+          "domain": "joint_shift",
+          "classification": "INFEASIBLE_WITHIN_REGISTERED_ABSTRACTION",
+          "outcome": "safe_abort",
+          "certificate_digest": "4a60447d35627ada1cead2221fd9292501f45242caf67f206dba6f6d21100b60"
+        },
+        {
+          "parent": "10089493023697364839",
+          "domain": "joint_shift",
+          "classification": "INFEASIBLE_WITHIN_REGISTERED_ABSTRACTION",
+          "outcome": "safe_abort",
+          "certificate_digest": "6f103f39068009678479caa2c0c588a7dd685357d0e17b342ae0fff88106f90d"
+        },
+        {
+          "parent": "372364579476735334",
+          "domain": "joint_shift",
+          "classification": "INFEASIBLE_WITHIN_REGISTERED_ABSTRACTION",
+          "outcome": "safe_abort",
+          "certificate_digest": "091f5d919ed5f50a54eb692672224a6732f4e9edc5ee7884e6c3cf233f026562"
+        },
+        {
+          "parent": "71063442679284971",
+          "domain": "joint_shift",
+          "classification": "INFEASIBLE_WITHIN_REGISTERED_ABSTRACTION",
+          "outcome": "safe_abort",
+          "certificate_digest": "d90001f95a97078ab7b2e193fe6d583fefc8784ce04f27737b4ee5b9572fab29"
+        },
+        {
+          "parent": "10634638224580708159",
+          "domain": "joint_shift",
+          "classification": "INFEASIBLE_WITHIN_REGISTERED_ABSTRACTION",
+          "outcome": "safe_abort",
+          "certificate_digest": "873ec9b1ba9e74a672dec80e5906f67f7b0fdd63dbfc88d380083948929d6617"
+        },
+        {
+          "parent": "16111536010864393987",
+          "domain": "joint_shift",
+          "classification": "INFEASIBLE_WITHIN_REGISTERED_ABSTRACTION",
+          "outcome": "safe_abort",
+          "certificate_digest": "f7cd5dd3f3330ec4b5d7e14a60d4f280dc5990e5f8e17c490cb656bc31597624"
+        },
+        {
+          "parent": "8414900714650855384",
+          "domain": "joint_shift",
+          "classification": "INFEASIBLE_WITHIN_REGISTERED_ABSTRACTION",
+          "outcome": "safe_abort",
+          "certificate_digest": "f040a4be650e30c1cc1c264748a397bf69c2dec0977ab20f5aea5680865494ca"
+        },
+        {
+          "parent": "16089673086121508883",
+          "domain": "joint_shift",
+          "classification": "INFEASIBLE_WITHIN_REGISTERED_ABSTRACTION",
+          "outcome": "safe_abort",
+          "certificate_digest": "12e54b771b8adae636283bdedda1da813fd9956efe1862bc75c4c0061b1bd56a"
+        },
+        {
+          "parent": "15626703061012548940",
+          "domain": "joint_shift",
+          "classification": "INFEASIBLE_WITHIN_REGISTERED_ABSTRACTION",
+          "outcome": "safe_abort",
+          "certificate_digest": "c3c72c3347a48c848d974e258eb0964ba4cf0ed440a23a95b27af95ea8d183c1"
+        }
+      ]
+    }
+  },
+  "expanded_run": false,
+  "certified_pilot_parents": 24
+}

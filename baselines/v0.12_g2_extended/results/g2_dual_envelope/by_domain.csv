@@ -1,0 +1,16 @@
+grace,domain,n,started,completed,failed,safe_abort,mean_guards,completion_rate
+0.0,joint_shift,20,0,0,0,0,23.9,0.0
+0.0,nominal,20,0,0,0,0,23.05,0.0
+0.0,out_of_bounds,20,0,0,0,0,24.8,0.0
+0.05,joint_shift,20,0,0,0,0,23.9,0.0
+0.05,nominal,20,0,0,0,0,23.05,0.0
+0.05,out_of_bounds,20,0,0,0,0,24.8,0.0
+0.1,joint_shift,20,0,0,0,0,23.9,0.0
+0.1,nominal,20,0,0,0,0,23.05,0.0
+0.1,out_of_bounds,20,0,0,0,0,24.8,0.0
+0.2,joint_shift,20,0,0,0,0,23.9,0.0
+0.2,nominal,20,0,0,0,0,23.05,0.0
+0.2,out_of_bounds,20,0,0,0,0,24.8,0.0
+0.4,joint_shift,20,0,0,0,0,23.9,0.0
+0.4,nominal,20,0,0,0,0,23.05,0.0
+0.4,out_of_bounds,20,1,0,0,1,24.65,0.0

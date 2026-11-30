@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "focused_tests": 18,
+  "test_command": "PYTHONDONTWRITEBYTECODE=1 OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 python -m pytest -q workcell_r_v10/tests/test_slam_contracts.py",
+  "pytest_exit_code": 0,
+  "pytest_elapsed_seconds": 1.65,
+  "test_source_sha256": "5f4a90cb14b4efa3e5d30a15782c91669da7d7a405f78385d567395a24daeffd",
+  "frozen_native_protocol_source_checks": 16,
+  "completed_new_native_runs": 0,
+  "failed_new_native_attempts": 2,
+  "replay_verification_sha256": "a423c21f511a326e4146b8aab916723f7991776871a886383530c2bb0f879f0b"
+}

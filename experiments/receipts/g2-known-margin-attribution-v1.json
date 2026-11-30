@@ -1,0 +1,223 @@
+{
+  "status": "PASS",
+  "diagnostic_id": "v0.12-g2-known-margin-attribution-v1",
+  "source_benchmark": "v0.12-g2-global",
+  "evidence": "development_paired_counterfactual",
+  "independent_parents": 400,
+  "policy_rows": 800,
+  "benchmark_config": {
+    "benchmark_id": "v0.12-g2-global",
+    "obstacle_max_speed_mps": 4.0,
+    "obstacle_max_acceleration_mps2": 16.0,
+    "actuator_catalog": [
+      {
+        "delay_s": 0.04,
+        "retreat_deceleration_mps2": 8.0
+      },
+      {
+        "delay_s": 0.1,
+        "retreat_deceleration_mps2": 8.0
+      },
+      {
+        "delay_s": 0.04,
+        "retreat_deceleration_mps2": 4.0
+      },
+      {
+        "delay_s": 0.1,
+        "retreat_deceleration_mps2": 4.0
+      }
+    ],
+    "task_deadline_s": 5.0,
+    "clearance_m": 0.4,
+    "required_margin_m": 0.005,
+    "full_dwell_required": true,
+    "home_return_required": true,
+    "release_status": "formal_global_g2_failed",
+    "known_completed_f0": 0,
+    "known_completed_fexp": 0,
+    "known_parent_count_per_policy": 400
+  },
+  "full_additional_sensor_inflation_m": 0.060621778264910706,
+  "timing": {
+    "planning_s": 0.02,
+    "monitor_s": 0.1,
+    "mode": "conditional_reserved_compute_model",
+    "measured_scope": "instrumented replay wall time; see run report for host and worker count",
+    "selector": "not executed"
+  },
+  "frozen_rows_lf_sha256": "c9d5522b3980f5ebe729abf527aa277bf4d477b0f118fb9ca7bf6b1f77c9c9a9",
+  "replay_sha256": "4759d69434a92deb998b50e62413c01c5d37510d49084c7cf37c1243de9b0409",
+  "margins_sha256": "993f331c5689220cee779b5a152e9741bc7b2dcaba738b627eff845fe5ba5dbb",
+  "results": {
+    "F0_global_reference": {
+      "independent_parents": 400,
+      "started": 400,
+      "completed": 0,
+      "failed": 0,
+      "safe_abort": 400,
+      "deferred": 0,
+      "completion_rate": 0.0,
+      "failure_rate": 0.0,
+      "started_failure_rate": 0.0,
+      "observations": 17403,
+      "guards": 5658,
+      "controller_decision_ms": {
+        "p50": 40.96360001130961,
+        "p95": 85.17370000190566,
+        "p99": 99.88372599298613
+      },
+      "measured_over_20ms": 4726,
+      "enforced_watchdog_misses": 0,
+      "first_abort_reasons": {
+        "clearance_bound": 400
+      },
+      "first_monitor_clearance": {
+        "global": {
+          "events": 400,
+          "allowed": 0,
+          "finite_pairs": 400,
+          "median_delta_mm": 0.0
+        },
+        "motion": {
+          "events": 400,
+          "allowed": 72,
+          "finite_pairs": 400,
+          "median_delta_mm": 3.739665745884635
+        },
+        "actuator": {
+          "events": 400,
+          "allowed": 122,
+          "finite_pairs": 400,
+          "median_delta_mm": 89.28673558873467
+        },
+        "timing": {
+          "events": 400,
+          "allowed": 34,
+          "finite_pairs": 400,
+          "median_delta_mm": 66.7967402968631
+        },
+        "sensor": {
+          "events": 400,
+          "allowed": 0,
+          "finite_pairs": 400,
+          "median_delta_mm": 0.0
+        },
+        "geometry": {
+          "events": 400,
+          "allowed": 0,
+          "finite_pairs": 400,
+          "median_delta_mm": 0.0
+        },
+        "map": {
+          "events": 400,
+          "allowed": 0,
+          "finite_pairs": 400,
+          "median_delta_mm": 0.0
+        },
+        "MA": {
+          "events": 400,
+          "allowed": 235,
+          "finite_pairs": 400,
+          "median_delta_mm": 100.90444425635681
+        },
+        "MA-T": {
+          "events": 400,
+          "allowed": 400,
+          "finite_pairs": 400,
+          "median_delta_mm": 194.17480948247072
+        },
+        "MAST": {
+          "events": 400,
+          "allowed": 400,
+          "finite_pairs": 400,
+          "median_delta_mm": 204.34479993252353
+        }
+      }
+    },
+    "FEXP_expanded_library": {
+      "independent_parents": 400,
+      "started": 400,
+      "completed": 0,
+      "failed": 0,
+      "safe_abort": 400,
+      "deferred": 0,
+      "completion_rate": 0.0,
+      "failure_rate": 0.0,
+      "started_failure_rate": 0.0,
+      "observations": 19098,
+      "guards": 6365,
+      "controller_decision_ms": {
+        "p50": 83.21229997090995,
+        "p95": 141.44152003573248,
+        "p99": 166.92254003137347
+      },
+      "measured_over_20ms": 5615,
+      "enforced_watchdog_misses": 0,
+      "first_abort_reasons": {
+        "clearance_bound": 400
+      },
+      "first_monitor_clearance": {
+        "global": {
+          "events": 400,
+          "allowed": 0,
+          "finite_pairs": 400,
+          "median_delta_mm": 0.0
+        },
+        "motion": {
+          "events": 400,
+          "allowed": 75,
+          "finite_pairs": 400,
+          "median_delta_mm": 3.739665745884635
+        },
+        "actuator": {
+          "events": 400,
+          "allowed": 126,
+          "finite_pairs": 400,
+          "median_delta_mm": 89.28673558873467
+        },
+        "timing": {
+          "events": 400,
+          "allowed": 40,
+          "finite_pairs": 400,
+          "median_delta_mm": 66.79674029686299
+        },
+        "sensor": {
+          "events": 400,
+          "allowed": 0,
+          "finite_pairs": 400,
+          "median_delta_mm": 0.0
+        },
+        "geometry": {
+          "events": 400,
+          "allowed": 0,
+          "finite_pairs": 400,
+          "median_delta_mm": 0.0
+        },
+        "map": {
+          "events": 400,
+          "allowed": 0,
+          "finite_pairs": 400,
+          "median_delta_mm": 0.0
+        },
+        "MA": {
+          "events": 400,
+          "allowed": 238,
+          "finite_pairs": 400,
+          "median_delta_mm": 101.1170708781745
+        },
+        "MA-T": {
+          "events": 400,
+          "allowed": 400,
+          "finite_pairs": 400,
+          "median_delta_mm": 200.52180768358
+        },
+        "MAST": {
+          "events": 400,
+          "allowed": 400,
+          "finite_pairs": 400,
+          "median_delta_mm": 211.28826735516918
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "status": "ACCURACY_RECOMPUTATION_PASS",
+  "checks": 541,
+  "compared_metric_blocks": 32,
+  "max_absolute_numeric_difference": 0.0,
+  "summary_sha256": "1aad4f6f940e839337cb04f09c3f393bb29ec4c45c71d29e1d9496e789deeaee",
+  "source_sha256": {
+    "workcell_r_v10/real_slam/rescore_accuracy_portable.py": "0db8492e892ab54048c939bfeb761810c1591354fca29e1d9993eb7d9577de77",
+    "workcell_r_v09/real_slam/benchmark.py": "921ffd995ac7d15b686ea45f9445cd01afc9cf2a969abf38fab1634e62e05523",
+    "workcell_r_v09/real_slam/reference_data/fr2_desk_groundtruth.txt": "0d8e0119a4e9592b886c5ca954472c3270c01814dd2059fbe196d5c24c8f3d17"
+  },
+  "ground_truth_use": "evaluation-only after native tracking; no transform sent to TaskFrameGate",
+  "scope": "raw recorded online/final pose and common-timestamp ATE/RPE recomputation with the frozen evaluator; not a new native run or a second independent metric implementation"
+}

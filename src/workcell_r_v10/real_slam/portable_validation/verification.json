@@ -1,0 +1,74 @@
+{
+  "status": "PORTABLE_RELOCATION_PASS",
+  "included_file_count": 171,
+  "included_bytes": 10249897,
+  "input_manifest_sha256": "7bd587d9cd363e90ef45769dd58efdf23d7dd781fe64a9cbce03f630364d0f84",
+  "commands": [
+    {
+      "name": "contract_tests",
+      "command": [
+        "python",
+        "-m",
+        "pytest",
+        "-q",
+        "workcell_r_v10/tests/test_slam_contracts.py"
+      ],
+      "returncode": 0,
+      "wall_seconds": 0.8596915589987475
+    },
+    {
+      "name": "contract_replay",
+      "command": [
+        "python",
+        "-m",
+        "workcell_r_v10.real_slam.replay_contracts"
+      ],
+      "returncode": 0,
+      "wall_seconds": 2.6315485529994476
+    },
+    {
+      "name": "native_raw_audit",
+      "command": [
+        "python",
+        "-m",
+        "workcell_r_v10.real_slam.verify_recovery_logs_portable"
+      ],
+      "returncode": 0,
+      "wall_seconds": 0.2810386210003344
+    },
+    {
+      "name": "accuracy_recomputation",
+      "command": [
+        "python",
+        "-m",
+        "workcell_r_v10.real_slam.rescore_accuracy_portable"
+      ],
+      "returncode": 0,
+      "wall_seconds": 1.7857184280001093
+    }
+  ],
+  "receipts": {
+    "contract_replay": {
+      "status": "PASS",
+      "checks": 30340,
+      "sha256": "a423c21f511a326e4146b8aab916723f7991776871a886383530c2bb0f879f0b"
+    },
+    "native_raw_audit": {
+      "status": "RAW_LOG_PASS",
+      "checks": 27025,
+      "sha256": "884ea0c50d5e2c28f01654b35e6056d5b9174fa1da3f8cf8602914af034c80c6"
+    },
+    "accuracy_recomputation": {
+      "status": "ACCURACY_RECOMPUTATION_PASS",
+      "checks": 541,
+      "sha256": "ba113be9960b94b9da2bcc8925ca7af6dab8057f5f53085cc34c35aca45dfb0f"
+    }
+  },
+  "external_prerequisites_unverified": [
+    "/workspace/scratch/5e23af386ff1/workcell_r_v09/real_slam/sources/ORB_SLAM3/Examples_old/Stereo-Inertial/workcell_rgbd_replay"
+  ],
+  "native_reexecution_verified": false,
+  "scope": "Only inventory-listed regular files were placed under a new root; no external RGB/depth images, native executable, vocabulary or implicit symlink targets were copied. Immutable metadata retains original paths, while the audits resolve included inputs relative to the new root. Recorded-log and same-evaluator accuracy replay only, not native reexecution.",
+  "no_original_receipts_overwritten": true,
+  "input_manifest_path": "workcell_r_v10/real_slam/portable_validation/input_manifest.json"
+}

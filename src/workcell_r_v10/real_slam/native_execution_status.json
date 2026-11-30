@@ -1,0 +1,61 @@
+{
+  "schema_version": "workcell-r-v10-native-execution-status-1",
+  "status": "COMPLETE_VERIFIED",
+  "completed_runs": 8,
+  "failed_attempts": 2,
+  "prior_failed_attempts": 2,
+  "retry_failed_attempts": 0,
+  "planned_retry_runs": 8,
+  "current_retry_complete": true,
+  "latest_summary_path": "workcell_r_v10/real_slam/resource_retry_results/summary.json",
+  "latest_verification_path": "workcell_r_v10/real_slam/resource_retry_results/verification.json",
+  "retry_protocol_sha256": "514939abe0da4c53b129831fd0d1bc790c4622c077dd66b6841c4d66d40f8016",
+  "retry_receipts": [
+    {
+      "name": "blackout_500ms_fifo_r0",
+      "returncode": 0,
+      "elapsed_seconds": 30.86435246899964
+    },
+    {
+      "name": "blackout_500ms_latest_r0",
+      "returncode": 0,
+      "elapsed_seconds": 31.360252436999872
+    },
+    {
+      "name": "blackout_2000ms_fifo_r0",
+      "returncode": 0,
+      "elapsed_seconds": 28.145517570001175
+    },
+    {
+      "name": "blackout_2000ms_latest_r0",
+      "returncode": 0,
+      "elapsed_seconds": 26.991379884999333
+    },
+    {
+      "name": "blackout_2000ms_latest_r1",
+      "returncode": 0,
+      "elapsed_seconds": 27.180493687999842
+    },
+    {
+      "name": "blackout_2000ms_fifo_r1",
+      "returncode": 0,
+      "elapsed_seconds": 28.12979462000112
+    },
+    {
+      "name": "blackout_500ms_latest_r1",
+      "returncode": 0,
+      "elapsed_seconds": 25.436780461001035
+    },
+    {
+      "name": "blackout_500ms_fifo_r1",
+      "returncode": 0,
+      "elapsed_seconds": 28.806616037998538
+    }
+  ],
+  "prior_failure_summaries": [
+    "workcell_r_v10/real_slam/results/failure_summary.json",
+    "workcell_r_v10/real_slam/resource_results/failure_summary.json"
+  ],
+  "contract_replay_verification": "workcell_r_v10/real_slam/contract_replay/verification.json",
+  "scope": "New native retries are separate from preexisting v09 measurement replay and from two preserved failed attempts."
+}

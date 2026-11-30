@@ -1,0 +1,18 @@
+{
+  "inputs": [
+    {
+      "name": "rgbd_dataset_freiburg1_xyz",
+      "url": "https://cvg.cit.tum.de/rgbd/dataset/freiburg1/rgbd_dataset_freiburg1_xyz.tgz",
+      "bytes": 448204271,
+      "sha256": "a0236d97b8c30cd93b653656d2b6c293ff7c982a4130ef2a1a8beecdb124ef98"
+    },
+    {
+      "name": "rgbd_dataset_freiburg2_desk",
+      "url": "https://cvg.cit.tum.de/rgbd/dataset/freiburg2/rgbd_dataset_freiburg2_desk.tgz",
+      "bytes": 1893351095,
+      "sha256": "1a0756d72510a26e26e2a02bf0b6c69c2796619fca531e176fc2e5110173807c"
+    }
+  ],
+  "raw_images_in_package": false,
+  "publisher_checksum_claimed": false
+}

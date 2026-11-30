@@ -1,0 +1,20 @@
+{
+  "benchmark_id": "v0.12-g2-global",
+  "obstacle_max_speed_mps": 4.0,
+  "obstacle_max_acceleration_mps2": 16.0,
+  "actuator_catalog": [
+    {"delay_s": 0.04, "retreat_deceleration_mps2": 8.0},
+    {"delay_s": 0.10, "retreat_deceleration_mps2": 8.0},
+    {"delay_s": 0.04, "retreat_deceleration_mps2": 4.0},
+    {"delay_s": 0.10, "retreat_deceleration_mps2": 4.0}
+  ],
+  "task_deadline_s": 5.0,
+  "clearance_m": 0.4,
+  "required_margin_m": 0.005,
+  "full_dwell_required": true,
+  "home_return_required": true,
+  "release_status": "formal_global_g2_failed",
+  "known_completed_f0": 0,
+  "known_completed_fexp": 0,
+  "known_parent_count_per_policy": 400
+}

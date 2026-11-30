@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "workcell-r-research"
+version = "0.12.1"
+description = "Workcell motion supervision, RGB-D pose freshness, and reproducible evaluation"
+requires-python = ">=3.12,<3.14"
+dependencies = [
+  "numpy==2.3.5",
+  "scipy==1.17.0",
+  "pandas==2.2.3",
+  "scikit-learn==1.8.0",
+  "joblib==1.5.3",
+  "pytest==9.2.0",
+]
+
+[project.urls]
+Repository = "https://github.com/ReviveCoding/workcell-r"
+Issues = "https://github.com/ReviveCoding/workcell-r/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["workcell_r_v08*", "workcell_r_v09*", "workcell_r_v10*", "workcell_r_v11*", "workcell_r_v12*"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["src/workcell_r_v12/tests"]
+addopts = "-ra"

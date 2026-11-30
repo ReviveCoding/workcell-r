@@ -1,0 +1,29 @@
+{
+  "status": "SYNTHETIC_FIXTURE_ONLY",
+  "qualification_status": "BLOCKED_REAL_ACTUATOR_EVIDENCE",
+  "evidence_class": "development integration regression",
+  "reference_benchmark": "v0.12-g2-extended",
+  "independent_test_parents": 2,
+  "test_parents": {"nominal": "4638444009945258099", "out_of_bounds": "5019363772240331631"},
+  "real_devices": 0,
+  "performance_evaluation": false,
+  "validation": {
+    "focused_tests_passed": 7,
+    "repository_tests_passed": 153,
+    "repository_subtests_passed": 9,
+    "preflight": "PASS",
+    "baseline_checks_passed": 28,
+    "baseline_verifier_files": 31,
+    "initial_full_suite": "Two joblib named-pipe access errors in the Windows sandbox and one file timestamp mismatch with identical bytes. Rechecked file contents by SHA-256 and reran the full suite with OMP_NUM_THREADS=1 outside the sandbox."
+  },
+  "reserved_planning_s": 0.02,
+  "monitor_interval_s": 0.1,
+  "runtime_measurement": "Fixed instrumentation clock in regression comparisons. No controller or selector latency study.",
+  "global_catalog_delay_s_deceleration_m_s2": [[0.04,8],[0.10,8],[0.04,4],[0.10,4]],
+  "authorized_fixture_boundaries": {"FAST_AUTH": [0.04,8], "PARTIAL_AUTH": [0.06,6]},
+  "fallback_equivalent_to_global": ["FAST_STATISTICAL_ONLY","FAST_EXPIRED","FAST_OUT_OF_SUPPORT","FAST_PROVENANCE_MISMATCH"],
+  "preintegration_controller_commit": "905b7acd1969571191c4b3d4e47818a0cd98712e",
+  "frozen_baseline_files": 44,
+  "frozen_baseline_digest_method": "SHA-256 over sorted relative POSIX path UTF-8, NUL, and raw SHA-256 file digest for each file",
+  "frozen_baseline_sha256": "9c4fc77e984069042b6cb663319d72e123ceff1351651089d30e9e826734456f"
+}

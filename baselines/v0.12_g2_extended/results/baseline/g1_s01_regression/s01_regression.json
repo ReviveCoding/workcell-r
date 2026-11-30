@@ -1,0 +1,49 @@
+{
+  "scope": "two frozen v0.11 residual-failure parents; development regression only",
+  "global_envelope": {
+    "vmax": 4.0,
+    "amax": 16.0,
+    "actuator_catalog": [
+      [
+        0.04,
+        8.0
+      ],
+      [
+        0.1,
+        8.0
+      ],
+      [
+        0.04,
+        4.0
+      ],
+      [
+        0.1,
+        4.0
+      ]
+    ],
+    "sensor_support_inflation": 0.060621778264910706
+  },
+  "rows": [
+    {
+      "parent": 8981388653760083548,
+      "case": 2,
+      "outcome": "safe_abort",
+      "failed": false,
+      "minimum_margin": 0.19205012879340988,
+      "first_abort_reason": "clearance_bound",
+      "attempts": 1,
+      "reapproaches": 0
+    },
+    {
+      "parent": 8174562516622292000,
+      "case": 2,
+      "outcome": "safe_abort",
+      "failed": false,
+      "minimum_margin": 0.4795876921254194,
+      "first_abort_reason": "clearance_bound",
+      "attempts": 2,
+      "reapproaches": 1
+    }
+  ],
+  "passed": true
+}

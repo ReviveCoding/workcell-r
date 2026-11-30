@@ -1,0 +1,222 @@
+{
+  "status": "SYNTHETIC_FIXTURE_ONLY",
+  "qualification_status": "BLOCKED_REAL_ACTUATOR_EVIDENCE",
+  "real_devices": 0,
+  "real_sessions": 0,
+  "physical_authorizations": 0,
+  "statistics": {
+    "counts": {
+      "sessions": 80,
+      "parents": 80,
+      "samples": 640,
+      "split_disjoint": true,
+      "devices": 40,
+      "dataset_digest": "31cda533678f1d7aafc0b6d086b8bedd70d779fd77a6b6d4282dba6cbc0c3e8c"
+    },
+    "split": {
+      "train": {
+        "devices": 12,
+        "sessions": 24,
+        "commands": 192
+      },
+      "calibration": {
+        "devices": 20,
+        "sessions": 40,
+        "commands": 320
+      },
+      "test": {
+        "devices": 8,
+        "sessions": 16,
+        "commands": 128
+      }
+    },
+    "method": "disjoint devices and sessions; causal arrived history; one-sided device-max rank 20/20",
+    "measured_target": "mean deceleration over stop; physical lower bound requires independent evidence",
+    "models": {
+      "last_valid": {
+        "metrics": {
+          "delay_s": {
+            "mae": 0.01152266086237823,
+            "one_sided_coverage": 1.0,
+            "width_from_point": 0.01683665695306713,
+            "session_coverage": 1.0
+          },
+          "deceleration_m_s2": {
+            "mae": 0.9216956164941537,
+            "one_sided_coverage": 1.0,
+            "width_from_point": 2.1682063630303796,
+            "session_coverage": 1.0
+          }
+        },
+        "status": "STATISTICAL_ONLY",
+        "evidence_status": "SYNTHETIC_FIXTURE_ONLY",
+        "physically_authorized": false,
+        "joint_session_coverage": 1.0,
+        "prediction_and_bound_runtime_s": 7.499998901039362e-06,
+        "commands": 128,
+        "out_of_support_rate": 0.0703125,
+        "missing_required_rate": 0.0,
+        "missing_optional_electrical_rate": 0.125,
+        "missing_history_rate": 0.125
+      },
+      "ewma": {
+        "metrics": {
+          "delay_s": {
+            "mae": 0.010894940991723228,
+            "one_sided_coverage": 0.9921875,
+            "width_from_point": 0.014560219630717117,
+            "session_coverage": 0.9375
+          },
+          "deceleration_m_s2": {
+            "mae": 0.8554277014411145,
+            "one_sided_coverage": 1.0,
+            "width_from_point": 2.1682063630303796,
+            "session_coverage": 1.0
+          }
+        },
+        "status": "STATISTICAL_ONLY",
+        "evidence_status": "SYNTHETIC_FIXTURE_ONLY",
+        "physically_authorized": false,
+        "joint_session_coverage": 0.9375,
+        "prediction_and_bound_runtime_s": 6.100046448409557e-06,
+        "commands": 128,
+        "out_of_support_rate": 0.0703125,
+        "missing_required_rate": 0.0,
+        "missing_optional_electrical_rate": 0.125,
+        "missing_history_rate": 0.125
+      },
+      "condition_ridge": {
+        "metrics": {
+          "delay_s": {
+            "mae": 0.0027556316614388773,
+            "one_sided_coverage": 0.984375,
+            "width_from_point": 0.0055093709915975675,
+            "session_coverage": 0.875
+          },
+          "deceleration_m_s2": {
+            "mae": 0.14880887476904503,
+            "one_sided_coverage": 1.0,
+            "width_from_point": 0.47964279165678825,
+            "session_coverage": 1.0
+          }
+        },
+        "status": "STATISTICAL_ONLY",
+        "evidence_status": "SYNTHETIC_FIXTURE_ONLY",
+        "physically_authorized": false,
+        "joint_session_coverage": 0.875,
+        "prediction_and_bound_runtime_s": 0.00017850002041086555,
+        "commands": 128,
+        "out_of_support_rate": 0.0703125,
+        "missing_required_rate": 0.0,
+        "missing_optional_electrical_rate": 0.125,
+        "missing_history_rate": 0.125
+      },
+      "history_ridge": {
+        "metrics": {
+          "delay_s": {
+            "mae": 0.0015039292374775686,
+            "one_sided_coverage": 0.9609375,
+            "width_from_point": 0.002589638910592676,
+            "session_coverage": 0.875
+          },
+          "deceleration_m_s2": {
+            "mae": 0.07732821660242487,
+            "one_sided_coverage": 0.984375,
+            "width_from_point": 0.2611454352297029,
+            "session_coverage": 0.9375
+          }
+        },
+        "status": "STATISTICAL_ONLY",
+        "evidence_status": "SYNTHETIC_FIXTURE_ONLY",
+        "physically_authorized": false,
+        "joint_session_coverage": 0.8125,
+        "prediction_and_bound_runtime_s": 0.00015630002599209547,
+        "commands": 128,
+        "out_of_support_rate": 0.0703125,
+        "missing_required_rate": 0.0,
+        "missing_optional_electrical_rate": 0.125,
+        "missing_history_rate": 0.125
+      }
+    }
+  },
+  "diagnostic": {
+    "independent_parents": 400,
+    "decisions_per_case": 800,
+    "first_monitor_pass": {
+      "F0_global_reference": {
+        "global": 0,
+        "fast": 122,
+        "partial": 44,
+        "statistical": 0,
+        "expired": 0,
+        "out_of_support": 0,
+        "mismatch": 0
+      },
+      "FEXP_expanded_library": {
+        "global": 0,
+        "fast": 126,
+        "partial": 49,
+        "statistical": 0,
+        "expired": 0,
+        "out_of_support": 0,
+        "mismatch": 0
+      }
+    },
+    "global_catalog_fallback_counts": {
+      "global": 800,
+      "fast": 0,
+      "partial": 0,
+      "statistical": 800,
+      "expired": 800,
+      "out_of_support": 800,
+      "mismatch": 800
+    },
+    "replay_sha256": "4759d69434a92deb998b50e62413c01c5d37510d49084c7cf37c1243de9b0409"
+  },
+  "diagnostic_id": "v0.12-track-b1-actuator-qualification-hardening-v1",
+  "source_benchmark": "v0.12-g2-global",
+  "source_sha256_lf": {
+    "src/workcell_r_v12/actuator_qualification.py": "00f8490236e8c4607a41f2d5604ef1f284bcd26142e2d82419b7e00a567ad80f",
+    "src/workcell_r_v12/supervisor.py": "853e399b11114a71fe033d61285db172364183ddc1661f436cff07d4ebc3d16a",
+    "src/workcell_r_v12/contracts.py": "dba64dfeb0f9c3e6dbcae4c3182f831e881f1b0d086673437b828444bbc0ac72",
+    "src/workcell_r_v12/specialty.py": "c79ffc1c0bd81c7fe5d8381a72035781b66ee43ef371d7ba3b4c5cff6b28265d",
+    "src/workcell_r_v12/controller.py": "beb14cef2bc482e7a22c4c7edffa596b738fd14287a7f01d108a2888242d1924",
+    "src/workcell_r_v08/physics.py": "14506f85ccbe09ee16b721e901212a469a955627e2fa2a24c718bd006da0dd97",
+    "src/workcell_r_v12/margin_attribution.py": "218edc9af4b52391b9878c81dfd6e160f34198653e706c1d96d901eb6972cbeb",
+    "src/workcell_r_v12/feasibility_v12.py": "0b94d58b97b26909baa453e19c6b54a8d7cc5893e1f4bcf7ec73e47d9902b65d",
+    "experiments/analyze_margin_rejections.py": "75f8ded82049fbeb06f41f82392cfb54122960d75c98c7a2535a246c0dc4cec3",
+    "experiments/capture_margin_rejections.py": "5e48354a6322673906b143443732905b265b455bec5f9e8a76512586b4eac2f2",
+    "src/workcell_r_v12/tests/test_actuator_qualification.py": "f4cf15a91e293e2b7759f257faafe22f4e9e25adf24d7eff8bf95ce9b0fad495",
+    "src/workcell_r_v12/tests/test_v12_contracts.py": "ed98a95f30a1580882cd96bc9037d2c0401706ec3d77cb7e9aac131184f0f9da",
+    "experiments/actuator_qualification_fixture.py": "5e0403030e8419dd3f4f3ceb674d5e1a4a37be4762c7c28bcce6fc0b2edf8fd5",
+    "experiments/verify_actuator_qualification.py": "0bec1c0506d2e8be5877f885ed481a9b3b18d4acc9d3ca5634ec3308156f36b9",
+    "experiments/ACTUATOR_QUALIFICATION_HARDENING.md": "d9c19bcb7df7618d28f8f2c24c146d606d7cbb0d9c47ca9f512afea6e1ac02e9",
+    "experiments/receipts/g2-known-margin-attribution-v1.json": "7894f8986261ab8e538b57ce37e6c1383f46f8cf989a826687de6f767b614f9b",
+    "experiments/receipts/actuator-qualification-v1.json": "d011b2bb35e27e84978b104a9faadd110fb512416e865102175fb309469b185b",
+    "baselines/v0.12_g2_extended/verification/portable_result_verification.json": "21b5896087026f4ac30ddfe133ca69a466e40c51bf80304651124897466d7d6f"
+  },
+  "validation": {
+    "preflight": {
+      "exit_code": 0,
+      "log_sha256": "be92af12bb4f574c0c29a87d5580d10f219e6f402730ba91b22693170545db9e"
+    },
+    "test": {
+      "exit_code": 0,
+      "log_sha256": "f878e263581742266cee21f030c49cd07f685fd13d23d8bc13ea2deff8614d61",
+      "passed": 146,
+      "subtests": 9
+    },
+    "verify-baseline": {
+      "exit_code": 0,
+      "log_sha256": "ebcd78f597c92a44f9a9813d243c19faa9ccdb076d33a58e956f52c81e813484",
+      "checks": 28,
+      "files": 31
+    }
+  },
+  "limitations": [
+    "Mock authorization is a separate software test vector.",
+    "One-sided statistical coverage concerns simulated mean braking targets.",
+    "First-monitor approval measures one decision; no task completion was evaluated.",
+    "Physical use requires independently authorized full-retreat evidence."
+  ]
+}

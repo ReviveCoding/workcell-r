@@ -1,0 +1,108 @@
+{
+  "known": [
+    {
+      "arm": "MA-T",
+      "n": 400,
+      "completed": 72,
+      "failed": 0,
+      "started": 400,
+      "completion_rate": 0.18
+    },
+    {
+      "arm": "MAST",
+      "n": 400,
+      "completed": 76,
+      "failed": 0,
+      "started": 400,
+      "completion_rate": 0.19
+    }
+  ],
+  "all": [
+    {
+      "arm": "MA-T",
+      "n": 600,
+      "completed": 161,
+      "failed": 24,
+      "completion_rate": 0.2683333333333333
+    },
+    {
+      "arm": "MAST",
+      "n": 600,
+      "completed": 165,
+      "failed": 24,
+      "completion_rate": 0.275
+    }
+  ],
+  "by_domain": [
+    {
+      "arm": "MA-T",
+      "domain": "joint_shift",
+      "n": 200,
+      "started": 200,
+      "completed": 37,
+      "failed": 0,
+      "safe_abort": 163,
+      "mean_guards": 33.55,
+      "completion_rate": 0.185
+    },
+    {
+      "arm": "MA-T",
+      "domain": "nominal",
+      "n": 200,
+      "started": 200,
+      "completed": 35,
+      "failed": 0,
+      "safe_abort": 165,
+      "mean_guards": 32.51,
+      "completion_rate": 0.175
+    },
+    {
+      "arm": "MA-T",
+      "domain": "out_of_bounds",
+      "n": 200,
+      "started": 200,
+      "completed": 89,
+      "failed": 24,
+      "safe_abort": 87,
+      "mean_guards": 40.015,
+      "completion_rate": 0.445
+    },
+    {
+      "arm": "MAST",
+      "domain": "joint_shift",
+      "n": 200,
+      "started": 200,
+      "completed": 38,
+      "failed": 0,
+      "safe_abort": 162,
+      "mean_guards": 33.88,
+      "completion_rate": 0.19
+    },
+    {
+      "arm": "MAST",
+      "domain": "nominal",
+      "n": 200,
+      "started": 200,
+      "completed": 38,
+      "failed": 0,
+      "safe_abort": 162,
+      "mean_guards": 33.295,
+      "completion_rate": 0.19
+    },
+    {
+      "arm": "MAST",
+      "domain": "out_of_bounds",
+      "n": 200,
+      "started": 200,
+      "completed": 89,
+      "failed": 24,
+      "safe_abort": 87,
+      "mean_guards": 39.52,
+      "completion_rate": 0.445
+    }
+  ],
+  "thresholds": {
+    "known_min": 20,
+    "all_min": 30
+  }
+}

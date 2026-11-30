@@ -1,0 +1,482 @@
+[
+  {
+    "at_utc": "2026-11-26T17:51:08.048310+00:00",
+    "mem_total_bytes": 10451423232,
+    "mem_available_bytes": 5241118720,
+    "swap_total_bytes": 0,
+    "load_average": [
+      5.55712890625,
+      7.37158203125,
+      14.484375
+    ],
+    "rlimit_as": [
+      -1,
+      -1
+    ],
+    "rlimit_data": [
+      -1,
+      -1
+    ],
+    "rlimit_cpu": [
+      -1,
+      -1
+    ],
+    "cgroup": "0::/",
+    "cgroup_mounts": [],
+    "cgroup_limits_inspectable": false,
+    "cgroup_limit_conclusion": "unavailable; no conclusion that no cgroup limit exists",
+    "elapsed_seconds": 0.0008705399995960761,
+    "sampled_native_rss_bytes": 90112,
+    "sampled_native_vmpeak_bytes": 454656
+  },
+  {
+    "at_utc": "2026-11-26T17:51:10.049155+00:00",
+    "mem_total_bytes": 10451423232,
+    "mem_available_bytes": 5126750208,
+    "swap_total_bytes": 0,
+    "load_average": [
+      5.55712890625,
+      7.37158203125,
+      14.484375
+    ],
+    "rlimit_as": [
+      -1,
+      -1
+    ],
+    "rlimit_data": [
+      -1,
+      -1
+    ],
+    "rlimit_cpu": [
+      -1,
+      -1
+    ],
+    "cgroup": "0::/",
+    "cgroup_mounts": [],
+    "cgroup_limits_inspectable": false,
+    "cgroup_limit_conclusion": "unavailable; no conclusion that no cgroup limit exists",
+    "elapsed_seconds": 2.0018833270005416,
+    "sampled_native_rss_bytes": 192126976,
+    "sampled_native_vmpeak_bytes": 589615104
+  },
+  {
+    "at_utc": "2026-11-26T17:51:12.050081+00:00",
+    "mem_total_bytes": 10451423232,
+    "mem_available_bytes": 5011251200,
+    "swap_total_bytes": 0,
+    "load_average": [
+      5.55712890625,
+      7.37158203125,
+      14.484375
+    ],
+    "rlimit_as": [
+      -1,
+      -1
+    ],
+    "rlimit_data": [
+      -1,
+      -1
+    ],
+    "rlimit_cpu": [
+      -1,
+      -1
+    ],
+    "cgroup": "0::/",
+    "cgroup_mounts": [],
+    "cgroup_limits_inspectable": false,
+    "cgroup_limit_conclusion": "unavailable; no conclusion that no cgroup limit exists",
+    "elapsed_seconds": 4.002776653000183,
+    "sampled_native_rss_bytes": 311156736,
+    "sampled_native_vmpeak_bytes": 659902464
+  },
+  {
+    "at_utc": "2026-11-26T17:51:14.053027+00:00",
+    "mem_total_bytes": 10451423232,
+    "mem_available_bytes": 4920741888,
+    "swap_total_bytes": 0,
+    "load_average": [
+      5.5927734375,
+      7.3486328125,
+      14.4384765625
+    ],
+    "rlimit_as": [
+      -1,
+      -1
+    ],
+    "rlimit_data": [
+      -1,
+      -1
+    ],
+    "rlimit_cpu": [
+      -1,
+      -1
+    ],
+    "cgroup": "0::/",
+    "cgroup_mounts": [],
+    "cgroup_limits_inspectable": false,
+    "cgroup_limit_conclusion": "unavailable; no conclusion that no cgroup limit exists",
+    "elapsed_seconds": 6.005749886000558,
+    "sampled_native_rss_bytes": 404729856,
+    "sampled_native_vmpeak_bytes": 715051008
+  },
+  {
+    "at_utc": "2026-11-26T17:51:16.054030+00:00",
+    "mem_total_bytes": 10451423232,
+    "mem_available_bytes": 4773859328,
+    "swap_total_bytes": 0,
+    "load_average": [
+      5.5927734375,
+      7.3486328125,
+      14.4384765625
+    ],
+    "rlimit_as": [
+      -1,
+      -1
+    ],
+    "rlimit_data": [
+      -1,
+      -1
+    ],
+    "rlimit_cpu": [
+      -1,
+      -1
+    ],
+    "cgroup": "0::/",
+    "cgroup_mounts": [],
+    "cgroup_limits_inspectable": false,
+    "cgroup_limit_conclusion": "unavailable; no conclusion that no cgroup limit exists",
+    "elapsed_seconds": 8.006713081000271,
+    "sampled_native_rss_bytes": 525205504,
+    "sampled_native_vmpeak_bytes": 807776256
+  },
+  {
+    "at_utc": "2026-11-26T17:51:18.054969+00:00",
+    "mem_total_bytes": 10451423232,
+    "mem_available_bytes": 4754898944,
+    "swap_total_bytes": 0,
+    "load_average": [
+      5.62548828125,
+      7.326171875,
+      14.39306640625
+    ],
+    "rlimit_as": [
+      -1,
+      -1
+    ],
+    "rlimit_data": [
+      -1,
+      -1
+    ],
+    "rlimit_cpu": [
+      -1,
+      -1
+    ],
+    "cgroup": "0::/",
+    "cgroup_mounts": [],
+    "cgroup_limits_inspectable": false,
+    "cgroup_limit_conclusion": "unavailable; no conclusion that no cgroup limit exists",
+    "elapsed_seconds": 10.00762143800057,
+    "sampled_native_rss_bytes": 547831808,
+    "sampled_native_vmpeak_bytes": 1017184256
+  },
+  {
+    "at_utc": "2026-11-26T17:51:20.055844+00:00",
+    "mem_total_bytes": 10451423232,
+    "mem_available_bytes": 4736335872,
+    "swap_total_bytes": 0,
+    "load_average": [
+      5.62548828125,
+      7.326171875,
+      14.39306640625
+    ],
+    "rlimit_as": [
+      -1,
+      -1
+    ],
+    "rlimit_data": [
+      -1,
+      -1
+    ],
+    "rlimit_cpu": [
+      -1,
+      -1
+    ],
+    "cgroup": "0::/",
+    "cgroup_mounts": [],
+    "cgroup_limits_inspectable": false,
+    "cgroup_limit_conclusion": "unavailable; no conclusion that no cgroup limit exists",
+    "elapsed_seconds": 12.008471687000565,
+    "sampled_native_rss_bytes": 554598400,
+    "sampled_native_vmpeak_bytes": 1017184256
+  },
+  {
+    "at_utc": "2026-11-26T17:51:22.056685+00:00",
+    "mem_total_bytes": 10451423232,
+    "mem_available_bytes": 4743954432,
+    "swap_total_bytes": 0,
+    "load_average": [
+      5.62548828125,
+      7.326171875,
+      14.39306640625
+    ],
+    "rlimit_as": [
+      -1,
+      -1
+    ],
+    "rlimit_data": [
+      -1,
+      -1
+    ],
+    "rlimit_cpu": [
+      -1,
+      -1
+    ],
+    "cgroup": "0::/",
+    "cgroup_mounts": [],
+    "cgroup_limits_inspectable": false,
+    "cgroup_limit_conclusion": "unavailable; no conclusion that no cgroup limit exists",
+    "elapsed_seconds": 14.00935509699957,
+    "sampled_native_rss_bytes": 559702016,
+    "sampled_native_vmpeak_bytes": 1017184256
+  },
+  {
+    "at_utc": "2026-11-26T17:51:24.057632+00:00",
+    "mem_total_bytes": 10451423232,
+    "mem_available_bytes": 4740067328,
+    "swap_total_bytes": 0,
+    "load_average": [
+      5.65576171875,
+      7.3037109375,
+      14.34765625
+    ],
+    "rlimit_as": [
+      -1,
+      -1
+    ],
+    "rlimit_data": [
+      -1,
+      -1
+    ],
+    "rlimit_cpu": [
+      -1,
+      -1
+    ],
+    "cgroup": "0::/",
+    "cgroup_mounts": [],
+    "cgroup_limits_inspectable": false,
+    "cgroup_limit_conclusion": "unavailable; no conclusion that no cgroup limit exists",
+    "elapsed_seconds": 16.010275814000124,
+    "sampled_native_rss_bytes": 563277824,
+    "sampled_native_vmpeak_bytes": 1017184256
+  },
+  {
+    "at_utc": "2026-11-26T17:51:26.058339+00:00",
+    "mem_total_bytes": 10451423232,
+    "mem_available_bytes": 4855193600,
+    "swap_total_bytes": 0,
+    "load_average": [
+      5.65576171875,
+      7.3037109375,
+      14.34765625
+    ],
+    "rlimit_as": [
+      -1,
+      -1
+    ],
+    "rlimit_data": [
+      -1,
+      -1
+    ],
+    "rlimit_cpu": [
+      -1,
+      -1
+    ],
+    "cgroup": "0::/",
+    "cgroup_mounts": [],
+    "cgroup_limits_inspectable": false,
+    "cgroup_limit_conclusion": "unavailable; no conclusion that no cgroup limit exists",
+    "elapsed_seconds": 18.01094325200029,
+    "sampled_native_rss_bytes": 570589184,
+    "sampled_native_vmpeak_bytes": 1017184256
+  },
+  {
+    "at_utc": "2026-11-26T17:51:28.059052+00:00",
+    "mem_total_bytes": 10451423232,
+    "mem_available_bytes": 4848242688,
+    "swap_total_bytes": 0,
+    "load_average": [
+      5.60302734375,
+      7.26513671875,
+      14.29736328125
+    ],
+    "rlimit_as": [
+      -1,
+      -1
+    ],
+    "rlimit_data": [
+      -1,
+      -1
+    ],
+    "rlimit_cpu": [
+      -1,
+      -1
+    ],
+    "cgroup": "0::/",
+    "cgroup_mounts": [],
+    "cgroup_limits_inspectable": false,
+    "cgroup_limit_conclusion": "unavailable; no conclusion that no cgroup limit exists",
+    "elapsed_seconds": 20.01169722799932,
+    "sampled_native_rss_bytes": 576700416,
+    "sampled_native_vmpeak_bytes": 1017184256
+  },
+  {
+    "at_utc": "2026-11-26T17:51:30.059745+00:00",
+    "mem_total_bytes": 10451423232,
+    "mem_available_bytes": 4769697792,
+    "swap_total_bytes": 0,
+    "load_average": [
+      5.60302734375,
+      7.26513671875,
+      14.29736328125
+    ],
+    "rlimit_as": [
+      -1,
+      -1
+    ],
+    "rlimit_data": [
+      -1,
+      -1
+    ],
+    "rlimit_cpu": [
+      -1,
+      -1
+    ],
+    "cgroup": "0::/",
+    "cgroup_mounts": [],
+    "cgroup_limits_inspectable": false,
+    "cgroup_limit_conclusion": "unavailable; no conclusion that no cgroup limit exists",
+    "elapsed_seconds": 22.012341755000307,
+    "sampled_native_rss_bytes": 579932160,
+    "sampled_native_vmpeak_bytes": 1017184256
+  },
+  {
+    "at_utc": "2026-11-26T17:51:32.060444+00:00",
+    "mem_total_bytes": 10451423232,
+    "mem_available_bytes": 4735746048,
+    "swap_total_bytes": 0,
+    "load_average": [
+      5.60302734375,
+      7.26513671875,
+      14.29736328125
+    ],
+    "rlimit_as": [
+      -1,
+      -1
+    ],
+    "rlimit_data": [
+      -1,
+      -1
+    ],
+    "rlimit_cpu": [
+      -1,
+      -1
+    ],
+    "cgroup": "0::/",
+    "cgroup_mounts": [],
+    "cgroup_limits_inspectable": false,
+    "cgroup_limit_conclusion": "unavailable; no conclusion that no cgroup limit exists",
+    "elapsed_seconds": 24.01305421899997,
+    "sampled_native_rss_bytes": 584359936,
+    "sampled_native_vmpeak_bytes": 1017184256
+  },
+  {
+    "at_utc": "2026-11-26T17:51:34.061125+00:00",
+    "mem_total_bytes": 10451423232,
+    "mem_available_bytes": 4732760064,
+    "swap_total_bytes": 0,
+    "load_average": [
+      5.63525390625,
+      7.24365234375,
+      14.25244140625
+    ],
+    "rlimit_as": [
+      -1,
+      -1
+    ],
+    "rlimit_data": [
+      -1,
+      -1
+    ],
+    "rlimit_cpu": [
+      -1,
+      -1
+    ],
+    "cgroup": "0::/",
+    "cgroup_mounts": [],
+    "cgroup_limits_inspectable": false,
+    "cgroup_limit_conclusion": "unavailable; no conclusion that no cgroup limit exists",
+    "elapsed_seconds": 26.013767018999715,
+    "sampled_native_rss_bytes": 586539008,
+    "sampled_native_vmpeak_bytes": 1017184256
+  },
+  {
+    "at_utc": "2026-11-26T17:51:36.061777+00:00",
+    "mem_total_bytes": 10451423232,
+    "mem_available_bytes": 4743536640,
+    "swap_total_bytes": 0,
+    "load_average": [
+      5.63525390625,
+      7.24365234375,
+      14.25244140625
+    ],
+    "rlimit_as": [
+      -1,
+      -1
+    ],
+    "rlimit_data": [
+      -1,
+      -1
+    ],
+    "rlimit_cpu": [
+      -1,
+      -1
+    ],
+    "cgroup": "0::/",
+    "cgroup_mounts": [],
+    "cgroup_limits_inspectable": false,
+    "cgroup_limit_conclusion": "unavailable; no conclusion that no cgroup limit exists",
+    "elapsed_seconds": 28.014378410000063,
+    "sampled_native_rss_bytes": 587214848,
+    "sampled_native_vmpeak_bytes": 1017184256
+  },
+  {
+    "at_utc": "2026-11-26T17:51:38.064294+00:00",
+    "mem_total_bytes": 10451423232,
+    "mem_available_bytes": 4740812800,
+    "swap_total_bytes": 0,
+    "load_average": [
+      5.66455078125,
+      7.22265625,
+      14.2080078125
+    ],
+    "rlimit_as": [
+      -1,
+      -1
+    ],
+    "rlimit_data": [
+      -1,
+      -1
+    ],
+    "rlimit_cpu": [
+      -1,
+      -1
+    ],
+    "cgroup": "0::/",
+    "cgroup_mounts": [],
+    "cgroup_limits_inspectable": false,
+    "cgroup_limit_conclusion": "unavailable; no conclusion that no cgroup limit exists",
+    "elapsed_seconds": 30.017046856999514,
+    "sampled_native_rss_bytes": 591290368,
+    "sampled_native_vmpeak_bytes": 1017184256
+  }
+]

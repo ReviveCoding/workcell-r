@@ -1,0 +1,18 @@
+[
+  {
+    "sequence": "fr1_xyz",
+    "relative_path": "reference_data/fr1_xyz_groundtruth.txt",
+    "bytes": 201100,
+    "sha256": "aac0319a6ef4e1cdf61e779d2152b95aa7e9f7b1749d6d18717b43ddabffede2",
+    "source_archive": "data/fr1_xyz.tgz",
+    "role": "evaluation only; never supplied to tracking"
+  },
+  {
+    "sequence": "fr2_desk",
+    "relative_path": "reference_data/fr2_desk_groundtruth.txt",
+    "bytes": 1420075,
+    "sha256": "0d8e0119a4e9592b886c5ca954472c3270c01814dd2059fbe196d5c24c8f3d17",
+    "source_archive": "data/fr2_desk.tgz",
+    "role": "evaluation only; never supplied to tracking"
+  }
+]

@@ -1,0 +1,10 @@
+{
+  "path": "experiment_runs/actuator-full-episode/study-v1",
+  "status": "UNREGISTERED_DIAGNOSTIC_NOT_ELIGIBLE_FOR_GATE",
+  "eligibility": "NOT_ELIGIBLE_FOR_GATE",
+  "reason": "Rosters omit runner, analyzer and verifier pins. The study verifier log is empty.",
+  "files": 42,
+  "inventory_digest": "01030df2c8748467f5e036353888932fb9f4a5c6ab44a8bbbad0ce70635d1ae0",
+  "inventory_method": "SHA-256 of canonical sorted compact JSON mapping relative POSIX path to raw file SHA-256",
+  "permitted_use": "Schema and runtime debugging only"
+}

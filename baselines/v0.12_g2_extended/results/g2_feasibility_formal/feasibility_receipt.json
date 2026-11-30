@@ -1,0 +1,185 @@
+{
+  "global_envelope": {
+    "vmax": 4.0,
+    "amax": 16.0,
+    "actuators": [
+      [
+        0.04,
+        8.0
+      ],
+      [
+        0.1,
+        8.0
+      ],
+      [
+        0.04,
+        4.0
+      ],
+      [
+        0.1,
+        4.0
+      ]
+    ],
+    "sensor_inflation": 0.060621778264910706
+  },
+  "profiles": [
+    [
+      0.6,
+      0.8
+    ],
+    [
+      0.6,
+      1.0
+    ],
+    [
+      0.6,
+      1.2
+    ],
+    [
+      0.6,
+      1.6
+    ],
+    [
+      0.8,
+      0.6
+    ],
+    [
+      0.8,
+      1.0
+    ],
+    [
+      0.8,
+      1.2
+    ],
+    [
+      0.8,
+      1.6
+    ]
+  ],
+  "supported": [
+    {
+      "policy": "F0_global_reference",
+      "parents": 400,
+      "completed": 0,
+      "failed": 0,
+      "started": 400,
+      "completion_rate": 0.0
+    },
+    {
+      "policy": "FEXP_expanded_library",
+      "parents": 400,
+      "completed": 0,
+      "failed": 0,
+      "started": 400,
+      "completion_rate": 0.0
+    }
+  ],
+  "all": [
+    {
+      "policy": "F0_global_reference",
+      "parents": 600,
+      "completed": 8,
+      "failed": 0,
+      "completion_rate": 0.013333333333333334
+    },
+    {
+      "policy": "FEXP_expanded_library",
+      "parents": 600,
+      "completed": 10,
+      "failed": 0,
+      "completion_rate": 0.016666666666666666
+    }
+  ],
+  "pass_threshold": {
+    "all_600_completed_min": 30,
+    "known_400_completed_min": 20
+  },
+  "pass": {
+    "F0_global_reference": {
+      "all_600": 8,
+      "known_400": 0,
+      "pass_all": false,
+      "pass_known": false
+    },
+    "FEXP_expanded_library": {
+      "all_600": 10,
+      "known_400": 0,
+      "pass_all": false,
+      "pass_known": false
+    }
+  },
+  "counts": [
+    {
+      "domain": "joint_shift",
+      "policy": "F0_global_reference",
+      "parents": 200,
+      "started": 200,
+      "completed": 0,
+      "failed": 0,
+      "safe_abort": 200,
+      "deferred": 0,
+      "mean_observations": 43.465,
+      "mean_guards": 14.475
+    },
+    {
+      "domain": "joint_shift",
+      "policy": "FEXP_expanded_library",
+      "parents": 200,
+      "started": 200,
+      "completed": 0,
+      "failed": 0,
+      "safe_abort": 200,
+      "deferred": 0,
+      "mean_observations": 47.255,
+      "mean_guards": 16.055
+    },
+    {
+      "domain": "nominal",
+      "policy": "F0_global_reference",
+      "parents": 200,
+      "started": 200,
+      "completed": 0,
+      "failed": 0,
+      "safe_abort": 200,
+      "deferred": 0,
+      "mean_observations": 43.55,
+      "mean_guards": 13.815
+    },
+    {
+      "domain": "nominal",
+      "policy": "FEXP_expanded_library",
+      "parents": 200,
+      "started": 200,
+      "completed": 0,
+      "failed": 0,
+      "safe_abort": 200,
+      "deferred": 0,
+      "mean_observations": 48.235,
+      "mean_guards": 15.77
+    },
+    {
+      "domain": "out_of_bounds",
+      "policy": "F0_global_reference",
+      "parents": 200,
+      "started": 200,
+      "completed": 8,
+      "failed": 0,
+      "safe_abort": 192,
+      "deferred": 0,
+      "mean_observations": 41.325,
+      "mean_guards": 14.555
+    },
+    {
+      "domain": "out_of_bounds",
+      "policy": "FEXP_expanded_library",
+      "parents": 200,
+      "started": 200,
+      "completed": 10,
+      "failed": 0,
+      "safe_abort": 190,
+      "deferred": 0,
+      "mean_observations": 44.855,
+      "mean_guards": 15.885
+    }
+  ]
+}

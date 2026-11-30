@@ -1,0 +1,7 @@
+domain,policy,parents,started,completed,failed,safe_abort,deferred,mean_observations,mean_guards
+joint_shift,F0_global_reference,200,200,0,0,200,0,43.465,14.475
+joint_shift,FEXP_expanded_library,200,200,0,0,200,0,47.255,16.055
+nominal,F0_global_reference,200,200,0,0,200,0,43.55,13.815
+nominal,FEXP_expanded_library,200,200,0,0,200,0,48.235,15.77
+out_of_bounds,F0_global_reference,200,200,8,0,192,0,41.325,14.555
+out_of_bounds,FEXP_expanded_library,200,200,10,0,190,0,44.855,15.885

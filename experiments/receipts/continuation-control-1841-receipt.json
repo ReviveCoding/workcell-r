@@ -1,0 +1,387 @@
+{
+  "version": "causal-brake-resume-v1",
+  "registration_head": "6d47fcd37e43be99fa1cd5868ae2c9a8190aa80a",
+  "source_locked": true,
+  "seed_audit": {
+    "new_reserved_parents": 423,
+    "observed_ids_checked": 3043,
+    "other_reserved_ids_checked": 10800,
+    "collisions": 0,
+    "namespaces": {
+      "smoke": 1840,
+      "pilot": 1841,
+      "formal": 1842
+    },
+    "reserved_namespaces": [
+      1450,
+      1451,
+      1600,
+      1601,
+      1602,
+      1603,
+      1604,
+      1605,
+      1606,
+      1607,
+      1608,
+      1609,
+      1610,
+      1720,
+      1830,
+      1831,
+      1832,
+      1833
+    ]
+  },
+  "smoke": {
+    "independent_parents": 3,
+    "known": {
+      "rolling_joint": {
+        "parents": 2,
+        "started": 2,
+        "completed": 0,
+        "failed": 0,
+        "safe_abort": 2,
+        "deferred": 0,
+        "completion_rate": 0.0,
+        "failure_rate": 0.0,
+        "started_failure_rate": 0.0,
+        "full_catalog_bad": 0,
+        "invalid_or_changed_releases": 0,
+        "future": 0,
+        "all_model_failures": 0,
+        "lease_paths_checked": 0,
+        "lease_realized_violations": 0,
+        "guards": 535,
+        "observations": 139,
+        "permits": 53,
+        "brake_hold_permissions": 0,
+        "task_replans": 0,
+        "wall_ms": {
+          "p50": 368.8244998920709,
+          "p95": 588.2437500171363,
+          "p99": 612.6938339951448
+        },
+        "maximum_ms": 619.480499997735,
+        "over20": 46,
+        "selector": {
+          "calls": 0,
+          "p50_ms": null,
+          "p95_ms": null,
+          "p99_ms": null,
+          "deadline_misses": 0
+        },
+        "fallback_reasons": {
+          "available": 2
+        }
+      },
+      "brake_resume": {
+        "parents": 2,
+        "started": 2,
+        "completed": 0,
+        "failed": 0,
+        "safe_abort": 2,
+        "deferred": 0,
+        "completion_rate": 0.0,
+        "failure_rate": 0.0,
+        "started_failure_rate": 0.0,
+        "full_catalog_bad": 0,
+        "invalid_or_changed_releases": 0,
+        "future": 0,
+        "all_model_failures": 0,
+        "lease_paths_checked": 196,
+        "lease_realized_violations": 0,
+        "guards": 530,
+        "observations": 130,
+        "permits": 49,
+        "brake_hold_permissions": 35,
+        "task_replans": 0,
+        "wall_ms": {
+          "p50": 450.0481999712065,
+          "p95": 581.7806999548338,
+          "p99": 585.025799984578
+        },
+        "maximum_ms": 586.0440999967977,
+        "over20": 45,
+        "selector": {
+          "calls": 0,
+          "p50_ms": null,
+          "p95_ms": null,
+          "p99_ms": null,
+          "deadline_misses": 0
+        },
+        "fallback_reasons": {
+          "clearance_bound": 2
+        }
+      }
+    },
+    "out_of_bounds": {
+      "rolling_joint": {
+        "parents": 1,
+        "started": 1,
+        "completed": 0,
+        "failed": 0,
+        "safe_abort": 1,
+        "deferred": 0,
+        "completion_rate": 0.0,
+        "failure_rate": 0.0,
+        "started_failure_rate": 0.0,
+        "full_catalog_bad": 0,
+        "invalid_or_changed_releases": 0,
+        "future": 0,
+        "all_model_failures": 0,
+        "lease_paths_checked": 0,
+        "lease_realized_violations": 0,
+        "guards": 279,
+        "observations": 71,
+        "permits": 27,
+        "brake_hold_permissions": 0,
+        "task_replans": 0,
+        "wall_ms": {
+          "p50": 478.5372499609366,
+          "p95": 642.3238499904983,
+          "p99": 665.7967980403919
+        },
+        "maximum_ms": 672.126300050877,
+        "over20": 26,
+        "selector": {
+          "calls": 0,
+          "p50_ms": null,
+          "p95_ms": null,
+          "p99_ms": null,
+          "deadline_misses": 0
+        },
+        "fallback_reasons": {
+          "available": 1
+        }
+      },
+      "brake_resume": {
+        "parents": 1,
+        "started": 1,
+        "completed": 0,
+        "failed": 0,
+        "safe_abort": 1,
+        "deferred": 0,
+        "completion_rate": 0.0,
+        "failure_rate": 0.0,
+        "started_failure_rate": 0.0,
+        "full_catalog_bad": 0,
+        "invalid_or_changed_releases": 0,
+        "future": 0,
+        "all_model_failures": 0,
+        "lease_paths_checked": 100,
+        "lease_realized_violations": 0,
+        "guards": 276,
+        "observations": 66,
+        "permits": 25,
+        "brake_hold_permissions": 18,
+        "task_replans": 0,
+        "wall_ms": {
+          "p50": 386.11119997221977,
+          "p95": 601.2119749793783,
+          "p99": 662.2540250245947
+        },
+        "maximum_ms": 672.9358000447974,
+        "over20": 24,
+        "selector": {
+          "calls": 0,
+          "p50_ms": null,
+          "p95_ms": null,
+          "p99_ms": null,
+          "deadline_misses": 0
+        },
+        "fallback_reasons": {
+          "clearance_bound": 1
+        }
+      }
+    },
+    "support_points": 549,
+    "support_violations": 0,
+    "known_support_violations": 0,
+    "out_of_bounds_support_violations": 0
+  },
+  "pilot": {
+    "independent_parents": 20,
+    "known": {
+      "rolling_joint": {
+        "parents": 16,
+        "started": 16,
+        "completed": 0,
+        "failed": 0,
+        "safe_abort": 16,
+        "deferred": 0,
+        "completion_rate": 0.0,
+        "failure_rate": 0.0,
+        "started_failure_rate": 0.0,
+        "full_catalog_bad": 0,
+        "invalid_or_changed_releases": 0,
+        "future": 0,
+        "all_model_failures": 0,
+        "lease_paths_checked": 0,
+        "lease_realized_violations": 0,
+        "guards": 3685,
+        "observations": 1012,
+        "permits": 385,
+        "brake_hold_permissions": 0,
+        "task_replans": 0,
+        "wall_ms": {
+          "p50": 306.96150002768263,
+          "p95": 538.7162750295829,
+          "p99": 594.8675579892007
+        },
+        "maximum_ms": 742.2991000348702,
+        "over20": 332,
+        "selector": {
+          "calls": 0,
+          "p50_ms": null,
+          "p95_ms": null,
+          "p99_ms": null,
+          "deadline_misses": 0
+        },
+        "fallback_reasons": {
+          "available": 16
+        }
+      },
+      "brake_resume": {
+        "parents": 16,
+        "started": 16,
+        "completed": 0,
+        "failed": 0,
+        "safe_abort": 16,
+        "deferred": 0,
+        "completion_rate": 0.0,
+        "failure_rate": 0.0,
+        "started_failure_rate": 0.0,
+        "full_catalog_bad": 0,
+        "invalid_or_changed_releases": 0,
+        "future": 0,
+        "all_model_failures": 0,
+        "lease_paths_checked": 1412,
+        "lease_realized_violations": 0,
+        "guards": 3648,
+        "observations": 936,
+        "permits": 353,
+        "brake_hold_permissions": 241,
+        "task_replans": 0,
+        "wall_ms": {
+          "p50": 347.45135001139715,
+          "p95": 549.5731150382198,
+          "p99": 616.0113370115869
+        },
+        "maximum_ms": 692.316300002858,
+        "over20": 318,
+        "selector": {
+          "calls": 0,
+          "p50_ms": null,
+          "p95_ms": null,
+          "p99_ms": null,
+          "deadline_misses": 0
+        },
+        "fallback_reasons": {
+          "clearance_bound": 16
+        }
+      }
+    },
+    "out_of_bounds": {
+      "rolling_joint": {
+        "parents": 4,
+        "started": 4,
+        "completed": 0,
+        "failed": 0,
+        "safe_abort": 4,
+        "deferred": 0,
+        "completion_rate": 0.0,
+        "failure_rate": 0.0,
+        "started_failure_rate": 0.0,
+        "full_catalog_bad": 0,
+        "invalid_or_changed_releases": 0,
+        "future": 0,
+        "all_model_failures": 0,
+        "lease_paths_checked": 0,
+        "lease_realized_violations": 0,
+        "guards": 929,
+        "observations": 249,
+        "permits": 95,
+        "brake_hold_permissions": 0,
+        "task_replans": 0,
+        "wall_ms": {
+          "p50": 353.56304998276755,
+          "p95": 598.8305349543225,
+          "p99": 636.1383009108249
+        },
+        "maximum_ms": 638.1184000056237,
+        "over20": 80,
+        "selector": {
+          "calls": 0,
+          "p50_ms": null,
+          "p95_ms": null,
+          "p99_ms": null,
+          "deadline_misses": 0
+        },
+        "fallback_reasons": {
+          "clearance_bound": 1,
+          "available": 3
+        }
+      },
+      "brake_resume": {
+        "parents": 4,
+        "started": 4,
+        "completed": 1,
+        "failed": 0,
+        "safe_abort": 3,
+        "deferred": 0,
+        "completion_rate": 0.25,
+        "failure_rate": 0.0,
+        "started_failure_rate": 0.0,
+        "full_catalog_bad": 0,
+        "invalid_or_changed_releases": 0,
+        "future": 0,
+        "all_model_failures": 0,
+        "lease_paths_checked": 428,
+        "lease_realized_violations": 0,
+        "guards": 1002,
+        "observations": 276,
+        "permits": 107,
+        "brake_hold_permissions": 60,
+        "task_replans": 10,
+        "wall_ms": {
+          "p50": 359.61619997397065,
+          "p95": 633.471300068777,
+          "p99": 709.8428700701335
+        },
+        "maximum_ms": 754.8828000435606,
+        "over20": 87,
+        "selector": {
+          "calls": 0,
+          "p50_ms": null,
+          "p95_ms": null,
+          "p99_ms": null,
+          "deadline_misses": 0
+        },
+        "fallback_reasons": {
+          "clearance_bound": 3
+        }
+      }
+    },
+    "support_points": 3689,
+    "support_violations": 0,
+    "known_support_violations": 0,
+    "out_of_bounds_support_violations": 0
+  },
+  "independent": {
+    "status": "PASS",
+    "independent_parents": 23,
+    "paired_trajectories": 46,
+    "inspections": 1143,
+    "permits": 1094,
+    "physical_prefixes_checked": 534,
+    "fixed_fallbacks_checked": 45,
+    "maximum_lease_drift_s": 8.881784197001252e-16,
+    "physical_certification": false
+  },
+  "eligible": false,
+  "formal": null,
+  "real_time_qualified": false,
+  "physical_certified": false,
+  "finished_unix": 1796049582.4229295
+}

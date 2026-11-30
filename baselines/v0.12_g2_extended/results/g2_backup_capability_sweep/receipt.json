@@ -1,0 +1,304 @@
+{
+  "summary": [
+    {
+      "variant": "catalog4_b1.6_base",
+      "n": 20,
+      "started": 20,
+      "completed": 0,
+      "failed": 0,
+      "safe_abort": 20,
+      "mean_guards": 14.8,
+      "completion_rate": 0.0
+    },
+    {
+      "variant": "catalog4_b1.6_fast",
+      "n": 20,
+      "started": 20,
+      "completed": 0,
+      "failed": 0,
+      "safe_abort": 20,
+      "mean_guards": 22.15,
+      "completion_rate": 0.0
+    },
+    {
+      "variant": "catalog4_b1.6_ultra",
+      "n": 20,
+      "started": 20,
+      "completed": 0,
+      "failed": 0,
+      "safe_abort": 20,
+      "mean_guards": 31.0,
+      "completion_rate": 0.0
+    },
+    {
+      "variant": "catalog4_b2.4_base",
+      "n": 20,
+      "started": 20,
+      "completed": 0,
+      "failed": 0,
+      "safe_abort": 20,
+      "mean_guards": 15.1,
+      "completion_rate": 0.0
+    },
+    {
+      "variant": "catalog4_b2.4_fast",
+      "n": 20,
+      "started": 20,
+      "completed": 0,
+      "failed": 0,
+      "safe_abort": 20,
+      "mean_guards": 22.15,
+      "completion_rate": 0.0
+    },
+    {
+      "variant": "catalog4_b2.4_ultra",
+      "n": 20,
+      "started": 20,
+      "completed": 0,
+      "failed": 0,
+      "safe_abort": 20,
+      "mean_guards": 33.15,
+      "completion_rate": 0.0
+    },
+    {
+      "variant": "catalog4_b2_base",
+      "n": 20,
+      "started": 20,
+      "completed": 0,
+      "failed": 0,
+      "safe_abort": 20,
+      "mean_guards": 14.7,
+      "completion_rate": 0.0
+    },
+    {
+      "variant": "catalog4_b2_fast",
+      "n": 20,
+      "started": 20,
+      "completed": 0,
+      "failed": 0,
+      "safe_abort": 20,
+      "mean_guards": 22.55,
+      "completion_rate": 0.0
+    },
+    {
+      "variant": "catalog4_b2_ultra",
+      "n": 20,
+      "started": 20,
+      "completed": 0,
+      "failed": 0,
+      "safe_abort": 20,
+      "mean_guards": 32.3,
+      "completion_rate": 0.0
+    },
+    {
+      "variant": "catalog4_b3.2_base",
+      "n": 20,
+      "started": 20,
+      "completed": 0,
+      "failed": 0,
+      "safe_abort": 20,
+      "mean_guards": 14.5,
+      "completion_rate": 0.0
+    },
+    {
+      "variant": "catalog4_b3.2_fast",
+      "n": 20,
+      "started": 20,
+      "completed": 0,
+      "failed": 0,
+      "safe_abort": 20,
+      "mean_guards": 22.5,
+      "completion_rate": 0.0
+    },
+    {
+      "variant": "catalog4_b3.2_ultra",
+      "n": 20,
+      "started": 20,
+      "completed": 0,
+      "failed": 0,
+      "safe_abort": 20,
+      "mean_guards": 32.95,
+      "completion_rate": 0.0
+    },
+    {
+      "variant": "catalog4_b4_base",
+      "n": 20,
+      "started": 20,
+      "completed": 0,
+      "failed": 0,
+      "safe_abort": 20,
+      "mean_guards": 14.5,
+      "completion_rate": 0.0
+    },
+    {
+      "variant": "catalog4_b4_fast",
+      "n": 20,
+      "started": 20,
+      "completed": 0,
+      "failed": 0,
+      "safe_abort": 20,
+      "mean_guards": 22.5,
+      "completion_rate": 0.0
+    },
+    {
+      "variant": "catalog4_b4_ultra",
+      "n": 20,
+      "started": 20,
+      "completed": 0,
+      "failed": 0,
+      "safe_abort": 20,
+      "mean_guards": 32.95,
+      "completion_rate": 0.0
+    },
+    {
+      "variant": "fast_b1.6_base",
+      "n": 20,
+      "started": 20,
+      "completed": 0,
+      "failed": 0,
+      "safe_abort": 20,
+      "mean_guards": 15.9,
+      "completion_rate": 0.0
+    },
+    {
+      "variant": "fast_b1.6_fast",
+      "n": 20,
+      "started": 20,
+      "completed": 0,
+      "failed": 0,
+      "safe_abort": 20,
+      "mean_guards": 25.05,
+      "completion_rate": 0.0
+    },
+    {
+      "variant": "fast_b1.6_ultra",
+      "n": 20,
+      "started": 20,
+      "completed": 0,
+      "failed": 0,
+      "safe_abort": 20,
+      "mean_guards": 39.5,
+      "completion_rate": 0.0
+    },
+    {
+      "variant": "fast_b2.4_base",
+      "n": 20,
+      "started": 20,
+      "completed": 0,
+      "failed": 0,
+      "safe_abort": 20,
+      "mean_guards": 17.1,
+      "completion_rate": 0.0
+    },
+    {
+      "variant": "fast_b2.4_fast",
+      "n": 20,
+      "started": 20,
+      "completed": 0,
+      "failed": 0,
+      "safe_abort": 20,
+      "mean_guards": 25.45,
+      "completion_rate": 0.0
+    },
+    {
+      "variant": "fast_b2.4_ultra",
+      "n": 20,
+      "started": 20,
+      "completed": 0,
+      "failed": 0,
+      "safe_abort": 20,
+      "mean_guards": 38.65,
+      "completion_rate": 0.0
+    },
+    {
+      "variant": "fast_b2_base",
+      "n": 20,
+      "started": 20,
+      "completed": 0,
+      "failed": 0,
+      "safe_abort": 20,
+      "mean_guards": 16.3,
+      "completion_rate": 0.0
+    },
+    {
+      "variant": "fast_b2_fast",
+      "n": 20,
+      "started": 20,
+      "completed": 0,
+      "failed": 0,
+      "safe_abort": 20,
+      "mean_guards": 25.35,
+      "completion_rate": 0.0
+    },
+    {
+      "variant": "fast_b2_ultra",
+      "n": 20,
+      "started": 20,
+      "completed": 0,
+      "failed": 0,
+      "safe_abort": 20,
+      "mean_guards": 39.8,
+      "completion_rate": 0.0
+    },
+    {
+      "variant": "fast_b3.2_base",
+      "n": 20,
+      "started": 20,
+      "completed": 0,
+      "failed": 0,
+      "safe_abort": 20,
+      "mean_guards": 16.5,
+      "completion_rate": 0.0
+    },
+    {
+      "variant": "fast_b3.2_fast",
+      "n": 20,
+      "started": 20,
+      "completed": 0,
+      "failed": 0,
+      "safe_abort": 20,
+      "mean_guards": 26.05,
+      "completion_rate": 0.0
+    },
+    {
+      "variant": "fast_b3.2_ultra",
+      "n": 20,
+      "started": 20,
+      "completed": 0,
+      "failed": 0,
+      "safe_abort": 20,
+      "mean_guards": 41.05,
+      "completion_rate": 0.0
+    },
+    {
+      "variant": "fast_b4_base",
+      "n": 20,
+      "started": 20,
+      "completed": 0,
+      "failed": 0,
+      "safe_abort": 20,
+      "mean_guards": 16.5,
+      "completion_rate": 0.0
+    },
+    {
+      "variant": "fast_b4_fast",
+      "n": 20,
+      "started": 20,
+      "completed": 0,
+      "failed": 0,
+      "safe_abort": 20,
+      "mean_guards": 26.05,
+      "completion_rate": 0.0
+    },
+    {
+      "variant": "fast_b4_ultra",
+      "n": 20,
+      "started": 20,
+      "completed": 0,
+      "failed": 0,
+      "safe_abort": 20,
+      "mean_guards": 41.05,
+      "completion_rate": 0.0
+    }
+  ]
+}

@@ -1,0 +1,198 @@
+{
+  "config": {
+    "version": "workcell-r-v10-matched-fault-resource-2-resource-retry-1",
+    "sequence": "fr2_desk",
+    "clip_duration_s": 20.0,
+    "blackout_start_s": 10.0,
+    "blackout_lengths_s": [
+      0.5,
+      2.0
+    ],
+    "queue_policies": [
+      "fifo",
+      "latest"
+    ],
+    "repetitions": 2,
+    "freshness_limit_s": 0.2,
+    "decision_grid_s": 0.05,
+    "groundtruth_tolerance_s": 0.02,
+    "fault": "both RGB and depth become all-zero pixels during the same timestamp interval; timestamps retained",
+    "source_scope": "controlled fault on official TUM RGB-D images, not an unmodified public benchmark score",
+    "ordering": "r0 short then long, fifo then latest; r1 long then short, latest then fifo",
+    "registration": "No external task-frame registration is supplied. Fresh tracking recovery is separate from task-frame readiness.",
+    "resource_adaptation": "New20s clip after first30s FIFO run ended with SIGKILL at238.967s; original protocol and partial logs preserved. Same10s onset and fixed fault durations; no completed30s result used for tuning.",
+    "supersedes_failed_track": "results/protocol.json",
+    "atomic_pose_map_binding": false,
+    "viewer": false,
+    "ground_truth_input_to_tracking": false,
+    "repeat_scope": "two repeated runs on one scene; repeated runs and frames are not independent scenes",
+    "runtime_scope": "Measured shared Linux host with parent streamed main study concurrently active; no quiet-host or mobile claim."
+  },
+  "input_fixtures": {
+    "0.5": {
+      "path": "/workspace/scratch/5e23af386ff1/workcell_r_v10/real_slam/resource_inputs/associations_500ms.txt",
+      "input_frames": 577,
+      "affected_indices": [
+        277,
+        278,
+        279,
+        280,
+        281,
+        282,
+        283,
+        284,
+        285,
+        286,
+        287,
+        288,
+        289,
+        290,
+        291
+      ],
+      "sha256": "571304d90fd33d93bf5efed5873c78f07e584ea71461af70ad36453e5f1c4367"
+    },
+    "2.0": {
+      "path": "/workspace/scratch/5e23af386ff1/workcell_r_v10/real_slam/resource_inputs/associations_2000ms.txt",
+      "input_frames": 577,
+      "affected_indices": [
+        277,
+        278,
+        279,
+        280,
+        281,
+        282,
+        283,
+        284,
+        285,
+        286,
+        287,
+        288,
+        289,
+        290,
+        291,
+        292,
+        293,
+        294,
+        295,
+        296,
+        297,
+        298,
+        299,
+        300,
+        301,
+        302,
+        303,
+        304,
+        305,
+        306,
+        307,
+        308,
+        309,
+        310,
+        311,
+        312,
+        313,
+        314,
+        315,
+        316,
+        317,
+        318,
+        319,
+        320,
+        321,
+        322,
+        323,
+        324,
+        325,
+        326,
+        327,
+        328,
+        329,
+        330,
+        331,
+        332,
+        333,
+        334,
+        335,
+        336
+      ],
+      "sha256": "0fd2a5a2dc61ed4035fd0fea3f11d1c7cc79ae615fc154275a1a30549d995ed3"
+    }
+  },
+  "native_binary": "/workspace/scratch/5e23af386ff1/workcell_r_v09/real_slam/sources/ORB_SLAM3/Examples_old/Stereo-Inertial/workcell_rgbd_replay",
+  "files": {
+    "/workspace/scratch/5e23af386ff1/workcell_r_v10/real_slam/resource_recovery_study.py": "7754123b3af973533893c4d9003acbb8cc59f4c85fab284e7700fed4fd790541",
+    "/workspace/scratch/5e23af386ff1/workcell_r_v10/real_slam/contracts.py": "723774274256ba82fd866a68b986e4feae9f0a0aa21d4f63e529677a9ad4ec15",
+    "/workspace/scratch/5e23af386ff1/workcell_r_v09/real_slam/benchmark.py": "921ffd995ac7d15b686ea45f9445cd01afc9cf2a969abf38fab1634e62e05523",
+    "/workspace/scratch/5e23af386ff1/workcell_r_v09/real_slam/inputs/TUM2.yaml": "2ad25ed872d961babd9625cf6790033a3cbab841bd82beaaa398b4459dbbc672",
+    "/workspace/scratch/5e23af386ff1/workcell_r_v09/real_slam/sources/ORB_SLAM3/Examples_old/Stereo-Inertial/workcell_rgbd_replay": "1634333f1c1518bd9b21db132e11ba58f3fe5635de093f874205f5c2e59a6db5",
+    "/workspace/scratch/5e23af386ff1/workcell_r_v09/real_slam/fault_data/zero_rgb.png": "df715ee9654cfc6cca68592bc5868397dd675c850a648e63c1bb7881bd0e667f",
+    "/workspace/scratch/5e23af386ff1/workcell_r_v09/real_slam/fault_data/zero_depth.png": "6ef65fbded4a588fe098030b5a317b7b2686c2b0c005ad7fa536455bfe49d9ea",
+    "/workspace/scratch/5e23af386ff1/workcell_r_v09/real_slam/reference_data/fr2_desk_groundtruth.txt": "0d8e0119a4e9592b886c5ca954472c3270c01814dd2059fbe196d5c24c8f3d17",
+    "/workspace/scratch/5e23af386ff1/workcell_r_v10/real_slam/resource_retry.py": "5a7e78c8680129906da13f9b270b2164dbbb0680d2b5df2c2f9c425d182578e1",
+    "/workspace/scratch/5e23af386ff1/workcell_r_v10/real_slam/resource_results/protocol.json": "348cefac0c97bd41fe462ca426491686e48c1e5f2d36dc19e0516e9fb2c550e4"
+  },
+  "run_order": [
+    "blackout_500ms_fifo_r0",
+    "blackout_500ms_latest_r0",
+    "blackout_2000ms_fifo_r0",
+    "blackout_2000ms_latest_r0",
+    "blackout_2000ms_latest_r1",
+    "blackout_2000ms_fifo_r1",
+    "blackout_500ms_latest_r1",
+    "blackout_500ms_fifo_r1"
+  ],
+  "registered_utc": "2026-11-26T17:50:27.935881+00:00",
+  "initial_load_average": [
+    24.2060546875,
+    29.419921875,
+    28.208984375
+  ],
+  "external_registration_events": 0,
+  "original_registration_utc": "2026-11-26T17:12:35.612896+00:00",
+  "retry_of": {
+    "protocol_path": "/workspace/scratch/5e23af386ff1/workcell_r_v10/real_slam/resource_results/protocol.json",
+    "protocol_sha256": "348cefac0c97bd41fe462ca426491686e48c1e5f2d36dc19e0516e9fb2c550e4",
+    "preserved_failure_summary_path": "/workspace/scratch/5e23af386ff1/workcell_r_v10/real_slam/resource_results/failure_summary.json",
+    "earlier_30s_failure_path": "/workspace/scratch/5e23af386ff1/workcell_r_v10/real_slam/results/failure_summary.json",
+    "reason": "Available memory and host load materially improved after two preserved SIGKILL failures; unchanged20s native plan.",
+    "previous_available_memory_approx_bytes": 1340000000,
+    "algorithm_sensor_timewindow_metrics_changes": false
+  },
+  "resource_guard": {
+    "minimum_start_mem_available_bytes": 3500000000,
+    "minimum_running_mem_available_bytes": 600000000,
+    "sample_interval_s": 2.0,
+    "per_run_wall_timeout_s": 600.0,
+    "stop_on_first_failed_or_killed_native": true,
+    "one_native_process_at_a_time": true,
+    "memory_metric_scope": "system MemAvailable; cgroup limit and exact OOM cause are not observable"
+  },
+  "preflight_resources": {
+    "at_utc": "2026-11-26T17:50:27.938495+00:00",
+    "mem_total_bytes": 10451423232,
+    "mem_available_bytes": 5263237120,
+    "swap_total_bytes": 0,
+    "load_average": [
+      5.33935546875,
+      7.6484375,
+      14.92431640625
+    ],
+    "rlimit_as": [
+      -1,
+      -1
+    ],
+    "rlimit_data": [
+      -1,
+      -1
+    ],
+    "rlimit_cpu": [
+      -1,
+      -1
+    ],
+    "cgroup": "0::/",
+    "cgroup_mounts": [],
+    "cgroup_limits_inspectable": false,
+    "cgroup_limit_conclusion": "unavailable; no conclusion that no cgroup limit exists"
+  }
+}

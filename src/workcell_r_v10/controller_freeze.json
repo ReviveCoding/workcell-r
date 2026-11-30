@@ -1,0 +1,31 @@
+{
+  "schema_version": "workcell-v10-controller-freeze-1",
+  "frozen_unix": 1795712967.1960578,
+  "schedule_wait_offsets_s": [
+    0,
+    0.12,
+    0.36,
+    0.6
+  ],
+  "clearance_penalty": 4.0,
+  "completion_time_weight": 0.05,
+  "weight_origin": "Explicit fixed heuristic communicated before development outcomes; not fit or tuned on v09 or v10 heldout",
+  "utility_rule": "4*max(0,forecast_margin-mean_path_minimum_clearance)+0.05*(task_end-now)",
+  "development_namespace": [
+    20261126,
+    1001
+  ],
+  "development_parents": 6,
+  "validation": {
+    "controller_tests_passed": 14,
+    "failed": 0,
+    "latest_elapsed_s": 5.568
+  },
+  "cache_scope": "Immutable observation packet and velocity pair geometry only; no reuse of old permissions",
+  "sources": {
+    "controller.py": "76a3d2ff4543f4b3fb8e509a61b3fc5234790401fefeeb46c8afdca2fad9c5e9",
+    "state_bounds.py": "55c4185989babd063382a374975a8f6b9b5a56d6ab1a00a17a092918e0f82c34",
+    "tests/test_controller.py": "1d565579e4cb22c471b6d736d8683d86f5d66c69b86a06e213a9b5dc8d1f2524",
+    "controller_design.md": "436c3dc561c897a50ca9d485f184424d5dd33e01a6029b9e0dc28637d5092618"
+  }
+}

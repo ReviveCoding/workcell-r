@@ -1,0 +1,15 @@
+{
+  "development_namespace": [
+    20261126,
+    901
+  ],
+  "final_namespace": [
+    20261126,
+    902
+  ],
+  "development_parent_count": 124,
+  "registered_parent_count": 10560,
+  "overlap": 0,
+  "registered_duplicates": 0,
+  "reason": "Development smoke was completed before final freeze; final uses a new seed namespace and future smoke uses a separate run identity. No smoke parent enters final train/calibration/selection/certification/test."
+}

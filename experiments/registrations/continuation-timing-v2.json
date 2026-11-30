@@ -1,0 +1,453 @@
+{
+  "protocol": "continuation-timing-v2",
+  "created_utc": "2026-11-30T14:44:28.373164+00:00",
+  "parent_commit": "2d786ecc3aad6452899fd0bc2c45bb3293072ef7",
+  "evidence": "registered synthetic parity and host-only timing",
+  "source_lock": {
+    "configs/frozen_v12_global_g2.json": "0947946eed88e7b5dc3bfbe4edadf5498100d3af0a8f28f3c74f54c4bed4a23b",
+    "experiments/actuator_qualification_fixture.py": "72f63b6fcd62b4d4efe86ebcb16aedff7548b3a73b44d2b52488392c4501da8d",
+    "experiments/actuator_study_protocol.py": "2e790dfe79063e732ae4457c06f848cf5f36e9255f3f6a1c5daebb29ae737d1b",
+    "experiments/analyze_actuator_full_episode.py": "21270cb6643e6220309ba437a11a7f2dd3dd540b08a7c345e755736ec5ff2ddf",
+    "experiments/analyze_margin_rejections.py": "75f8ded82049fbeb06f41f82392cfb54122960d75c98c7a2535a246c0dc4cec3",
+    "experiments/capture_margin_rejections.py": "5e48354a6322673906b143443732905b265b455bec5f9e8a76512586b4eac2f2",
+    "experiments/continuation_kernels.py": "103bb043f7b10414da5021a71d4ffcb769affcfd68adaf66abcba3f20d3f49ac",
+    "experiments/continuation_physical_timing.py": "24dca181af68247bd06afd2f5bd8400e1c67f2f3a2a028479bdc57aeb8cf4566",
+    "experiments/priority_brake.py": "5c562fd1e3295a17e7f0ba51d622bc8d34f7caf20d9e7e085fe935470ff351bc",
+    "experiments/priority_deadline.py": "9dbe9ae79ca36b950a1017bfd2f1977466faf023c0a0c656139925519324e749",
+    "experiments/priority_exposure.py": "36872bd3520d9edd635e8ef9a58d0a2f547439b7d06b5eac7e0f9909c8b8a8b3",
+    "experiments/priority_hindsight.py": "52e6c8f838339d08c5c0e8709c072c2b85cedad8a21be6a648a3dd0360d0d1fb",
+    "experiments/priority_kernels.py": "2cacda2f2409c292caaa0769ecd7d8089600ceda9b43ccf4d6bdd655b00dd78c",
+    "experiments/priority_motion_contact.py": "fbd77b5af2c5d013f9ca771f5ec4d35cfbbbbe801685d23a388e13b522ce1504",
+    "experiments/priority_prefix.py": "c546c0edacf5565e2614c94e21f95ea9912f0f695ab065468da88261a5e03e99",
+    "experiments/priority_rgbd.py": "678f3a693907ed96497fe2c3c0ed769c3388e003bb8ff0141c7c63e3c2e46b53",
+    "experiments/priority_rgbd_paired.py": "59e08aa953c042e5083164a9b9da500c8acad272e8733770f675cdb87ada3fcc",
+    "experiments/priority_transitions.py": "93b5c955979414744bfcd500bf0285104c34ed9ed7ff0661c70c4d28f212d9c6",
+    "experiments/reproduce_v12_g2_extended.py": "0ad7e895bf0eb7e65d98c812706bd170bfb6958e561400ea959934b18035ea92",
+    "experiments/run_actuator_full_episode.py": "7089498215bc22b308c0934dce456a88e74ca09331e1dc35eff274a6f9c37288",
+    "experiments/run_continuation_timing.py": "783bd1928fcc2c21df504b70a6179f6be8508a3e658b55f6940cb7ef3ea9ff62",
+    "experiments/run_global_viability.py": "534234639081d4d44b5920c91c2163838d981d23cd55f952e266a00fda70f35b",
+    "experiments/run_priority_g2.py": "4fd670f59bfad4f95731ba4f8b643be502a0ac78d0888a2f77463d0769ca3043",
+    "experiments/test_priority_timing.py": "731b3f88dd1307d6cc9e2f819a53ebbdfabb757d1e452f69f28856f15c934948",
+    "experiments/verify_actuator_full_episode.py": "d7ae470be35ffff31f468fdc06da309c7f31377a7c374afc0293a5dc53591aa2",
+    "experiments/verify_actuator_qualification.py": "0bec1c0506d2e8be5877f885ed481a9b3b18d4acc9d3ca5634ec3308156f36b9",
+    "experiments/verify_global_viability.py": "ab29d2e08e6be0bc4525bbb9a58d96f4949f1b60365df38b6433c9e81f54fb2d",
+    "experiments/verify_margin_rejections.py": "a06aa82686334fbeba9da11f2ffe56d5375ff76b02f1322f467478640c074b75",
+    "experiments/verify_priority_g2.py": "28ee5693ac9a0458e7063f4209c696f9b35271c1ec38fea64d77b6bb48e1d3b6",
+    "requirements-kernels.txt": "cea2a3b4af680d67b9f81b11809d5924c414abf0f3d3ec46bc93a7e0da069cc0",
+    "requirements.txt": "79eb8767388225e6ba8434c431a945aae217f7e4797ca453b811d949f301a819",
+    "src/workcell_r_v08/audit_checks.py": "43bf51de39555f7d7075784502dced0e671461d897ba1aab5d9282641c1283bc",
+    "src/workcell_r_v08/build_report.py": "3ff2f385a4d1c78ae3e43697f7b95a0a73a683359542367c5439c79ddb87d056",
+    "src/workcell_r_v08/certification.py": "eef81a97c1d2f397d64e5db34f9b3a8f7554e4fb9755650a98d4b43be301eb9d",
+    "src/workcell_r_v08/environment.py": "651cd8858b97457ecc0656ae14a1123d20075c1e3f075d445790cf77c92d83ee",
+    "src/workcell_r_v08/experiment.py": "0add14458bf818ab0e909f5ffd19ccafabdfd74db6b1756cd9ec36f1081252e1",
+    "src/workcell_r_v08/package_results.py": "49242066fb08bd890cd96f26f59b5fb632000ecad9abc0a1960115e93405e161",
+    "src/workcell_r_v08/physics.py": "14506f85ccbe09ee16b721e901212a469a955627e2fa2a24c718bd006da0dd97",
+    "src/workcell_r_v08/pose_replay.py": "9057fb91d7f34d6cce214ad7d934c11a5697d5fcd6466e7b54a376c2db52de62",
+    "src/workcell_r_v08/risk_policy.py": "d07183c12da6c739be949b6dcdf735bd32bf8d72ac143be8a4288a1ee1836fe2",
+    "src/workcell_r_v08/runtime.py": "9bca11894733456edff45e12e49a4805faa04b6f173c023447d9254ba37245da",
+    "src/workcell_r_v08/test_audit_checks.py": "1649fc5ed53e696f048cc20d9a7fd0f6aa87847127e1401e4531a0aaa6ceebc1",
+    "src/workcell_r_v08/test_environment.py": "09eb8708cf630710e83b373323e7336fe2b0add95d6aff6f753ddabf09232c9e",
+    "src/workcell_r_v08/test_pose_replay.py": "e189280c9c3ecc89552188b4cae6a8cb46df7cabfbdb9afd174e774ec97d3dca",
+    "src/workcell_r_v08/test_risk_policy.py": "e5e260cb3836bdd8991c0ea7e00f963911510d8fbff532d95ac461d0095f3400",
+    "src/workcell_r_v08/test_runtime.py": "c8e426aba17880024b6f03bc21d706409f21d9e8608280c2b78c2c157c2eed3a",
+    "src/workcell_r_v08/verify_results.py": "1ec1e37c94e23769b63bdcac2232f3235979dbb7e89180de9f99441325c197f3",
+    "src/workcell_r_v09/__init__.py": "a01ff8c117a0e649b1c28ca9ddb8e1d953fd541fe670a8222fec8ab7f8399505",
+    "src/workcell_r_v09/analyze_results.py": "d0a07df689d530406ebb199a4ec53e44713df37295a2a552140d4247e52c52ee",
+    "src/workcell_r_v09/audit_v09.py": "0f783e1ebcb90b9669ec353b504baa8c338d55526ab0d71ac5ed9193dbb48167",
+    "src/workcell_r_v09/build_report.py": "a3b58aed4529aff0c57ce7e839c7dfbcb23ce1f3228725caf3e40342ce16863e",
+    "src/workcell_r_v09/certification_v09.py": "f48e5d1aca394616781628f13e63334747d2d98f614a3f694df546c73d25bb98",
+    "src/workcell_r_v09/controller.py": "ff6cfa1c524c50fc80ed67145801e02a9fc8bfa0f00a5cbcc9586e90f434e786",
+    "src/workcell_r_v09/diagnostic_study.py": "e013dd1e2a76211aa49656d4442fc043abd6ae26dbae423302a2f774a14c78f0",
+    "src/workcell_r_v09/diagnostics.py": "12e16e4810c9ad81b4cf938ed92aa45896ad80a95a8927f09846150adcb7a99a",
+    "src/workcell_r_v09/observability.py": "a24ef6a169c88cfd1e6e8e74d02dbcb1f0447d87a2ad5c481f5f974e82c6bc31",
+    "src/workcell_r_v09/package_release.py": "7dbb150d076eddad7bbb677cb2a451a76c38c350f7063c8bfd7baa648dfe9fa5",
+    "src/workcell_r_v09/prepare_baseline.py": "d26f0a145f123482fdbfb749631b3994f0c59aa88a5ede18389439c833aac60d",
+    "src/workcell_r_v09/provenance.py": "60d2953c3b5fdcd8418d02bf64ceb843357a76be3150220172bf31d71b781797",
+    "src/workcell_r_v09/real_slam/benchmark.py": "921ffd995ac7d15b686ea45f9445cd01afc9cf2a969abf38fab1634e62e05523",
+    "src/workcell_r_v09/real_slam/reference_tools/evaluate_ate_scale_original.py": "31a1a4f5de7d88f4c24b1f791cc291af71d1a8ab973a0fcf4102b7f262e85e65",
+    "src/workcell_r_v09/runtime_study.py": "ae55f881a39814d82fc7faf712682a480eae37945dd61e91400ca23ca82a8ee9",
+    "src/workcell_r_v09/selection.py": "fc67b5f6ea325148c8a36cc195350b70eb16a490b48a9d1bcf49490281712b6d",
+    "src/workcell_r_v09/state_bounds.py": "77d984b46e573c5ad7e3d4927c0165d732e8507a17b0c0a8cf142549592d9133",
+    "src/workcell_r_v09/study.py": "35a9980399325a9f607fb12a1fe63f79279b29ffc3650f47661a54e5558bb4c3",
+    "src/workcell_r_v09/test_controller.py": "50df29d376d4c147299e0734eeea175ecaccc1d8f2b90e7d530c441d47bd310f",
+    "src/workcell_r_v09/test_diagnostics.py": "33d464e40993e1932acd9dac867e0d99a16703c2fc083c981285bd415809087a",
+    "src/workcell_r_v09/test_observability.py": "41ca9f9729eabe9a3978a65bff58b5894c600db3ee281d83f429bc0972c92f6c",
+    "src/workcell_r_v09/verify_package.py": "7ae6cd6b89cc37f846be10c69a1b8067c84df27014ab0a9e34e6b0f86994cfb8",
+    "src/workcell_r_v09/verify_v09.py": "b0080c05609f6e7948692c96ee448ca5bf87e3da0c1e75701f0fce0eeab9550a",
+    "src/workcell_r_v10/__init__.py": "574f7ec8fdc1a04b94127e3ea7b7a31c12495a3a48a038fc6c63c5d0f52ad340",
+    "src/workcell_r_v10/analyze.py": "50ab8de5056af581cdefe5a09260ef2c7f551d17d451056c30b09e348d8a75e0",
+    "src/workcell_r_v10/certification.py": "e7070de469b9649cc74d9349594fc6ad00cde454af63cb0a988e9f70813aa3a7",
+    "src/workcell_r_v10/contracts.py": "b48b4387c397f9af97ec1c6de446f35eead954e4857414a6f9858433a0fdd17e",
+    "src/workcell_r_v10/contracts_demo.py": "bdcc59d161b408d933f20060ab944a2a38325899ca97be4326bcc4c656eab76f",
+    "src/workcell_r_v10/controller.py": "76a3d2ff4543f4b3fb8e509a61b3fc5234790401fefeeb46c8afdca2fad9c5e9",
+    "src/workcell_r_v10/real_slam/__init__.py": "7907eaa97f75b86f0a9d2ab13750919eee7b3f3e056aecf2cfb64ac1c157a6e4",
+    "src/workcell_r_v10/real_slam/contracts.py": "723774274256ba82fd866a68b986e4feae9f0a0aa21d4f63e529677a9ad4ec15",
+    "src/workcell_r_v10/real_slam/recovery_study.py": "a05e2a54a8a5780454c78a862d4bb8d77f49aff6bfde2543b8b6a003f7f974d7",
+    "src/workcell_r_v10/real_slam/replay_contracts.py": "b3629b565d526c90ad61841de2c0f548d7a765ea65d8874d012744d01ecf510b",
+    "src/workcell_r_v10/real_slam/rescore_accuracy_portable.py": "0db8492e892ab54048c939bfeb761810c1591354fca29e1d9993eb7d9577de77",
+    "src/workcell_r_v10/real_slam/resource_recovery_study.py": "7754123b3af973533893c4d9003acbb8cc59f4c85fab284e7700fed4fd790541",
+    "src/workcell_r_v10/real_slam/resource_retry.py": "5a7e78c8680129906da13f9b270b2164dbbb0680d2b5df2c2f9c425d182578e1",
+    "src/workcell_r_v10/real_slam/verify_recovery.py": "a0cd0df949aef0b4a0c4549bbf439437b62440b22ef91f9d03b405205a735d47",
+    "src/workcell_r_v10/real_slam/verify_recovery_logs_portable.py": "86cdd87f352f7648f3e792dcd52e5109e6dfe6bb01aa4b11b059a0bd0af598a3",
+    "src/workcell_r_v10/regression_study.py": "4f6acd60c77a5eb2f2e6f75ce5224320fbe633d329034c692cc3301e98c69657",
+    "src/workcell_r_v10/runtime_study.py": "e2b4983902ef0384cf449939d28c6ecce56fca9f5eded2f4f61ed6112aae9e80",
+    "src/workcell_r_v10/selection.py": "9c7d7465afd2b3d9582639ebb02b687cd8ae08986d70356b093255368a78cc36",
+    "src/workcell_r_v10/state_bounds.py": "55c4185989babd063382a374975a8f6b9b5a56d6ab1a00a17a092918e0f82c34",
+    "src/workcell_r_v10/study.py": "f998ab6223e919865a61834f01f670b36b26f78a4eb03ba69986cc3893f48b1f",
+    "src/workcell_r_v10/tests/test_controller.py": "1d565579e4cb22c471b6d736d8683d86f5d66c69b86a06e213a9b5dc8d1f2524",
+    "src/workcell_r_v10/tests/test_decision.py": "19b2821fd3da9b5b708d20052baa0d49b28689807ff49fa412bbb1f510679c30",
+    "src/workcell_r_v10/tests/test_slam_contracts.py": "5f4a90cb14b4efa3e5d30a15782c91669da7d7a405f78385d567395a24daeffd",
+    "src/workcell_r_v10/verify.py": "f5d05f4ff11c105ac48fe7e292ae5696e580886a7e5cb27aa5fcd2838e3c35be",
+    "src/workcell_r_v11/__init__.py": "3d73be57ad23dbc769b03e66a4355b9f55bb3dbbaed9df59e6242b551ca052dd",
+    "src/workcell_r_v11/analyze.py": "591d2e32b94d7acfcf12078b8c673c3c2d3bfba4b4ed214ae3efa2f0200a3fa4",
+    "src/workcell_r_v11/certification_extension.py": "d174c2e754d5cfd97a33a6bb3de65919cfd9321393e3bec0d8e15525f035540e",
+    "src/workcell_r_v11/controller.py": "0e002d378623ea8fbac5db7f3f66d57a5f53365cba7eeb5cb7b194665c2e112a",
+    "src/workcell_r_v11/geometry.py": "c1b0a64d0ce7e6841477706af6e7d37d76ffe33c989dd6da62eb112ab495a383",
+    "src/workcell_r_v11/planning.py": "d8cb02a5ed32d427b5314252cebc13e4d9a44a78c766bc74247edefae07aed8c",
+    "src/workcell_r_v11/query_study.py": "932f5250916b2a99673f9e1d9e28e3e981169e357653159e9d129c1f1dfa8a53",
+    "src/workcell_r_v11/querying.py": "f161e54ffbe1196a5b107da168bfe5d79cd3bef6250a83a4252aa5af03f8fad8",
+    "src/workcell_r_v11/real_slam/__init__.py": "53e31d02b7a67eb1f7d5f90f39fd054ebfdd4225d57573c9afb695a374ff9bc3",
+    "src/workcell_r_v11/real_slam/associations.py": "e9d9ba8b5b74b22aa8152b0eb8ba7c1303ac7c6f80d8316ccaceb781cb35263a",
+    "src/workcell_r_v11/real_slam/evaluate_native.py": "aab5ca9acebc04f74a522cc8316899f9a9fa2a254a68cf6a9242cceb1d884f5f",
+    "src/workcell_r_v11/real_slam/native_setup.py": "fcaf717fa1fe66725d12dc4ef61fe2dacd7e011ceef69ee13bed7e965f3dfe87",
+    "src/workcell_r_v11/real_slam/native_study.py": "ab5bae4bf0cef8dfa45bbec78fb6d09439d059d3376f2541537a6cabc9b03f12",
+    "src/workcell_r_v11/real_slam/patch_atomic_publication.py": "f59b9f34f8385073eea835f02d04889940065c519b355f5796b53408072856b9",
+    "src/workcell_r_v11/real_slam/publication.py": "270bb53f78853a30e755cdba058908b87f8c781ef6f9eda5daad39d8758bb451",
+    "src/workcell_r_v11/real_slam/queueing.py": "a64717d68b1fac3bc8726bf7bc92b28c85316c9ef76122b9d173fc56695bbfbc",
+    "src/workcell_r_v11/real_slam/registration.py": "2cd423c125674fcbe496d5dd55a3f9906580e1026a49dbaf35507b4c73bffb38",
+    "src/workcell_r_v11/real_slam/trace_study.py": "b8f9b32469892bc19828855ee45055132b898e82dc992be4c7c8c7eafceca245",
+    "src/workcell_r_v11/real_slam/verify_trace_study.py": "37e578a0e3b0e531792f72b6722b76ebc7905a00e0b39c22b802ce4096e361a5",
+    "src/workcell_r_v11/reproduce.py": "31f32d788c689a6e194a40161607a7bd2fe9583e1d2bd0d5ca1fc035131b841f",
+    "src/workcell_r_v11/runtime_study.py": "28df39558bf331f046531c0c73bc93dc21a20855207e91dcb343b181b28ff961",
+    "src/workcell_r_v11/selection.py": "92e66e557dabb148c318138a57bc3a35a55d87f4395683aaee9617eb72f00a3f",
+    "src/workcell_r_v11/specialty.py": "c79ffc1c0bd81c7fe5d8381a72035781b66ee43ef371d7ba3b4c5cff6b28265d",
+    "src/workcell_r_v11/specialty_bridge.py": "cf805ceae711330afa616c059d66bc095abeaf618b24a9bedf9b79ef194139b0",
+    "src/workcell_r_v11/state_bounds.py": "18c7c57bfd7a54223d0bfe2725c0c4be7c97bb2332a2336eb8c282337e6918e4",
+    "src/workcell_r_v11/study.py": "0819700116bb1b02ae49dd2710efacd49943f717639045b8100fc04323ea8a71",
+    "src/workcell_r_v11/tests/test_geometry_v11.py": "2d0bb0d5573b430236733e47fd5ad7b1f92886e2376f388833a1080f2fdd2e5a",
+    "src/workcell_r_v11/tests/test_planning.py": "b89046783fa55b64c1cebe95cd7442179850f6c5decae9f10a023f47e4319d2b",
+    "src/workcell_r_v11/tests/test_querying.py": "9e921f641c11e468b60b769cbc7debdd121c702bbac3a01b2cc2944334b52744",
+    "src/workcell_r_v11/tests/test_selection.py": "537aec75d38d30bbebb7269a095eee0c01998426079a5f007baf80976535c0e1",
+    "src/workcell_r_v11/tests/test_slam_v11.py": "e3f493542e7e565d822bad9027eb46c7e22b5281a3582460571dc14a864c114b",
+    "src/workcell_r_v11/tests/test_specialty_bridge.py": "2b9f48f34f4be091a438182e8bb3857aeb2d45a3555baf1a32f71bc7214e9837",
+    "src/workcell_r_v11/tests/test_specialty_v11.py": "7f19652c63e84142ebd555384fe16028ad741f4457cd799ee0f6c443cbc8ac69",
+    "src/workcell_r_v11/tests/test_verify_v11.py": "c3a7c94e77733ce14514ca00e61a61287420e2c82fcd02366558ffa60c15953b",
+    "src/workcell_r_v11/verify.py": "3ea6a5200373c704bb3a7f93c90da4062ab56ff679264e8e2f70ce6b13555de4",
+    "src/workcell_r_v11/verify_query.py": "3c3bf722197aa87b992ef8c53781c8d43be1fcc38252e4ef9b31ae32bb1411d5",
+    "src/workcell_r_v12/__init__.py": "3d73be57ad23dbc769b03e66a4355b9f55bb3dbbaed9df59e6242b551ca052dd",
+    "src/workcell_r_v12/actuator_episode.py": "5da54c18fa417d83cfc63e8385decc3ad8dc39c1fc5bfb84898f3545845b2703",
+    "src/workcell_r_v12/actuator_qualification.py": "385fe8ac32103a57bcaf68993f661de38ddc03a9c6523116e192ae8142ba48fe",
+    "src/workcell_r_v12/analyze.py": "591d2e32b94d7acfcf12078b8c673c3c2d3bfba4b4ed214ae3efa2f0200a3fa4",
+    "src/workcell_r_v12/candidate_library.py": "ba88befe44f98a56ef0525d9e29c38604e6c47b6cc472aa232659e8fe8703fc9",
+    "src/workcell_r_v12/certification_extension.py": "d174c2e754d5cfd97a33a6bb3de65919cfd9321393e3bec0d8e15525f035540e",
+    "src/workcell_r_v12/contracts.py": "dba64dfeb0f9c3e6dbcae4c3182f831e881f1b0d086673437b828444bbc0ac72",
+    "src/workcell_r_v12/controller.py": "30fff77fc6fc2e67a6d417f1e84f44f3653efc244d7443ef34ccef38ba19f3d8",
+    "src/workcell_r_v12/diagnose_g2_v12.py": "629a249945dfcabed185ce4f0d530ed543412f558e7c2d3a106cf2fb4b7e94d4",
+    "src/workcell_r_v12/feasibility_quick_v12.py": "659e78ab1940ca547804836f1d1fc925a826e3e2b9de06eebaa12ee391b737c1",
+    "src/workcell_r_v12/feasibility_v12.py": "0b94d58b97b26909baa453e19c6b54a8d7cc5893e1f4bcf7ec73e47d9902b65d",
+    "src/workcell_r_v12/g2_backup_capability_sweep.py": "0e2b19f69e1d9fdde74913b424e107f69f2088de654aed55bff3dd97f3de9d7c",
+    "src/workcell_r_v12/g2_box_direct.py": "b441ceb2559728d388b28424b1d53a7620750b85fc228e75611671433540ebd0",
+    "src/workcell_r_v12/g2_box_guard_diagnostic.py": "4857ce4fba14ee4cdb56f6456c7b47ee573210954d5d9d6ea72a4a073fa951ea",
+    "src/workcell_r_v12/g2_control_search.py": "799796d0a597a0f26c510d3c3d658d4ff3ecf2cb67da582423920fb0f9686b44",
+    "src/workcell_r_v12/g2_dual_envelope.py": "beae6e111ea6b9fe5daf67768be28eedb88a85881263f55e8d29d1c87fdfed4a",
+    "src/workcell_r_v12/g2_extended_factorial.py": "9c02c3df0a7e7b354240488adde5778696ae96040e27c06c8c03b67aade6d26f",
+    "src/workcell_r_v12/g2_formal_qualified.py": "a79a16d01d813ca4ac7ae9030c8f353d06c564db0b23dea685fbbf4ca759f8f8",
+    "src/workcell_r_v12/g2_qualification_factorial.py": "1cdc7051d66e95746bca4c6300944549250e442760c455da3c998fb661ed8922",
+    "src/workcell_r_v12/g2_sensing_geometry.py": "bc4b60a120f5e7a0a0fb2d8a78e48efd43129a7cc2718636e00bc2393ab5985f",
+    "src/workcell_r_v12/geometry.py": "c1b0a64d0ce7e6841477706af6e7d37d76ffe33c989dd6da62eb112ab495a383",
+    "src/workcell_r_v12/global_viability.py": "e945657857344aa69828719bbfac359638bdc04c297903237ca2a733f7423fbd",
+    "src/workcell_r_v12/global_viability_episode.py": "697f9184c7e18bd1feb44cd8b73109211358a4281c030a542fbae82a0c1a1700",
+    "src/workcell_r_v12/hindsight_feasibility_v12.py": "044afcdb61ffe9f99a65295ab43321724ccc43f1ea6da7da235b9174297fbb31",
+    "src/workcell_r_v12/margin_attribution.py": "218edc9af4b52391b9878c81dfd6e160f34198653e706c1d96d901eb6972cbeb",
+    "src/workcell_r_v12/planning.py": "d8cb02a5ed32d427b5314252cebc13e4d9a44a78c766bc74247edefae07aed8c",
+    "src/workcell_r_v12/priority_control.py": "e5646f2696499d6d5d248f8c244c6c335aec35619097ade17a435b0d9e11c555",
+    "src/workcell_r_v12/query_study.py": "932f5250916b2a99673f9e1d9e28e3e981169e357653159e9d129c1f1dfa8a53",
+    "src/workcell_r_v12/querying.py": "f161e54ffbe1196a5b107da168bfe5d79cd3bef6250a83a4252aa5af03f8fad8",
+    "src/workcell_r_v12/real_slam/__init__.py": "53e31d02b7a67eb1f7d5f90f39fd054ebfdd4225d57573c9afb695a374ff9bc3",
+    "src/workcell_r_v12/real_slam/associations.py": "e9d9ba8b5b74b22aa8152b0eb8ba7c1303ac7c6f80d8316ccaceb781cb35263a",
+    "src/workcell_r_v12/real_slam/evaluate_native.py": "aab5ca9acebc04f74a522cc8316899f9a9fa2a254a68cf6a9242cceb1d884f5f",
+    "src/workcell_r_v12/real_slam/native_setup.py": "8413217ea1972c9d732695533d8c48d4dc6e2071dafa8693434dc94b3d5c822e",
+    "src/workcell_r_v12/real_slam/native_study.py": "ab5bae4bf0cef8dfa45bbec78fb6d09439d059d3376f2541537a6cabc9b03f12",
+    "src/workcell_r_v12/real_slam/patch_atomic_publication.py": "f59b9f34f8385073eea835f02d04889940065c519b355f5796b53408072856b9",
+    "src/workcell_r_v12/real_slam/publication.py": "270bb53f78853a30e755cdba058908b87f8c781ef6f9eda5daad39d8758bb451",
+    "src/workcell_r_v12/real_slam/queueing.py": "a64717d68b1fac3bc8726bf7bc92b28c85316c9ef76122b9d173fc56695bbfbc",
+    "src/workcell_r_v12/real_slam/registration.py": "2cd423c125674fcbe496d5dd55a3f9906580e1026a49dbaf35507b4c73bffb38",
+    "src/workcell_r_v12/real_slam/trace_study.py": "b8f9b32469892bc19828855ee45055132b898e82dc992be4c7c8c7eafceca245",
+    "src/workcell_r_v12/real_slam/verify_trace_study.py": "37e578a0e3b0e531792f72b6722b76ebc7905a00e0b39c22b802ce4096e361a5",
+    "src/workcell_r_v12/reproduce.py": "31f32d788c689a6e194a40161607a7bd2fe9583e1d2bd0d5ca1fc035131b841f",
+    "src/workcell_r_v12/run_s01_regression.py": "e1fa4baeb8448c3788c2d52a494946f8fa5d83cb582f5b7bc56ad352bb05aa5a",
+    "src/workcell_r_v12/runtime_study.py": "28df39558bf331f046531c0c73bc93dc21a20855207e91dcb343b181b28ff961",
+    "src/workcell_r_v12/selection.py": "92e66e557dabb148c318138a57bc3a35a55d87f4395683aaee9617eb72f00a3f",
+    "src/workcell_r_v12/specialty.py": "c79ffc1c0bd81c7fe5d8381a72035781b66ee43ef371d7ba3b4c5cff6b28265d",
+    "src/workcell_r_v12/specialty_bridge.py": "cf805ceae711330afa616c059d66bc095abeaf618b24a9bedf9b79ef194139b0",
+    "src/workcell_r_v12/state_bounds.py": "502f24f917440b818d1d656b9dbfc13fd11023f48fe84ee6fa307877290d0f77",
+    "src/workcell_r_v12/study.py": "0819700116bb1b02ae49dd2710efacd49943f717639045b8100fc04323ea8a71",
+    "src/workcell_r_v12/supervisor.py": "a14d91be6fe68038c415f0f8df912f9a2523a32bf52344ea70cac9424a5afc91",
+    "src/workcell_r_v12/tests/test_actuator_full_episode.py": "75f4764054919bc296163e5730ea442667ac9376619c37dd55951ba9067df194",
+    "src/workcell_r_v12/tests/test_actuator_qualification.py": "f4cf15a91e293e2b7759f257faafe22f4e9e25adf24d7eff8bf95ce9b0fad495",
+    "src/workcell_r_v12/tests/test_actuator_study_protocol.py": "0d26263eb4b6cedd5d4f740f896cfd54b4ee4f87968de1af749755a75fbce9b9",
+    "src/workcell_r_v12/tests/test_continuation_kernels.py": "a68ef2824726e9412a4c4abc5c356f3eabc452173c061e054771af37abbf9b29",
+    "src/workcell_r_v12/tests/test_geometry_v11.py": "2d0bb0d5573b430236733e47fd5ad7b1f92886e2376f388833a1080f2fdd2e5a",
+    "src/workcell_r_v12/tests/test_global_viability.py": "089e66bb58d8d31124e230b852937cb877630d4d85e0dab308d95e64ac9b6876",
+    "src/workcell_r_v12/tests/test_margin_attribution.py": "8e39b160efa8a4a04308ad70226052ca13eeee764d069f46450fb4135135475e",
+    "src/workcell_r_v12/tests/test_planning.py": "b89046783fa55b64c1cebe95cd7442179850f6c5decae9f10a023f47e4319d2b",
+    "src/workcell_r_v12/tests/test_priority_control.py": "e30bb3a00046e3115c2419dad19ac243df35e900cfffeab2b399138938520633",
+    "src/workcell_r_v12/tests/test_querying.py": "9e921f641c11e468b60b769cbc7debdd121c702bbac3a01b2cc2944334b52744",
+    "src/workcell_r_v12/tests/test_selection.py": "537aec75d38d30bbebb7269a095eee0c01998426079a5f007baf80976535c0e1",
+    "src/workcell_r_v12/tests/test_slam_v11.py": "e3f493542e7e565d822bad9027eb46c7e22b5281a3582460571dc14a864c114b",
+    "src/workcell_r_v12/tests/test_specialty_bridge.py": "2b9f48f34f4be091a438182e8bb3857aeb2d45a3555baf1a32f71bc7214e9837",
+    "src/workcell_r_v12/tests/test_specialty_v11.py": "7f19652c63e84142ebd555384fe16028ad741f4457cd799ee0f6c443cbc8ac69",
+    "src/workcell_r_v12/tests/test_v12_contracts.py": "ed98a95f30a1580882cd96bc9037d2c0401706ec3d77cb7e9aac131184f0f9da",
+    "src/workcell_r_v12/tests/test_v12_speed_support.py": "b3be3fa0082ba0ce28beea0e3c70fc15d350962394f2920ce374033ccc8a4fc2",
+    "src/workcell_r_v12/tests/test_verify_v11.py": "c3a7c94e77733ce14514ca00e61a61287420e2c82fcd02366558ffa60c15953b",
+    "src/workcell_r_v12/verify.py": "3ea6a5200373c704bb3a7f93c90da4062ab56ff679264e8e2f70ce6b13555de4",
+    "src/workcell_r_v12/verify_g2_extended.py": "7ef4a5badfdeead1920da22efe68ccc3b2177bc538c1761ec101f2609b2382a7",
+    "src/workcell_r_v12/verify_query.py": "3c3bf722197aa87b992ef8c53781c8d43be1fcc38252e4ef9b31ae32bb1411d5"
+  },
+  "source_hash_policy": "UTF-8 source with CRLF/CR normalized to LF; artifacts remain raw bytes",
+  "physical_config": {
+    "radius": 0.4,
+    "obstacle_speed_bound": 4.0,
+    "obstacle_acceleration_bound": 16.0,
+    "obstacle_z_bound": 0.08,
+    "home_z": 0.9,
+    "nominal_amax": 8.0,
+    "backup_speed": 1.6,
+    "actuator_models": [
+      [
+        0.04,
+        8.0
+      ],
+      [
+        0.1,
+        8.0
+      ],
+      [
+        0.04,
+        4.0
+      ],
+      [
+        0.1,
+        4.0
+      ]
+    ],
+    "actual_control_delay_s": 0.04,
+    "actual_retreat_amax": 8.0,
+    "horizon": 5.0,
+    "task_deadline": 5.0,
+    "interval_s": 0.1,
+    "planning_budget_s": 0.02,
+    "coarse_step_s": 0.025,
+    "fine_step_s": 0.005,
+    "required_margin": 0.005,
+    "max_refinement_rounds": 3,
+    "max_history": 10,
+    "wait_step_s": 0.1,
+    "candidate_speeds": [
+      0.8,
+      0.6
+    ],
+    "retry_limit": 1,
+    "forecast_margin": 0.05,
+    "forecast_monitor_margin": 0.005,
+    "forecast_probes": [
+      "descent_mid",
+      "work_arrival",
+      "dwell_mid",
+      "dwell_end"
+    ],
+    "shared_map": true,
+    "record_state": false,
+    "enforce_compute_budget": false,
+    "enable_cache": true,
+    "max_capture_age_s": 0.2,
+    "require_motion_consistency": true,
+    "schedule_wait_offsets": [
+      0.0,
+      0.12,
+      0.36,
+      0.6
+    ],
+    "schedule_clearance_penalty": 4.0,
+    "schedule_completion_time_weight": 0.05,
+    "enable_monitor_utility": true,
+    "enable_departure_windows": true,
+    "retain_departure_plan": true,
+    "conditional_retry": true,
+    "phase_speed_profiles": [
+      [
+        0.6,
+        0.8
+      ],
+      [
+        0.6,
+        1.0
+      ],
+      [
+        0.6,
+        1.2
+      ],
+      [
+        0.6,
+        1.6
+      ],
+      [
+        0.8,
+        0.6
+      ],
+      [
+        0.8,
+        1.0
+      ],
+      [
+        0.8,
+        1.2
+      ],
+      [
+        0.8,
+        1.6
+      ]
+    ],
+    "geometry_tightening": true,
+    "monitor_deficit_weight": 4.0,
+    "departure_grid_s": 0.1,
+    "plan_switch_improvement": 0.03,
+    "retry_min_margin_improvement": 0.015,
+    "max_schedule_candidates": 12,
+    "early_reject_catalog": true
+  },
+  "envelope": {
+    "obstacle_speed": 4.0,
+    "obstacle_acceleration": 16.0,
+    "obstacle_z": 0.08,
+    "clearance_radius": 0.4,
+    "required_margin": 0.005,
+    "actuator_models": [
+      [
+        0.04,
+        8.0
+      ],
+      [
+        0.1,
+        8.0
+      ],
+      [
+        0.04,
+        4.0
+      ],
+      [
+        0.1,
+        4.0
+      ]
+    ],
+    "sensor_support_inflation": 0.060621778264910706,
+    "actuator_attestation_digest": null
+  },
+  "rosters": {
+    "functional": [
+      {
+        "index": 0,
+        "domain": "nominal",
+        "seed": "1810983718654231864"
+      },
+      {
+        "index": 1,
+        "domain": "joint_shift",
+        "seed": "7282957222790873909"
+      },
+      {
+        "index": 2,
+        "domain": "nominal",
+        "seed": "14978499625897247030"
+      },
+      {
+        "index": 3,
+        "domain": "joint_shift",
+        "seed": "16199831086602537919"
+      }
+    ],
+    "qualification": [
+      {
+        "index": 0,
+        "domain": "nominal",
+        "seed": "14817524458867269342"
+      },
+      {
+        "index": 1,
+        "domain": "joint_shift",
+        "seed": "5884370298861561887"
+      },
+      {
+        "index": 2,
+        "domain": "nominal",
+        "seed": "11073373214830392934"
+      },
+      {
+        "index": 3,
+        "domain": "joint_shift",
+        "seed": "46407010541786763"
+      },
+      {
+        "index": 4,
+        "domain": "nominal",
+        "seed": "17739351996538972541"
+      },
+      {
+        "index": 5,
+        "domain": "joint_shift",
+        "seed": "18193012264731669284"
+      },
+      {
+        "index": 6,
+        "domain": "nominal",
+        "seed": "3855563563025281285"
+      },
+      {
+        "index": 7,
+        "domain": "joint_shift",
+        "seed": "785923548924139937"
+      },
+      {
+        "index": 8,
+        "domain": "nominal",
+        "seed": "11648143451115489517"
+      },
+      {
+        "index": 9,
+        "domain": "joint_shift",
+        "seed": "18397933743281578588"
+      },
+      {
+        "index": 10,
+        "domain": "nominal",
+        "seed": "1325051626859419526"
+      },
+      {
+        "index": 11,
+        "domain": "joint_shift",
+        "seed": "16022544829253314519"
+      }
+    ]
+  },
+  "excluded_diagnostic_namespaces": [
+    1720,
+    1830
+  ],
+  "decision_tolerance_m": 1e-10,
+  "utility_tolerance": 2e-12,
+  "budget_ms": 20.0,
+  "methods": [
+    "prepared_reference",
+    "native_serial"
+  ],
+  "order": "reference/native on even parent index; native/reference on odd",
+  "workload": "one worker, serial kernels, all four actuators, fresh snapshot per decision",
+  "hardware_dispatch_measured": false,
+  "stages": {
+    "functional": "parity only; timings excluded from qualification",
+    "qualification": "held-out host timing; not hardware or real-time certification"
+  },
+  "advance_rule": "all structural decisions equal, margins within tolerance, no changed support or future reads",
+  "qualification_rule": "all measured planning decisions within 20 ms and complete physical timing evidence",
+  "final_test_used": false
+}

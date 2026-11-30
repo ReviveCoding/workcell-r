@@ -1,0 +1,485 @@
+{
+  "schema": "continuation-timing-receipt-v2",
+  "classification": "DEVELOPMENT_ONLY",
+  "decision": "TIMING_NOT_PHYSICALLY_QUALIFIED",
+  "registration_commit": "7177b3810d9f0de5f4e0bd7218d2a9c6b27ec1ba",
+  "initial_registration_commit": "2d786ecc3aad6452899fd0bc2c45bb3293072ef7",
+  "registration_path": "experiments/registrations/continuation-timing-v2.json",
+  "registration_sha256_lf": "aade3b36d20faafb522f6527f1b7d68f068a6bdb654860c3625c9c57f7b98e32",
+  "qualification_path": "experiment_runs/continuation-timing-v2/qualification",
+  "summary": {
+    "protocol": "continuation-timing-v2",
+    "stage": "qualification",
+    "evidence": "held-out host timing; not hardware or real-time certification",
+    "independent_parents": 12,
+    "cold_kernel_compilation_s": 0.8249231000663713,
+    "physical_dispatch": {
+      "status": "BLOCKED_PHYSICAL_DISPATCH_DATA",
+      "schema": "workcell-physical-dispatch-v1",
+      "independent_trials": 0,
+      "physical_dispatch_measured": false,
+      "command_to_receipt_ms": null,
+      "receipt_to_brake_ms": null,
+      "total_dispatch_ms": null,
+      "deadline_misses": null,
+      "physical_authorizations": 0,
+      "required_fields": [
+        "trial_id",
+        "kind",
+        "clock_id",
+        "calibration_id",
+        "raw_source",
+        "raw_sha256",
+        "planning_started_s",
+        "deadline_s",
+        "command_issued_s",
+        "controller_received_s",
+        "brake_onset_s"
+      ],
+      "reason": "No independently recorded dispatch, receipt and brake-onset observations supplied"
+    },
+    "final_test_used": false,
+    "model_timing_reservation_s": 0.02,
+    "snapshot_cache_scope": "one arrived snapshot, at most 32 entries per cache",
+    "numerical_fastmath": false,
+    "kernel_threads": 1,
+    "methods": {
+      "prepared_reference": {
+        "controller": {
+          "parents": 12,
+          "started": 12,
+          "task_commits": 0,
+          "completed": 0,
+          "failed": 0,
+          "safe_abort": 12,
+          "deferred": 0,
+          "min_scored_clearance_margin": 0.15369489688534854,
+          "inspections": 311,
+          "permits": 299,
+          "full_catalog_bad": 0,
+          "release_changes": 115,
+          "epoch_changes": 0,
+          "invalid_or_changed_releases": 0,
+          "future": 0,
+          "reasons_at_backup": {
+            "available": 12
+          },
+          "snapshot_rejections": 0,
+          "wall_ms": {
+            "p50": 149.4982000440359,
+            "p95": 216.53649996733293,
+            "p99": 252.82267000293353
+          },
+          "over20": 250
+        },
+        "sensor_to_dispatch_ms": {
+          "n": 12,
+          "p50": 58.59310005325824,
+          "p95": 98.26299999840555,
+          "p99": 111.42780005000533,
+          "maximum": 114.71900006290525,
+          "over20": 12
+        },
+        "modeled_permissions": 12,
+        "timely_modeled_permissions": 0
+      },
+      "native_serial": {
+        "controller": {
+          "parents": 12,
+          "started": 12,
+          "task_commits": 0,
+          "completed": 0,
+          "failed": 0,
+          "safe_abort": 12,
+          "deferred": 0,
+          "min_scored_clearance_margin": 0.15369489688534854,
+          "inspections": 311,
+          "permits": 299,
+          "full_catalog_bad": 0,
+          "release_changes": 115,
+          "epoch_changes": 0,
+          "invalid_or_changed_releases": 0,
+          "future": 0,
+          "reasons_at_backup": {
+            "available": 12
+          },
+          "snapshot_rejections": 0,
+          "wall_ms": {
+            "p50": 92.59610006120056,
+            "p95": 143.76754994736984,
+            "p99": 165.69657000945878
+          },
+          "over20": 230
+        },
+        "sensor_to_dispatch_ms": {
+          "n": 12,
+          "p50": 44.169750006403774,
+          "p95": 65.04119997844099,
+          "p99": 76.29200000315906,
+          "maximum": 79.10470000933856,
+          "over20": 12
+        },
+        "modeled_permissions": 12,
+        "timely_modeled_permissions": 0
+      }
+    },
+    "watchdog": {
+      "early_3ms": {
+        "n": 6,
+        "fired": 0,
+        "missed": 0,
+        "cancellation_or_dispatch_races": 0,
+        "software_dispatch_lateness_ms": {
+          "n": 0,
+          "p50": null,
+          "p95": null,
+          "p99": null,
+          "maximum": null,
+          "over20": 0
+        },
+        "planner_ms": {
+          "n": 6,
+          "p50": 3.2512999999999996,
+          "p95": 3.3812249999999997,
+          "p99": 3.410565,
+          "maximum": 3.4179,
+          "over20": 0
+        }
+      },
+      "forced_45ms": {
+        "n": 6,
+        "fired": 6,
+        "missed": 0,
+        "cancellation_or_dispatch_races": 0,
+        "software_dispatch_lateness_ms": {
+          "n": 6,
+          "p50": 10.9055,
+          "p95": 12.614925,
+          "p99": 12.731625,
+          "maximum": 12.7608,
+          "over20": 0
+        },
+        "planner_ms": {
+          "n": 6,
+          "p50": 45.51745,
+          "p95": 45.649874999999994,
+          "p99": 45.653014999999996,
+          "maximum": 45.6538,
+          "over20": 6
+        }
+      },
+      "native_sensor_to_dispatch": {
+        "n": 12,
+        "fired": 12,
+        "missed": 0,
+        "cancellation_or_dispatch_races": 0,
+        "software_dispatch_lateness_ms": {
+          "n": 12,
+          "p50": 5.0832,
+          "p95": 10.428464999999997,
+          "p99": 11.475533,
+          "maximum": 11.7373,
+          "over20": 0
+        },
+        "planner_ms": {
+          "n": 12,
+          "p50": 42.021950000000004,
+          "p95": 53.898664999999994,
+          "p99": 56.27277300000001,
+          "maximum": 56.8663,
+          "over20": 12
+        }
+      }
+    },
+    "relative": {
+      "controller_p95_speedup": 1.5061569877667262,
+      "sensor_to_dispatch_p95_speedup": 1.5107808593780019
+    },
+    "decision": "TIMING_NOT_PHYSICALLY_QUALIFIED",
+    "qualification_failures": [
+      "controller decisions exceeded 20 ms",
+      "sensor-to-dispatch computations exceeded 20 ms",
+      "physical dispatch/brake evidence unavailable",
+      "finite host observations provide no hard real-time bound"
+    ],
+    "parity": {
+      "parents": 12,
+      "decisions": 311,
+      "structural_mismatches": 0,
+      "max_margin_error_m": 0.0,
+      "allowable_margin_error_m": 1e-10
+    }
+  },
+  "host": {
+    "platform": "Windows-11-10.0.26300-SP0",
+    "python": "3.13.14 (tags/v3.13.14:fd17997, Jun 10 2026, 13:03:48) [MSC v.1944 64 bit (AMD64)]",
+    "numpy": "2.3.5",
+    "numba": "0.63.1",
+    "llvmlite": "0.46.0",
+    "git_head": "7177b3810d9f0de5f4e0bd7218d2a9c6b27ec1ba"
+  },
+  "artifact_manifest": {
+    "host.json": "540c7e6143f94ae06e2549695be5316298eb1fe1e7b1ff95252189eece1b7231",
+    "parent-00.json": "66ff21299c049e109fc035057c119edf20329daaaaac1acb66d4d49eb4588d69",
+    "parent-01.json": "93d97004f2ff720123ee9404e62eaf9f2f2c8e1959732fe64b4aa3aeaf5f2cd4",
+    "parent-02.json": "88247465f20865370a2cfe282f339ce4f0340886241ae9ff3dc8f622e3bc0b20",
+    "parent-03.json": "9933326609f8b1da28bde6ca2e522bf8b2bd38a79b27a891cddac20330c97f81",
+    "parent-04.json": "8f48922ab17d7b92bc8347d6f16e58f4a4f630d17cb69b77d06ab491579f14cc",
+    "parent-05.json": "0f23900b288264827b43b02a01169bcfb83fc70553539d76c0883ce01b3e6167",
+    "parent-06.json": "216f92f55ee4edda33eaf4d83133cf9e0802f21c61c9cc251e47b68822d71b9b",
+    "parent-07.json": "2d47fda0f67ac715c1bd574e526fadf46a28023e70d11757943f2f1a0ec3a94c",
+    "parent-08.json": "6b227f9d4debb88d4abfea1a08ec723ce52f6ba1844cd0b1ca1f575b143991e4",
+    "parent-09.json": "330dbe783db6a6b13aa8ece4c39bc90dab54ad9c277e5a1828f4ceb9cc03f924",
+    "parent-10.json": "7a419299a56cb50e9c9d26cc58a70a8f74266043b3012a2c3a7f41987b649c7d",
+    "parent-11.json": "22628dd1cf746942e5097191f52d2e98eb96c13e8dc3958617c9b9e8a84fae78",
+    "records.json": "c1f7e3a15afd0c01195eac5fc09c50b171416f9ac5d4f19d4f2814d605bd8646",
+    "registration.json": "e926d8bc3b46a50fec452745e9a9018c4d8d091b9cab65b3a9f13a135d68f2c6",
+    "summary.json": "9a58a0e0e9d04113f27ffe2198b4fd1e3c4482e684e987a7ec9736606e7d2652"
+  },
+  "artifact_manifest_sha256": "325b99785a9de9af580216cd9fcd66bcc8c501807b74c815439432d94d173b65",
+  "functional": {
+    "path": "experiment_runs/continuation-timing-v1/functional",
+    "summary": {
+      "protocol": "continuation-timing-v1",
+      "stage": "functional",
+      "evidence": "parity only; timings excluded from qualification",
+      "independent_parents": 4,
+      "cold_kernel_compilation_s": 0.8646047000074759,
+      "physical_dispatch": {
+        "status": "BLOCKED_PHYSICAL_DISPATCH_DATA",
+        "schema": "workcell-physical-dispatch-v1",
+        "independent_trials": 0,
+        "physical_dispatch_measured": false,
+        "command_to_receipt_ms": null,
+        "receipt_to_brake_ms": null,
+        "total_dispatch_ms": null,
+        "deadline_misses": null,
+        "physical_authorizations": 0,
+        "required_fields": [
+          "trial_id",
+          "kind",
+          "clock_id",
+          "calibration_id",
+          "raw_source",
+          "raw_sha256",
+          "planning_started_s",
+          "deadline_s",
+          "command_issued_s",
+          "controller_received_s",
+          "brake_onset_s"
+        ],
+        "reason": "No independently recorded dispatch, receipt and brake-onset observations supplied"
+      },
+      "final_test_used": false,
+      "model_timing_reservation_s": 0.02,
+      "snapshot_cache_scope": "one arrived snapshot, at most 32 entries per cache",
+      "numerical_fastmath": false,
+      "kernel_threads": 1,
+      "methods": {
+        "prepared_reference": {
+          "controller": {
+            "parents": 4,
+            "started": 4,
+            "task_commits": 0,
+            "completed": 0,
+            "failed": 0,
+            "safe_abort": 4,
+            "deferred": 0,
+            "min_scored_clearance_margin": 0.08811179226443999,
+            "inspections": 105,
+            "permits": 100,
+            "full_catalog_bad": 0,
+            "release_changes": 43,
+            "epoch_changes": 1,
+            "invalid_or_changed_releases": 0,
+            "future": 0,
+            "reasons_at_backup": {
+              "available": 4
+            },
+            "snapshot_rejections": 0,
+            "wall_ms": {
+              "p50": 173.42460004147142,
+              "p95": 291.1866200622171,
+              "p99": 314.0458840318024
+            },
+            "over20": 85
+          },
+          "sensor_to_dispatch_ms": {
+            "n": 4,
+            "p50": 68.7148500001058,
+            "p95": 70.31368502648547,
+            "p99": 70.53713703760877,
+            "maximum": 70.5930000403896,
+            "over20": 4
+          },
+          "modeled_permissions": 4,
+          "timely_modeled_permissions": 0
+        },
+        "native_serial": {
+          "controller": {
+            "parents": 4,
+            "started": 4,
+            "task_commits": 0,
+            "completed": 0,
+            "failed": 0,
+            "safe_abort": 4,
+            "deferred": 0,
+            "min_scored_clearance_margin": 0.08811179226443999,
+            "inspections": 105,
+            "permits": 100,
+            "full_catalog_bad": 0,
+            "release_changes": 43,
+            "epoch_changes": 1,
+            "invalid_or_changed_releases": 0,
+            "future": 0,
+            "reasons_at_backup": {
+              "available": 4
+            },
+            "snapshot_rejections": 0,
+            "wall_ms": {
+              "p50": 101.27410001587123,
+              "p95": 145.9530800115317,
+              "p99": 154.47868399322033
+            },
+            "over20": 83
+          },
+          "sensor_to_dispatch_ms": {
+            "n": 4,
+            "p50": 53.46490000374615,
+            "p95": 62.45841006166302,
+            "p99": 63.40264205704443,
+            "maximum": 63.638700055889785,
+            "over20": 4
+          },
+          "modeled_permissions": 4,
+          "timely_modeled_permissions": 0
+        }
+      },
+      "watchdog": {},
+      "relative": {
+        "controller_p95_speedup": 1.9950700597699653,
+        "sensor_to_dispatch_p95_speedup": 1.125768090431172
+      },
+      "decision": "PARITY_VERIFIED_DEVELOPMENT_ONLY",
+      "qualification_failures": [
+        "controller decisions exceeded 20 ms",
+        "sensor-to-dispatch computations exceeded 20 ms",
+        "physical dispatch/brake evidence unavailable",
+        "finite host observations provide no hard real-time bound"
+      ],
+      "parity": {
+        "parents": 4,
+        "decisions": 105,
+        "structural_mismatches": 0,
+        "max_margin_error_m": 0.0,
+        "allowable_margin_error_m": 1e-10
+      }
+    },
+    "artifact_manifest_sha256": "d7737489d6d1fd875c12023df4ea78663fd206d7f6117a3a6ae2ec5060619a74"
+  },
+  "independent_recount": {
+    "status": "VERIFIED",
+    "source_files": 199,
+    "sealed_artifacts": 16,
+    "independent_parents": 12,
+    "paired_decisions": 311,
+    "maximum_margin_difference_m": 0.0,
+    "recounted": {
+      "prepared_reference": {
+        "parents": 12,
+        "outcomes": {
+          "safe_abort": 12
+        },
+        "decisions": 311,
+        "controller_ms": {
+          "n": 311,
+          "p50": 149.4982000440359,
+          "p95": 216.53649996733293,
+          "p99": 252.82267000293353,
+          "maximum": 260.72390004992485,
+          "over20": 250
+        },
+        "sensor_to_dispatch_ms": {
+          "n": 12,
+          "p50": 58.59310005325824,
+          "p95": 98.26299999840555,
+          "p99": 111.42780005000533,
+          "maximum": 114.71900006290525,
+          "over20": 12
+        }
+      },
+      "native_serial": {
+        "parents": 12,
+        "outcomes": {
+          "safe_abort": 12
+        },
+        "decisions": 311,
+        "controller_ms": {
+          "n": 311,
+          "p50": 92.59610006120056,
+          "p95": 143.76754994736984,
+          "p99": 165.69657000945878,
+          "maximum": 196.82840001769364,
+          "over20": 230
+        },
+        "sensor_to_dispatch_ms": {
+          "n": 12,
+          "p50": 44.169750006403774,
+          "p95": 65.04119997844099,
+          "p99": 76.29200000315906,
+          "maximum": 79.10470000933856,
+          "over20": 12
+        }
+      }
+    },
+    "timing_certificate_issued": false,
+    "physical_authorizations": 0
+  },
+  "independent_recount_sha256": "b5b31013612e143f3c62d6b5e32fb78871d01f17ec5864eb25ff05ed14ed1d27",
+  "focused_tests": {
+    "passed": 26,
+    "skipped": 0,
+    "log": "local/kernel_tests_02.log",
+    "sha256": "c5075f190a1b0fbc09e3d3d76f2a89429bbc641dac562db4ef30462d2b2da8be"
+  },
+  "physical_intake": {
+    "status": "BLOCKED_PHYSICAL_DISPATCH_DATA",
+    "schema": "workcell-physical-dispatch-v1",
+    "independent_trials": 0,
+    "physical_dispatch_measured": false,
+    "command_to_receipt_ms": null,
+    "receipt_to_brake_ms": null,
+    "total_dispatch_ms": null,
+    "deadline_misses": null,
+    "physical_authorizations": 0,
+    "required_fields": [
+      "trial_id",
+      "kind",
+      "clock_id",
+      "calibration_id",
+      "raw_source",
+      "raw_sha256",
+      "planning_started_s",
+      "deadline_s",
+      "command_issued_s",
+      "controller_received_s",
+      "brake_onset_s"
+    ],
+    "reason": "No independently recorded dispatch, receipt and brake-onset observations supplied",
+    "verification_scope": "Raw-record digest, timestamp agreement, identity and ordering only; the parser does not independently establish sensor provenance or a physical timing bound"
+  },
+  "isolated_interval_utc": {
+    "start": "2026-11-30T14:45:27.4609085Z",
+    "end": "2026-11-30T14:46:35.8946177Z exit=0"
+  },
+  "retained_attempts": [
+    "local/registration.log",
+    "local/registration_02.log",
+    "local/registration_v2.log",
+    "local/kernel_tests_01.log",
+    "local/kernel_tests_02.log",
+    "local/profile_timing.log",
+    "local/profile_native.log"
+  ],
+  "qualification_evidence_scope": "12 synthetic parents,311 paired controller decisions; no physical dispatch, brake timing or final-test evidence"
+}

@@ -1,0 +1,257 @@
+{
+  "status": "PASS",
+  "checks": 30340,
+  "streams": 10,
+  "total_publications": 15150,
+  "strict_task_frame_ready_publications": 0,
+  "source_sha256": {
+    "replay_contracts.py": "b3629b565d526c90ad61841de2c0f548d7a765ea65d8874d012744d01ecf510b",
+    "contracts.py": "723774274256ba82fd866a68b986e4feae9f0a0aa21d4f63e529677a9ad4ec15"
+  },
+  "runs": [
+    {
+      "source_run": "fr1_xyz_fifo_r0",
+      "processed_publications": 792,
+      "ok_publications": 792,
+      "fresh_ok_publications": 786,
+      "grid_count": 532,
+      "fresh_ok_decisions": 523,
+      "fresh_snapshot_unchanged_decisions": 505,
+      "strict_task_frame_ready_publications": 0,
+      "blocked_reason_counts": {
+        "atomic_pose_map_unproven": 765,
+        "map_snapshot_changed_during_tracking": 27
+      },
+      "map_identity_changes": 0,
+      "binding_revocation_events": 175,
+      "input_files_sha256": {
+        "run.json": "78625c9c57845833ee68c8a2222658866c1f13d9331bac9a0960d1bb42756c3c",
+        "online.csv": "958561c008978a0d60dddaf4f3ef1110fef5b8b5040b05ff0d9e5ed6e4fc5aa0"
+      }
+    },
+    {
+      "source_run": "fr1_xyz_fifo_r1",
+      "processed_publications": 792,
+      "ok_publications": 792,
+      "fresh_ok_publications": 33,
+      "grid_count": 532,
+      "fresh_ok_decisions": 27,
+      "fresh_snapshot_unchanged_decisions": 23,
+      "strict_task_frame_ready_publications": 0,
+      "blocked_reason_counts": {
+        "atomic_pose_map_unproven": 754,
+        "map_snapshot_changed_during_tracking": 38
+      },
+      "map_identity_changes": 0,
+      "binding_revocation_events": 186,
+      "input_files_sha256": {
+        "run.json": "e263f1739d087816401fa6378373900fc578c6cab7664ef70c8e1c7dd9c0226c",
+        "online.csv": "254123f1ce7724eba4493d7b653f6f1ac9d57e238658f6c2f71cc43756f7919a"
+      }
+    },
+    {
+      "source_run": "fr1_xyz_latest_r0",
+      "processed_publications": 768,
+      "ok_publications": 768,
+      "fresh_ok_publications": 768,
+      "grid_count": 532,
+      "fresh_ok_decisions": 530,
+      "fresh_snapshot_unchanged_decisions": 513,
+      "strict_task_frame_ready_publications": 0,
+      "blocked_reason_counts": {
+        "atomic_pose_map_unproven": 740,
+        "map_snapshot_changed_during_tracking": 28
+      },
+      "map_identity_changes": 0,
+      "binding_revocation_events": 170,
+      "input_files_sha256": {
+        "run.json": "7efddb1ce09d8f0d53950d85abfdd83bd8fba350cb35707d1d216373803d38b2",
+        "online.csv": "f2391f8630b5615d390c58f1d781e5ee9f7f3e559f7aaef9b21ce85b97fa5a70"
+      }
+    },
+    {
+      "source_run": "fr1_xyz_latest_r1",
+      "processed_publications": 583,
+      "ok_publications": 583,
+      "fresh_ok_publications": 580,
+      "grid_count": 532,
+      "fresh_ok_decisions": 516,
+      "fresh_snapshot_unchanged_decisions": 489,
+      "strict_task_frame_ready_publications": 0,
+      "blocked_reason_counts": {
+        "atomic_pose_map_unproven": 550,
+        "map_snapshot_changed_during_tracking": 33
+      },
+      "map_identity_changes": 0,
+      "binding_revocation_events": 167,
+      "input_files_sha256": {
+        "run.json": "0bb2d17676757d2ae114a32f31ed4b58c233a9767b981276b56695538bb0bc11",
+        "online.csv": "b6bc29077e1fc5bd7ea743ca098d33e77ebaa3d6c52e4add225cd94f420d68ad"
+      }
+    },
+    {
+      "source_run": "fr2_desk_fifo_r0",
+      "processed_publications": 2893,
+      "ok_publications": 2893,
+      "fresh_ok_publications": 21,
+      "grid_count": 1977,
+      "fresh_ok_decisions": 13,
+      "fresh_snapshot_unchanged_decisions": 12,
+      "strict_task_frame_ready_publications": 0,
+      "blocked_reason_counts": {
+        "atomic_pose_map_unproven": 2762,
+        "map_snapshot_changed_during_tracking": 131
+      },
+      "map_identity_changes": 0,
+      "binding_revocation_events": 628,
+      "input_files_sha256": {
+        "run.json": "8cfc6ba72d6bbc350cc2cf56e568cb00fc61338a362f2d42b21c446337cd2e2e",
+        "online.csv": "d2379959b6667bdcd1395cbf0499abf2196b9d9566222ef67e9fe1c783b3f7be"
+      }
+    },
+    {
+      "source_run": "fr2_desk_fifo_r1",
+      "processed_publications": 2893,
+      "ok_publications": 2893,
+      "fresh_ok_publications": 56,
+      "grid_count": 1977,
+      "fresh_ok_decisions": 37,
+      "fresh_snapshot_unchanged_decisions": 36,
+      "strict_task_frame_ready_publications": 0,
+      "blocked_reason_counts": {
+        "atomic_pose_map_unproven": 2783,
+        "map_snapshot_changed_during_tracking": 110
+      },
+      "map_identity_changes": 0,
+      "binding_revocation_events": 531,
+      "input_files_sha256": {
+        "run.json": "ca744a0c9bc27a20bff4d107e9903fdb6bbb3f1d3bdd1ce35f68aed2459c66f4",
+        "online.csv": "192304008f55e4fd2e96be4fe31f0c13693d434606f6625c909e7d24e78c2435"
+      }
+    },
+    {
+      "source_run": "fr2_desk_latest_r0",
+      "processed_publications": 2342,
+      "ok_publications": 2342,
+      "fresh_ok_publications": 2334,
+      "grid_count": 1977,
+      "fresh_ok_decisions": 1920,
+      "fresh_snapshot_unchanged_decisions": 1831,
+      "strict_task_frame_ready_publications": 0,
+      "blocked_reason_counts": {
+        "atomic_pose_map_unproven": 2233,
+        "map_snapshot_changed_during_tracking": 109
+      },
+      "map_identity_changes": 0,
+      "binding_revocation_events": 555,
+      "input_files_sha256": {
+        "run.json": "34b880760dd86c11d2acbd57ad7ba6adc3d11717b4c8cb7b54a86785df5349fb",
+        "online.csv": "80934258e3389ac33715db591f2308d56cf9551d01497970fe4a999f28be2765"
+      }
+    },
+    {
+      "source_run": "fr2_desk_latest_r1",
+      "processed_publications": 2036,
+      "ok_publications": 2036,
+      "fresh_ok_publications": 2023,
+      "grid_count": 1977,
+      "fresh_ok_decisions": 1837,
+      "fresh_snapshot_unchanged_decisions": 1734,
+      "strict_task_frame_ready_publications": 0,
+      "blocked_reason_counts": {
+        "atomic_pose_map_unproven": 1929,
+        "map_snapshot_changed_during_tracking": 107
+      },
+      "map_identity_changes": 0,
+      "binding_revocation_events": 511,
+      "input_files_sha256": {
+        "run.json": "c23de8c9b1747d7f83608fc4a08227883119066cff756d2b87494105ee6140ab",
+        "online.csv": "5f97b4800b1b069da70ba32003e4143060e2369506460c6d5c7c3e0cb4726525"
+      }
+    },
+    {
+      "source_run": "fault_blackout_r0",
+      "processed_publications": 1174,
+      "ok_publications": 1083,
+      "fresh_ok_publications": 9,
+      "grid_count": 800,
+      "fresh_ok_decisions": 4,
+      "fresh_snapshot_unchanged_decisions": 4,
+      "strict_task_frame_ready_publications": 0,
+      "blocked_reason_counts": {
+        "atomic_pose_map_unproven": 1036,
+        "map_snapshot_changed_during_tracking": 47,
+        "tracking_invalid": 91
+      },
+      "map_identity_changes": 1,
+      "binding_revocation_events": 223,
+      "input_files_sha256": {
+        "run.json": "0678afdf7f3e3c61ceeb765b042d151ea4a6eb468391259523eea107b70cb9e5",
+        "online.csv": "832998e40e49beab8c2a95e0ad133455237fc417122e320c36ad0ecda9eb4c36"
+      },
+      "recovery": {
+        "restored_sensor_time_s": 22.0,
+        "post_restoration_ok_publications": 506,
+        "post_restoration_fresh_ok_publications": 0,
+        "post_restoration_fresh_snapshot_unchanged_publications": 0,
+        "first_ok_delay_s": 6.524368633999998,
+        "first_fresh_ok_delay_s": null,
+        "first_fresh_snapshot_unchanged_delay_s": null,
+        "first_ok_capture_age_s": 5.487056841626341,
+        "fresh_recovery_right_censored": true,
+        "fresh_stable_recovery_right_censored": true,
+        "observed_until_publication_s": 50.0972889,
+        "last_input_capture_s": 39.97449493408203,
+        "task_frame_ready_delay_s": null,
+        "task_frame_ready_observed": false,
+        "external_binding_data_present": false,
+        "scope": "publication recovery, not sustained recovery or physical control; no automatic task-frame registration"
+      }
+    },
+    {
+      "source_run": "fault_short_blackout_r0",
+      "processed_publications": 877,
+      "ok_publications": 845,
+      "fresh_ok_publications": 31,
+      "grid_count": 600,
+      "fresh_ok_decisions": 17,
+      "fresh_snapshot_unchanged_decisions": 17,
+      "strict_task_frame_ready_publications": 0,
+      "blocked_reason_counts": {
+        "atomic_pose_map_unproven": 800,
+        "map_snapshot_changed_during_tracking": 45,
+        "tracking_invalid": 32
+      },
+      "map_identity_changes": 0,
+      "binding_revocation_events": 200,
+      "input_files_sha256": {
+        "run.json": "9aebff4dcf11fd01d381ada0d9b1a0e86226254e11b41816b48532ae3a83a131",
+        "online.csv": "253ea56def5ead6177084d27ce2a0d2870bfd972fd12e165a6a1d5ceb2f03519"
+      },
+      "recovery": {
+        "restored_sensor_time_s": 10.5,
+        "post_restoration_ok_publications": 568,
+        "post_restoration_fresh_ok_publications": 0,
+        "post_restoration_fresh_snapshot_unchanged_publications": 0,
+        "first_ok_delay_s": 1.1219711760000006,
+        "first_fresh_ok_delay_s": null,
+        "first_fresh_snapshot_unchanged_delay_s": null,
+        "first_ok_capture_age_s": 0.5531583288625495,
+        "fresh_recovery_right_censored": true,
+        "fresh_stable_recovery_right_censored": true,
+        "observed_until_publication_s": 34.602130028,
+        "last_input_capture_s": 29.97600293159485,
+        "task_frame_ready_delay_s": null,
+        "task_frame_ready_observed": false,
+        "external_binding_data_present": false,
+        "scope": "publication recovery, not sustained recovery or physical control; no automatic task-frame registration"
+      }
+    }
+  ],
+  "scope": "causal contract replay of previously recorded real SLAM publications; no new SLAM execution and no external workcell registration",
+  "limitations": [
+    "All strict task permissions are blocked because native pose-map atomicity and independent workcell transforms are absent.",
+    "Zero unauthorized permissions is a software fail-closed result, not evidence of a productive physical controller.",
+    "Freshness comparison rechecks prior recorded results; it does not complete the new matched fault study."
+  ]
+}

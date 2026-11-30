@@ -1,0 +1,74 @@
+{
+  "status": "PASS",
+  "checks": 27025,
+  "native_runs": 8,
+  "runs": [
+    {
+      "run": "blackout_500ms_fifo_r0",
+      "status": "PASS",
+      "processed": 577,
+      "dropped": 0,
+      "post_restore_fresh": 0,
+      "fresh_recovery_censored": true
+    },
+    {
+      "run": "blackout_500ms_latest_r0",
+      "status": "PASS",
+      "processed": 501,
+      "dropped": 76,
+      "post_restore_fresh": 208,
+      "fresh_recovery_censored": false
+    },
+    {
+      "run": "blackout_2000ms_fifo_r0",
+      "status": "PASS",
+      "processed": 577,
+      "dropped": 0,
+      "post_restore_fresh": 52,
+      "fresh_recovery_censored": false
+    },
+    {
+      "run": "blackout_2000ms_latest_r0",
+      "status": "PASS",
+      "processed": 547,
+      "dropped": 30,
+      "post_restore_fresh": 180,
+      "fresh_recovery_censored": false
+    },
+    {
+      "run": "blackout_2000ms_latest_r1",
+      "status": "PASS",
+      "processed": 480,
+      "dropped": 97,
+      "post_restore_fresh": 200,
+      "fresh_recovery_censored": false
+    },
+    {
+      "run": "blackout_2000ms_fifo_r1",
+      "status": "PASS",
+      "processed": 577,
+      "dropped": 0,
+      "post_restore_fresh": 172,
+      "fresh_recovery_censored": false
+    },
+    {
+      "run": "blackout_500ms_latest_r1",
+      "status": "PASS",
+      "processed": 553,
+      "dropped": 24,
+      "post_restore_fresh": 261,
+      "fresh_recovery_censored": false
+    },
+    {
+      "run": "blackout_500ms_fifo_r1",
+      "status": "PASS",
+      "processed": 577,
+      "dropped": 0,
+      "post_restore_fresh": 0,
+      "fresh_recovery_censored": true
+    }
+  ],
+  "summary_sha256": "1aad4f6f940e839337cb04f09c3f393bb29ec4c45c71d29e1d9496e789deeaee",
+  "verifier_sha256": "a0cd0df949aef0b4a0c4549bbf439437b62440b22ef91f9d03b405205a735d47",
+  "scope": "independent raw-log timing, input conservation, recovery, censoring and result hash checks; ATE/RPE retain the separately tested v09 evaluator"
+}

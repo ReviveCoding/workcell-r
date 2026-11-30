@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "independent_parents": 23,
+  "paired_trajectories": 46,
+  "inspections": 1143,
+  "permits": 1094,
+  "physical_prefixes_checked": 534,
+  "fixed_fallbacks_checked": 45,
+  "maximum_lease_drift_s": 8.881784197001252e-16,
+  "physical_certification": false
+}

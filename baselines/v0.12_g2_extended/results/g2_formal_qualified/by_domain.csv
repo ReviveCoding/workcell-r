@@ -1,0 +1,7 @@
+arm,domain,n,started,completed,failed,safe_abort,mean_guards,completion_rate
+MA-T,joint_shift,200,200,37,0,163,33.55,0.185
+MA-T,nominal,200,200,35,0,165,32.51,0.175
+MA-T,out_of_bounds,200,200,89,24,87,40.015,0.445
+MAST,joint_shift,200,200,38,0,162,33.88,0.19
+MAST,nominal,200,200,38,0,162,33.295,0.19
+MAST,out_of_bounds,200,200,89,24,87,39.52,0.445

@@ -1,0 +1,6 @@
+variant,n,completed,failed,started,mean_obs,completion_rate
+box_plus_overhead,40,0,0,40,86.175,0.0
+box_support,40,0,0,40,49.525,0.0
+overhead_10mm,40,0,0,40,120.15,0.0
+overhead_20mm,40,0,0,40,86.175,0.0
+sphere_base,40,0,0,40,49.525,0.0

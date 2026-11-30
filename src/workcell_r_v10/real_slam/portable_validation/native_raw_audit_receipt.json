@@ -1,0 +1,89 @@
+{
+  "status": "RAW_LOG_PASS",
+  "checks": 27025,
+  "native_runs": 8,
+  "runs": [
+    {
+      "run": "blackout_500ms_fifo_r0",
+      "status": "PASS",
+      "processed": 577,
+      "dropped": 0,
+      "post_restore_fresh": 0,
+      "fresh_recovery_censored": true
+    },
+    {
+      "run": "blackout_500ms_latest_r0",
+      "status": "PASS",
+      "processed": 501,
+      "dropped": 76,
+      "post_restore_fresh": 208,
+      "fresh_recovery_censored": false
+    },
+    {
+      "run": "blackout_2000ms_fifo_r0",
+      "status": "PASS",
+      "processed": 577,
+      "dropped": 0,
+      "post_restore_fresh": 52,
+      "fresh_recovery_censored": false
+    },
+    {
+      "run": "blackout_2000ms_latest_r0",
+      "status": "PASS",
+      "processed": 547,
+      "dropped": 30,
+      "post_restore_fresh": 180,
+      "fresh_recovery_censored": false
+    },
+    {
+      "run": "blackout_2000ms_latest_r1",
+      "status": "PASS",
+      "processed": 480,
+      "dropped": 97,
+      "post_restore_fresh": 200,
+      "fresh_recovery_censored": false
+    },
+    {
+      "run": "blackout_2000ms_fifo_r1",
+      "status": "PASS",
+      "processed": 577,
+      "dropped": 0,
+      "post_restore_fresh": 172,
+      "fresh_recovery_censored": false
+    },
+    {
+      "run": "blackout_500ms_latest_r1",
+      "status": "PASS",
+      "processed": 553,
+      "dropped": 24,
+      "post_restore_fresh": 261,
+      "fresh_recovery_censored": false
+    },
+    {
+      "run": "blackout_500ms_fifo_r1",
+      "status": "PASS",
+      "processed": 577,
+      "dropped": 0,
+      "post_restore_fresh": 0,
+      "fresh_recovery_censored": true
+    }
+  ],
+  "summary_sha256": "1aad4f6f940e839337cb04f09c3f393bb29ec4c45c71d29e1d9496e789deeaee",
+  "verifier_sha256": "86cdd87f352f7648f3e792dcd52e5109e6dfe6bb01aa4b11b059a0bd0af598a3",
+  "included_sources_checked": [
+    "workcell_r_v10/real_slam/resource_recovery_study.py",
+    "workcell_r_v10/real_slam/contracts.py",
+    "workcell_r_v09/real_slam/benchmark.py",
+    "workcell_r_v09/real_slam/inputs/TUM2.yaml",
+    "workcell_r_v09/real_slam/fault_data/zero_rgb.png",
+    "workcell_r_v09/real_slam/fault_data/zero_depth.png",
+    "workcell_r_v09/real_slam/reference_data/fr2_desk_groundtruth.txt",
+    "workcell_r_v10/real_slam/resource_retry.py",
+    "workcell_r_v10/real_slam/resource_results/protocol.json"
+  ],
+  "external_prerequisites_unverified": [
+    "/workspace/scratch/5e23af386ff1/workcell_r_v09/real_slam/sources/ORB_SLAM3/Examples_old/Stereo-Inertial/workcell_rgbd_replay"
+  ],
+  "native_reexecution_verified": false,
+  "scope": "portable raw-log timing, input conservation, recovery and hash audit only; external binary, images and any omitted prerequisites are NOT verified, and native tracking is NOT rerun"
+}

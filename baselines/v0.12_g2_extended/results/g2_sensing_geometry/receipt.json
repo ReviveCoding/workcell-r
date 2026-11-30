@@ -1,0 +1,231 @@
+{
+  "known": [
+    {
+      "variant": "box_plus_overhead",
+      "n": 40,
+      "completed": 0,
+      "failed": 0,
+      "started": 40,
+      "mean_obs": 86.175,
+      "completion_rate": 0.0
+    },
+    {
+      "variant": "box_support",
+      "n": 40,
+      "completed": 0,
+      "failed": 0,
+      "started": 40,
+      "mean_obs": 49.525,
+      "completion_rate": 0.0
+    },
+    {
+      "variant": "overhead_10mm",
+      "n": 40,
+      "completed": 0,
+      "failed": 0,
+      "started": 40,
+      "mean_obs": 120.15,
+      "completion_rate": 0.0
+    },
+    {
+      "variant": "overhead_20mm",
+      "n": 40,
+      "completed": 0,
+      "failed": 0,
+      "started": 40,
+      "mean_obs": 86.175,
+      "completion_rate": 0.0
+    },
+    {
+      "variant": "sphere_base",
+      "n": 40,
+      "completed": 0,
+      "failed": 0,
+      "started": 40,
+      "mean_obs": 49.525,
+      "completion_rate": 0.0
+    }
+  ],
+  "by_domain": [
+    {
+      "variant": "box_plus_overhead",
+      "domain": "joint_shift",
+      "n": 20,
+      "started": 20,
+      "completed": 0,
+      "failed": 0,
+      "safe_abort": 20,
+      "mean_guards": 16.25,
+      "mean_obs": 87.6,
+      "completion_rate": 0.0
+    },
+    {
+      "variant": "box_plus_overhead",
+      "domain": "nominal",
+      "n": 20,
+      "started": 20,
+      "completed": 0,
+      "failed": 0,
+      "safe_abort": 20,
+      "mean_guards": 15.75,
+      "mean_obs": 84.75,
+      "completion_rate": 0.0
+    },
+    {
+      "variant": "box_plus_overhead",
+      "domain": "out_of_bounds",
+      "n": 20,
+      "started": 20,
+      "completed": 0,
+      "failed": 0,
+      "safe_abort": 20,
+      "mean_guards": 13.05,
+      "mean_obs": 70.9,
+      "completion_rate": 0.0
+    },
+    {
+      "variant": "box_support",
+      "domain": "joint_shift",
+      "n": 20,
+      "started": 20,
+      "completed": 0,
+      "failed": 0,
+      "safe_abort": 20,
+      "mean_guards": 16.8,
+      "mean_obs": 49.7,
+      "completion_rate": 0.0
+    },
+    {
+      "variant": "box_support",
+      "domain": "nominal",
+      "n": 20,
+      "started": 20,
+      "completed": 0,
+      "failed": 0,
+      "safe_abort": 20,
+      "mean_guards": 16.15,
+      "mean_obs": 49.35,
+      "completion_rate": 0.0
+    },
+    {
+      "variant": "box_support",
+      "domain": "out_of_bounds",
+      "n": 20,
+      "started": 20,
+      "completed": 0,
+      "failed": 0,
+      "safe_abort": 20,
+      "mean_guards": 12.85,
+      "mean_obs": 39.4,
+      "completion_rate": 0.0
+    },
+    {
+      "variant": "overhead_10mm",
+      "domain": "joint_shift",
+      "n": 20,
+      "started": 20,
+      "completed": 0,
+      "failed": 0,
+      "safe_abort": 20,
+      "mean_guards": 17.1,
+      "mean_obs": 121.75,
+      "completion_rate": 0.0
+    },
+    {
+      "variant": "overhead_10mm",
+      "domain": "nominal",
+      "n": 20,
+      "started": 20,
+      "completed": 0,
+      "failed": 0,
+      "safe_abort": 20,
+      "mean_guards": 16.1,
+      "mean_obs": 118.55,
+      "completion_rate": 0.0
+    },
+    {
+      "variant": "overhead_10mm",
+      "domain": "out_of_bounds",
+      "n": 20,
+      "started": 20,
+      "completed": 0,
+      "failed": 0,
+      "safe_abort": 20,
+      "mean_guards": 13.65,
+      "mean_obs": 97.25,
+      "completion_rate": 0.0
+    },
+    {
+      "variant": "overhead_20mm",
+      "domain": "joint_shift",
+      "n": 20,
+      "started": 20,
+      "completed": 0,
+      "failed": 0,
+      "safe_abort": 20,
+      "mean_guards": 16.25,
+      "mean_obs": 87.6,
+      "completion_rate": 0.0
+    },
+    {
+      "variant": "overhead_20mm",
+      "domain": "nominal",
+      "n": 20,
+      "started": 20,
+      "completed": 0,
+      "failed": 0,
+      "safe_abort": 20,
+      "mean_guards": 15.75,
+      "mean_obs": 84.75,
+      "completion_rate": 0.0
+    },
+    {
+      "variant": "overhead_20mm",
+      "domain": "out_of_bounds",
+      "n": 20,
+      "started": 20,
+      "completed": 0,
+      "failed": 0,
+      "safe_abort": 20,
+      "mean_guards": 13.05,
+      "mean_obs": 70.9,
+      "completion_rate": 0.0
+    },
+    {
+      "variant": "sphere_base",
+      "domain": "joint_shift",
+      "n": 20,
+      "started": 20,
+      "completed": 0,
+      "failed": 0,
+      "safe_abort": 20,
+      "mean_guards": 16.8,
+      "mean_obs": 49.7,
+      "completion_rate": 0.0
+    },
+    {
+      "variant": "sphere_base",
+      "domain": "nominal",
+      "n": 20,
+      "started": 20,
+      "completed": 0,
+      "failed": 0,
+      "safe_abort": 20,
+      "mean_guards": 16.15,
+      "mean_obs": 49.35,
+      "completion_rate": 0.0
+    },
+    {
+      "variant": "sphere_base",
+      "domain": "out_of_bounds",
+      "n": 20,
+      "started": 20,
+      "completed": 0,
+      "failed": 0,
+      "safe_abort": 20,
+      "mean_guards": 12.85,
+      "mean_obs": 39.4,
+      "completion_rate": 0.0
+    }
+  ]
+}

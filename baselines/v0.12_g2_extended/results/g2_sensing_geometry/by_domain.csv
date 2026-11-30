@@ -1,0 +1,16 @@
+variant,domain,n,started,completed,failed,safe_abort,mean_guards,mean_obs,completion_rate
+box_plus_overhead,joint_shift,20,20,0,0,20,16.25,87.6,0.0
+box_plus_overhead,nominal,20,20,0,0,20,15.75,84.75,0.0
+box_plus_overhead,out_of_bounds,20,20,0,0,20,13.05,70.9,0.0
+box_support,joint_shift,20,20,0,0,20,16.8,49.7,0.0
+box_support,nominal,20,20,0,0,20,16.15,49.35,0.0
+box_support,out_of_bounds,20,20,0,0,20,12.85,39.4,0.0
+overhead_10mm,joint_shift,20,20,0,0,20,17.1,121.75,0.0
+overhead_10mm,nominal,20,20,0,0,20,16.1,118.55,0.0
+overhead_10mm,out_of_bounds,20,20,0,0,20,13.65,97.25,0.0
+overhead_20mm,joint_shift,20,20,0,0,20,16.25,87.6,0.0
+overhead_20mm,nominal,20,20,0,0,20,15.75,84.75,0.0
+overhead_20mm,out_of_bounds,20,20,0,0,20,13.05,70.9,0.0
+sphere_base,joint_shift,20,20,0,0,20,16.8,49.7,0.0
+sphere_base,nominal,20,20,0,0,20,16.15,49.35,0.0
+sphere_base,out_of_bounds,20,20,0,0,20,12.85,39.4,0.0

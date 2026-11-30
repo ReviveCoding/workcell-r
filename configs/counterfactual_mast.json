@@ -1,0 +1,14 @@
+{
+  "benchmark_id": "v0.12-counterfactual-mast",
+  "status": "development_counterfactual_not_release_evidence",
+  "obstacle_max_speed_mps": 2.5,
+  "obstacle_max_acceleration_mps2": 8.0,
+  "actuator_catalog": [
+    {"delay_s": 0.04, "retreat_deceleration_mps2": 8.0}
+  ],
+  "planning_budget_s": 0.005,
+  "monitor_interval_s": 0.05,
+  "sensor_inflation": "half_additional_inflation",
+  "known_completed": 76,
+  "known_parent_count": 400
+}

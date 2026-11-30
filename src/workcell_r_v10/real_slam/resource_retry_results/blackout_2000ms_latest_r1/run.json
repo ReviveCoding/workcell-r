@@ -1,0 +1,1 @@
+{"input_frames":577,"processed":480,"valid":420,"dropped":97,"startup_seconds":6.864600459,"capture_origin":1311868164.3631811,"capture_span_seconds":19.973111867904663,"last_sensor_release_seconds":19.973111867904663,"replay_until_last_result_seconds":20.001010848,"shutdown_seconds":0.0019071890000000001,"queue_policy":"latest","viewer":false,"ground_truth_read":false}

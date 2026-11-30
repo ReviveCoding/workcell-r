@@ -1,0 +1,35 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Local machine paths and generated work
+local/
+artifacts/
+datasets/
+scratch/
+reproduced_results/
+experiment_runs/
+*.log
+
+# Large model/data files
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.npz
+*.npy
+*.bag
+*.mcap
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Keep frozen baseline evidence tracked
+!baselines/**

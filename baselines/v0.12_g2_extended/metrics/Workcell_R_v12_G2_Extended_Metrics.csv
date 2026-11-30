@@ -1,0 +1,116 @@
+experiment,condition,domain,n,started,completed,failed,safe_abort,completion_rate,scope
+formal_global_g2,F0_global_reference,joint_shift,200,200,0,0,200,0.0,"global V4/A16, catalog4, full sensor inflation; formal 600-parent gate"
+formal_global_g2,FEXP_expanded_library,joint_shift,200,200,0,0,200,0.0,"global V4/A16, catalog4, full sensor inflation; formal 600-parent gate"
+formal_global_g2,F0_global_reference,nominal,200,200,0,0,200,0.0,"global V4/A16, catalog4, full sensor inflation; formal 600-parent gate"
+formal_global_g2,FEXP_expanded_library,nominal,200,200,0,0,200,0.0,"global V4/A16, catalog4, full sensor inflation; formal 600-parent gate"
+formal_global_g2,F0_global_reference,out_of_bounds,200,200,8,0,192,0.04,"global V4/A16, catalog4, full sensor inflation; formal 600-parent gate"
+formal_global_g2,FEXP_expanded_library,out_of_bounds,200,200,10,0,190,0.05,"global V4/A16, catalog4, full sensor inflation; formal 600-parent gate"
+qualification_factorial,MA-T,known_pooled,40,40,9,0,31,0.225,"40-parent development factorial; M=V2.5/A8, A=fast actuator, S=half inflation, T=fast timing"
+qualification_factorial,MAST,known_pooled,40,40,9,0,31,0.225,"40-parent development factorial; M=V2.5/A8, A=fast actuator, S=half inflation, T=fast timing"
+qualification_factorial,MAS-,known_pooled,40,40,5,0,35,0.125,"40-parent development factorial; M=V2.5/A8, A=fast actuator, S=half inflation, T=fast timing"
+qualification_factorial,MA--,known_pooled,40,40,4,0,36,0.1,"40-parent development factorial; M=V2.5/A8, A=fast actuator, S=half inflation, T=fast timing"
+qualification_factorial,-AS-,known_pooled,40,40,1,0,39,0.025,"40-parent development factorial; M=V2.5/A8, A=fast actuator, S=half inflation, T=fast timing"
+qualification_factorial,----,known_pooled,40,40,0,0,40,0.0,"40-parent development factorial; M=V2.5/A8, A=fast actuator, S=half inflation, T=fast timing"
+qualification_factorial,---T,known_pooled,40,40,0,0,40,0.0,"40-parent development factorial; M=V2.5/A8, A=fast actuator, S=half inflation, T=fast timing"
+qualification_factorial,--S-,known_pooled,40,40,0,0,40,0.0,"40-parent development factorial; M=V2.5/A8, A=fast actuator, S=half inflation, T=fast timing"
+qualification_factorial,--ST,known_pooled,40,40,0,0,40,0.0,"40-parent development factorial; M=V2.5/A8, A=fast actuator, S=half inflation, T=fast timing"
+qualification_factorial,-A--,known_pooled,40,40,0,0,40,0.0,"40-parent development factorial; M=V2.5/A8, A=fast actuator, S=half inflation, T=fast timing"
+qualification_factorial,-A-T,known_pooled,40,40,0,0,40,0.0,"40-parent development factorial; M=V2.5/A8, A=fast actuator, S=half inflation, T=fast timing"
+qualification_factorial,-AST,known_pooled,40,40,0,0,40,0.0,"40-parent development factorial; M=V2.5/A8, A=fast actuator, S=half inflation, T=fast timing"
+qualification_factorial,M---,known_pooled,40,40,0,0,40,0.0,"40-parent development factorial; M=V2.5/A8, A=fast actuator, S=half inflation, T=fast timing"
+qualification_factorial,M--T,known_pooled,40,40,0,0,40,0.0,"40-parent development factorial; M=V2.5/A8, A=fast actuator, S=half inflation, T=fast timing"
+qualification_factorial,M-S-,known_pooled,40,40,0,0,40,0.0,"40-parent development factorial; M=V2.5/A8, A=fast actuator, S=half inflation, T=fast timing"
+qualification_factorial,M-ST,known_pooled,40,40,0,0,40,0.0,"40-parent development factorial; M=V2.5/A8, A=fast actuator, S=half inflation, T=fast timing"
+formal_qualified_counterfactual,MA-T,joint_shift,200,200,37,0,163,0.185,600-parent counterfactual qualification; not release evidence
+formal_qualified_counterfactual,MA-T,nominal,200,200,35,0,165,0.175,600-parent counterfactual qualification; not release evidence
+formal_qualified_counterfactual,MA-T,out_of_bounds,200,200,89,24,87,0.445,600-parent counterfactual qualification; not release evidence
+formal_qualified_counterfactual,MAST,joint_shift,200,200,38,0,162,0.19,600-parent counterfactual qualification; not release evidence
+formal_qualified_counterfactual,MAST,nominal,200,200,38,0,162,0.19,600-parent counterfactual qualification; not release evidence
+formal_qualified_counterfactual,MAST,out_of_bounds,200,200,89,24,87,0.445,600-parent counterfactual qualification; not release evidence
+global_control_search,direct_backup_2p4,joint_shift,20,20,0,0,20,0.0,custom development controller under global V4/A16
+global_control_search,direct_backup_2p4,nominal,20,20,0,0,20,0.0,custom development controller under global V4/A16
+global_control_search,direct_backup_2p4,out_of_bounds,20,20,0,0,20,0.0,custom development controller under global V4/A16
+global_control_search,direct_event,joint_shift,20,20,0,0,20,0.0,custom development controller under global V4/A16
+global_control_search,direct_event,nominal,20,20,0,0,20,0.0,custom development controller under global V4/A16
+global_control_search,direct_event,out_of_bounds,20,20,0,0,20,0.0,custom development controller under global V4/A16
+global_control_search,direct_event_precommit,joint_shift,20,0,0,0,0,0.0,custom development controller under global V4/A16
+global_control_search,direct_event_precommit,nominal,20,0,0,0,0,0.0,custom development controller under global V4/A16
+global_control_search,direct_event_precommit,out_of_bounds,20,0,0,0,0,0.0,custom development controller under global V4/A16
+global_control_search,direct_global,joint_shift,20,20,0,0,20,0.0,custom development controller under global V4/A16
+global_control_search,direct_global,nominal,20,20,0,0,20,0.0,custom development controller under global V4/A16
+global_control_search,direct_global,out_of_bounds,20,20,0,0,20,0.0,custom development controller under global V4/A16
+global_control_search,direct_precommit,joint_shift,20,0,0,0,0,0.0,custom development controller under global V4/A16
+global_control_search,direct_precommit,nominal,20,0,0,0,0,0.0,custom development controller under global V4/A16
+global_control_search,direct_precommit,out_of_bounds,20,0,0,0,0,0.0,custom development controller under global V4/A16
+global_control_search,stage_0p60,joint_shift,20,14,0,0,14,0.0,custom development controller under global V4/A16
+global_control_search,stage_0p60,nominal,20,20,0,0,20,0.0,custom development controller under global V4/A16
+global_control_search,stage_0p60,out_of_bounds,20,16,0,0,16,0.0,custom development controller under global V4/A16
+global_control_search,stage_0p60_event,joint_shift,20,14,0,0,14,0.0,custom development controller under global V4/A16
+global_control_search,stage_0p60_event,nominal,20,20,0,0,20,0.0,custom development controller under global V4/A16
+global_control_search,stage_0p60_event,out_of_bounds,20,16,0,0,16,0.0,custom development controller under global V4/A16
+global_control_search,stage_0p60_precommit,joint_shift,20,14,0,0,14,0.0,custom development controller under global V4/A16
+global_control_search,stage_0p60_precommit,nominal,20,20,0,0,20,0.0,custom development controller under global V4/A16
+global_control_search,stage_0p60_precommit,out_of_bounds,20,16,0,0,16,0.0,custom development controller under global V4/A16
+global_control_search,stage_0p75,joint_shift,20,14,0,0,14,0.0,custom development controller under global V4/A16
+global_control_search,stage_0p75,nominal,20,20,0,0,20,0.0,custom development controller under global V4/A16
+global_control_search,stage_0p75,out_of_bounds,20,16,0,0,16,0.0,custom development controller under global V4/A16
+sensing_geometry,box_plus_overhead,joint_shift,20,20,0,0,20,0.0,synthetic external sensor / coordinate-wise box support diagnostic
+sensing_geometry,box_plus_overhead,nominal,20,20,0,0,20,0.0,synthetic external sensor / coordinate-wise box support diagnostic
+sensing_geometry,box_plus_overhead,out_of_bounds,20,20,0,0,20,0.0,synthetic external sensor / coordinate-wise box support diagnostic
+sensing_geometry,box_support,joint_shift,20,20,0,0,20,0.0,synthetic external sensor / coordinate-wise box support diagnostic
+sensing_geometry,box_support,nominal,20,20,0,0,20,0.0,synthetic external sensor / coordinate-wise box support diagnostic
+sensing_geometry,box_support,out_of_bounds,20,20,0,0,20,0.0,synthetic external sensor / coordinate-wise box support diagnostic
+sensing_geometry,overhead_10mm,joint_shift,20,20,0,0,20,0.0,synthetic external sensor / coordinate-wise box support diagnostic
+sensing_geometry,overhead_10mm,nominal,20,20,0,0,20,0.0,synthetic external sensor / coordinate-wise box support diagnostic
+sensing_geometry,overhead_10mm,out_of_bounds,20,20,0,0,20,0.0,synthetic external sensor / coordinate-wise box support diagnostic
+sensing_geometry,overhead_20mm,joint_shift,20,20,0,0,20,0.0,synthetic external sensor / coordinate-wise box support diagnostic
+sensing_geometry,overhead_20mm,nominal,20,20,0,0,20,0.0,synthetic external sensor / coordinate-wise box support diagnostic
+sensing_geometry,overhead_20mm,out_of_bounds,20,20,0,0,20,0.0,synthetic external sensor / coordinate-wise box support diagnostic
+sensing_geometry,sphere_base,joint_shift,20,20,0,0,20,0.0,synthetic external sensor / coordinate-wise box support diagnostic
+sensing_geometry,sphere_base,nominal,20,20,0,0,20,0.0,synthetic external sensor / coordinate-wise box support diagnostic
+sensing_geometry,sphere_base,out_of_bounds,20,20,0,0,20,0.0,synthetic external sensor / coordinate-wise box support diagnostic
+dual_envelope_proxy,grace_0.00,joint_shift,20,0,0,0,0,0.0,synthetic operational-to-fault transition proxy; not qualified physical contract
+dual_envelope_proxy,grace_0.00,nominal,20,0,0,0,0,0.0,synthetic operational-to-fault transition proxy; not qualified physical contract
+dual_envelope_proxy,grace_0.00,out_of_bounds,20,0,0,0,0,0.0,synthetic operational-to-fault transition proxy; not qualified physical contract
+dual_envelope_proxy,grace_0.05,joint_shift,20,0,0,0,0,0.0,synthetic operational-to-fault transition proxy; not qualified physical contract
+dual_envelope_proxy,grace_0.05,nominal,20,0,0,0,0,0.0,synthetic operational-to-fault transition proxy; not qualified physical contract
+dual_envelope_proxy,grace_0.05,out_of_bounds,20,0,0,0,0,0.0,synthetic operational-to-fault transition proxy; not qualified physical contract
+dual_envelope_proxy,grace_0.10,joint_shift,20,0,0,0,0,0.0,synthetic operational-to-fault transition proxy; not qualified physical contract
+dual_envelope_proxy,grace_0.10,nominal,20,0,0,0,0,0.0,synthetic operational-to-fault transition proxy; not qualified physical contract
+dual_envelope_proxy,grace_0.10,out_of_bounds,20,0,0,0,0,0.0,synthetic operational-to-fault transition proxy; not qualified physical contract
+dual_envelope_proxy,grace_0.20,joint_shift,20,0,0,0,0,0.0,synthetic operational-to-fault transition proxy; not qualified physical contract
+dual_envelope_proxy,grace_0.20,nominal,20,0,0,0,0,0.0,synthetic operational-to-fault transition proxy; not qualified physical contract
+dual_envelope_proxy,grace_0.20,out_of_bounds,20,0,0,0,0,0.0,synthetic operational-to-fault transition proxy; not qualified physical contract
+dual_envelope_proxy,grace_0.40,joint_shift,20,0,0,0,0,0.0,synthetic operational-to-fault transition proxy; not qualified physical contract
+dual_envelope_proxy,grace_0.40,nominal,20,0,0,0,0,0.0,synthetic operational-to-fault transition proxy; not qualified physical contract
+dual_envelope_proxy,grace_0.40,out_of_bounds,20,1,0,0,1,0.0,synthetic operational-to-fault transition proxy; not qualified physical contract
+backup_capability_sweep,catalog4_b1.6_base,known_pooled,20,20,0,0,20,0.0,20-parent known development sweep; diagnostic capability assumptions
+backup_capability_sweep,catalog4_b1.6_fast,known_pooled,20,20,0,0,20,0.0,20-parent known development sweep; diagnostic capability assumptions
+backup_capability_sweep,catalog4_b1.6_ultra,known_pooled,20,20,0,0,20,0.0,20-parent known development sweep; diagnostic capability assumptions
+backup_capability_sweep,catalog4_b2.4_base,known_pooled,20,20,0,0,20,0.0,20-parent known development sweep; diagnostic capability assumptions
+backup_capability_sweep,catalog4_b2.4_fast,known_pooled,20,20,0,0,20,0.0,20-parent known development sweep; diagnostic capability assumptions
+backup_capability_sweep,catalog4_b2.4_ultra,known_pooled,20,20,0,0,20,0.0,20-parent known development sweep; diagnostic capability assumptions
+backup_capability_sweep,catalog4_b2_base,known_pooled,20,20,0,0,20,0.0,20-parent known development sweep; diagnostic capability assumptions
+backup_capability_sweep,catalog4_b2_fast,known_pooled,20,20,0,0,20,0.0,20-parent known development sweep; diagnostic capability assumptions
+backup_capability_sweep,catalog4_b2_ultra,known_pooled,20,20,0,0,20,0.0,20-parent known development sweep; diagnostic capability assumptions
+backup_capability_sweep,catalog4_b3.2_base,known_pooled,20,20,0,0,20,0.0,20-parent known development sweep; diagnostic capability assumptions
+backup_capability_sweep,catalog4_b3.2_fast,known_pooled,20,20,0,0,20,0.0,20-parent known development sweep; diagnostic capability assumptions
+backup_capability_sweep,catalog4_b3.2_ultra,known_pooled,20,20,0,0,20,0.0,20-parent known development sweep; diagnostic capability assumptions
+backup_capability_sweep,catalog4_b4_base,known_pooled,20,20,0,0,20,0.0,20-parent known development sweep; diagnostic capability assumptions
+backup_capability_sweep,catalog4_b4_fast,known_pooled,20,20,0,0,20,0.0,20-parent known development sweep; diagnostic capability assumptions
+backup_capability_sweep,catalog4_b4_ultra,known_pooled,20,20,0,0,20,0.0,20-parent known development sweep; diagnostic capability assumptions
+backup_capability_sweep,fast_b1.6_base,known_pooled,20,20,0,0,20,0.0,20-parent known development sweep; diagnostic capability assumptions
+backup_capability_sweep,fast_b1.6_fast,known_pooled,20,20,0,0,20,0.0,20-parent known development sweep; diagnostic capability assumptions
+backup_capability_sweep,fast_b1.6_ultra,known_pooled,20,20,0,0,20,0.0,20-parent known development sweep; diagnostic capability assumptions
+backup_capability_sweep,fast_b2.4_base,known_pooled,20,20,0,0,20,0.0,20-parent known development sweep; diagnostic capability assumptions
+backup_capability_sweep,fast_b2.4_fast,known_pooled,20,20,0,0,20,0.0,20-parent known development sweep; diagnostic capability assumptions
+backup_capability_sweep,fast_b2.4_ultra,known_pooled,20,20,0,0,20,0.0,20-parent known development sweep; diagnostic capability assumptions
+backup_capability_sweep,fast_b2_base,known_pooled,20,20,0,0,20,0.0,20-parent known development sweep; diagnostic capability assumptions
+backup_capability_sweep,fast_b2_fast,known_pooled,20,20,0,0,20,0.0,20-parent known development sweep; diagnostic capability assumptions
+backup_capability_sweep,fast_b2_ultra,known_pooled,20,20,0,0,20,0.0,20-parent known development sweep; diagnostic capability assumptions
+backup_capability_sweep,fast_b3.2_base,known_pooled,20,20,0,0,20,0.0,20-parent known development sweep; diagnostic capability assumptions
+backup_capability_sweep,fast_b3.2_fast,known_pooled,20,20,0,0,20,0.0,20-parent known development sweep; diagnostic capability assumptions
+backup_capability_sweep,fast_b3.2_ultra,known_pooled,20,20,0,0,20,0.0,20-parent known development sweep; diagnostic capability assumptions
+backup_capability_sweep,fast_b4_base,known_pooled,20,20,0,0,20,0.0,20-parent known development sweep; diagnostic capability assumptions
+backup_capability_sweep,fast_b4_fast,known_pooled,20,20,0,0,20,0.0,20-parent known development sweep; diagnostic capability assumptions
+backup_capability_sweep,fast_b4_ultra,known_pooled,20,20,0,0,20,0.0,20-parent known development sweep; diagnostic capability assumptions

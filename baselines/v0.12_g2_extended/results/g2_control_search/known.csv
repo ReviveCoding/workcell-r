@@ -1,0 +1,10 @@
+policy,n,started,completed,failed,safe_abort,mean_guards,completion_rate
+direct_backup_2p4,40,40,0,0,40,4.125,0.0
+direct_event,40,40,0,0,40,4.225,0.0
+direct_event_precommit,40,0,0,0,0,104.2,0.0
+direct_global,40,40,0,0,40,4.1,0.0
+direct_precommit,40,0,0,0,0,104.2,0.0
+stage_0p60,40,34,0,0,34,18.875,0.0
+stage_0p60_event,40,34,0,0,34,18.875,0.0
+stage_0p60_precommit,40,34,0,0,34,18.875,0.0
+stage_0p75,40,34,0,0,34,5.25,0.0

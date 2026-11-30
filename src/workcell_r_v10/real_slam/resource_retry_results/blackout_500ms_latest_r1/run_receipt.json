@@ -1,0 +1,62 @@
+{
+  "name": "blackout_500ms_latest_r1",
+  "repetition": 1,
+  "blackout_length_s": 0.5,
+  "queue_policy": "latest",
+  "returncode": 0,
+  "started_utc": "2026-11-26T17:54:00.774410+00:00",
+  "elapsed_seconds": 25.436780461001035,
+  "command": [
+    "/workspace/scratch/5e23af386ff1/workcell_r_v09/real_slam/sources/ORB_SLAM3/Examples_old/Stereo-Inertial/workcell_rgbd_replay",
+    "/workspace/scratch/5e23af386ff1/workcell_r_v09/real_slam/sources/ORB_SLAM3/Vocabulary/ORBvoc.txt",
+    "/workspace/scratch/5e23af386ff1/workcell_r_v09/real_slam/inputs/TUM2.yaml",
+    "/workspace/scratch/5e23af386ff1/workcell_r_v10/real_slam/resource_inputs",
+    "/workspace/scratch/5e23af386ff1/workcell_r_v10/real_slam/resource_inputs/associations_500ms.txt",
+    "/workspace/scratch/5e23af386ff1/workcell_r_v10/real_slam/resource_retry_results/blackout_500ms_latest_r1",
+    "latest",
+    "0"
+  ],
+  "binary_sha256": "1634333f1c1518bd9b21db132e11ba58f3fe5635de093f874205f5c2e59a6db5",
+  "protocol_sha256": "514939abe0da4c53b129831fd0d1bc790c4622c077dd66b6841c4d66d40f8016",
+  "host_load_before": [
+    6.0751953125,
+    6.87158203125,
+    13.0966796875
+  ],
+  "host_load_after": [
+    5.64501953125,
+    6.705078125,
+    12.87451171875
+  ],
+  "preflight_resources": {
+    "at_utc": "2026-11-26T17:54:00.774410+00:00",
+    "mem_total_bytes": 10451423232,
+    "mem_available_bytes": 5503123456,
+    "swap_total_bytes": 0,
+    "load_average": [
+      6.0751953125,
+      6.87158203125,
+      13.0966796875
+    ],
+    "rlimit_as": [
+      -1,
+      -1
+    ],
+    "rlimit_data": [
+      -1,
+      -1
+    ],
+    "rlimit_cpu": [
+      -1,
+      -1
+    ],
+    "cgroup": "0::/",
+    "cgroup_mounts": [],
+    "cgroup_limits_inspectable": false,
+    "cgroup_limit_conclusion": "unavailable; no conclusion that no cgroup limit exists"
+  },
+  "stop_reason": null,
+  "resource_samples_sha256": "b4c6d9e4e94884deb355764aa9b0fc36fd3ee77aae2a0dd51e31f40bbacc1889",
+  "sampled_peak_native_rss_bytes": 586563584,
+  "minimum_observed_mem_available_bytes": 4970127360
+}

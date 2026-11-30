@@ -1,0 +1,8 @@
+{
+  "n": 40,
+  "sphere_allowed": 40,
+  "box_allowed": 40,
+  "median_margin_gain": 0.0,
+  "max_margin_gain": 0.005782440581840187,
+  "min_margin_gain": 0.0
+}

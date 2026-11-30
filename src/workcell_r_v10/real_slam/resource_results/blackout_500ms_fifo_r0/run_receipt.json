@@ -1,0 +1,31 @@
+{
+  "name": "blackout_500ms_fifo_r0",
+  "repetition": 0,
+  "blackout_length_s": 0.5,
+  "queue_policy": "fifo",
+  "returncode": -9,
+  "started_utc": "2026-11-26T17:12:43.472276+00:00",
+  "elapsed_seconds": 38.873953098998754,
+  "command": [
+    "/workspace/scratch/5e23af386ff1/workcell_r_v09/real_slam/sources/ORB_SLAM3/Examples_old/Stereo-Inertial/workcell_rgbd_replay",
+    "/workspace/scratch/5e23af386ff1/workcell_r_v09/real_slam/sources/ORB_SLAM3/Vocabulary/ORBvoc.txt",
+    "/workspace/scratch/5e23af386ff1/workcell_r_v09/real_slam/inputs/TUM2.yaml",
+    "/workspace/scratch/5e23af386ff1/workcell_r_v10/real_slam/resource_inputs",
+    "/workspace/scratch/5e23af386ff1/workcell_r_v10/real_slam/resource_inputs/associations_500ms.txt",
+    "/workspace/scratch/5e23af386ff1/workcell_r_v10/real_slam/resource_results/blackout_500ms_fifo_r0",
+    "fifo",
+    "0"
+  ],
+  "binary_sha256": "1634333f1c1518bd9b21db132e11ba58f3fe5635de093f874205f5c2e59a6db5",
+  "protocol_sha256": "348cefac0c97bd41fe462ca426491686e48c1e5f2d36dc19e0516e9fb2c550e4",
+  "host_load_before": [
+    22.88037109375,
+    28.94873046875,
+    28.06787109375
+  ],
+  "host_load_after": [
+    26.59814453125,
+    29.11962890625,
+    28.16259765625
+  ]
+}

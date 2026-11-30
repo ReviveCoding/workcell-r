@@ -1,0 +1,10 @@
+{
+  "path": "experiment_runs/actuator-full-episode/b2b/pilot",
+  "status": "INVALIDATED_BY_RUNNER_CHANGE",
+  "eligibility": "NOT_ELIGIBLE_FOR_GATE",
+  "reason": "Runner changed during execution.",
+  "files": 1,
+  "inventory_digest": "0115eee240326a0a515b9f638ce08110c65bed3219efc34548d4e0818e12057d",
+  "inventory_method": "SHA-256 of canonical sorted compact JSON mapping relative POSIX path to raw file SHA-256",
+  "permitted_use": "Preservation only"
+}

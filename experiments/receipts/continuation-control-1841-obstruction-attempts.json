@@ -1,0 +1,59 @@
+{
+    "version":  "obstruction-execution-history-1",
+    "measured_controller_registration":  "6d47fcd37e43be99fa1cd5868ae2c9a8190aa80a",
+    "resource_profile":  {
+                             "workers":  1,
+                             "OMP_NUM_THREADS":  1,
+                             "MKL_NUM_THREADS":  1,
+                             "OPENBLAS_NUM_THREADS":  1,
+                             "concurrent_authorized_work":  "native SLAM study",
+                             "isolated_timing_claim":  false
+                         },
+    "attempts":  [
+                     {
+                         "kind":  "analyzer",
+                         "source":  "f072fe0",
+                         "output":  "obstruction.json",
+                         "exit_code":  1,
+                         "remote_process_id":  69248,
+                         "process_runtime_s":  3.13,
+                         "started_unix":  1796050305.869535,
+                         "calculated_end_unix":  1796050306.5027573,
+                         "error":  "TypeError: Object of type int64 is not JSON serializable",
+                         "field":  "sensor_support_misses",
+                         "output_complete":  false,
+                         "output_sha256":  "7837bb7df91753be20620970c4582d70bf98e9ad756f69d868d264701aa36db1"
+                     },
+                     {
+                         "kind":  "analyzer and initial independent verifier",
+                         "source_fix":  "1d3a7f8b5513e89f74d76d38fe1bd0301da080e9",
+                         "outputs":  [
+                                         "obstruction-v2.json",
+                                         "obstruction-independent-v2.json"
+                                     ],
+                         "exit_code":  0,
+                         "remote_process_id":  42708,
+                         "process_runtime_s":  6.55,
+                         "change":  "Cast sensor count to Python int; unchanged sample selection and physical calculations"
+                     },
+                     {
+                         "kind":  "independent verifier",
+                         "source":  "903c0fb6a677c56464c52fb140d743fdadaa0d98",
+                         "output":  "obstruction-independent-v3.json",
+                         "exit_code":  0,
+                         "remote_process_id":  45648,
+                         "process_runtime_s":  3.91,
+                         "change":  "Added exact deterministic sample completeness and task prefix/dwell/home checks"
+                     },
+                     {
+                         "kind":  "independent verifier",
+                         "source":  "13ffc04ff48ce62fbc4b166e64f390d8891b5a6a",
+                         "output":  "obstruction-independent-v4.json",
+                         "exit_code":  0,
+                         "remote_process_id":  69684,
+                         "process_runtime_s":  3.91,
+                         "change":  "Retained all case-level model clearances, minimum times, first violations and fallback timing"
+                     }
+                 ],
+    "no_posthoc_controller_or_gate_change":  true
+}
