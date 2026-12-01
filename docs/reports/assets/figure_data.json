@@ -1,0 +1,211 @@
+{
+  "native_by_policy": [
+    {
+      "decode_mode": "sync",
+      "queue_policy": "fifo",
+      "run_count": 12,
+      "fresh_valid_fraction_mean": 0.6427083333333333,
+      "publication_age_p95_s_median": 0.404239614306894,
+      "within_map_ate_rmse_m_median": 0.011118397591115253,
+      "within_map_rpe_1s_translation_rmse_m_median": 0.01587064908554034,
+      "within_map_rpe_1s_rotation_rmse_deg_median": 0.9041085793317978,
+      "input_frames": 7026,
+      "processed_frames": 7026,
+      "dropped_frames": 0,
+      "valid_online_poses": 6662,
+      "valid_input_coverage": 0.9481924281241104,
+      "map_segment_count": 14,
+      "frame_replacements": 2,
+      "map_id_transitions": 2,
+      "successful_relocalization_log_events": 6,
+      "recovery_right_censored_runs": 0
+    },
+    {
+      "decode_mode": "sync",
+      "queue_policy": "latest",
+      "run_count": 12,
+      "fresh_valid_fraction_mean": 0.944375,
+      "publication_age_p95_s_median": 0.06812528835677538,
+      "within_map_ate_rmse_m_median": 0.011288336433586624,
+      "within_map_rpe_1s_translation_rmse_m_median": 0.015869097032493958,
+      "within_map_rpe_1s_rotation_rmse_deg_median": 0.9046670214610149,
+      "input_frames": 7026,
+      "processed_frames": 6634,
+      "dropped_frames": 392,
+      "valid_online_poses": 6260,
+      "valid_input_coverage": 0.8909763734699687,
+      "map_segment_count": 14,
+      "frame_replacements": 2,
+      "map_id_transitions": 2,
+      "successful_relocalization_log_events": 7,
+      "recovery_right_censored_runs": 0
+    },
+    {
+      "decode_mode": "async",
+      "queue_policy": "fifo",
+      "run_count": 12,
+      "fresh_valid_fraction_mean": 0.943125,
+      "publication_age_p95_s_median": 0.049471522077197586,
+      "within_map_ate_rmse_m_median": 0.011040261714477157,
+      "within_map_rpe_1s_translation_rmse_m_median": 0.01575215942135138,
+      "within_map_rpe_1s_rotation_rmse_deg_median": 0.8908755089531515,
+      "input_frames": 7026,
+      "processed_frames": 7026,
+      "dropped_frames": 0,
+      "valid_online_poses": 6662,
+      "valid_input_coverage": 0.9481924281241104,
+      "map_segment_count": 14,
+      "frame_replacements": 2,
+      "map_id_transitions": 2,
+      "successful_relocalization_log_events": 6,
+      "recovery_right_censored_runs": 0
+    },
+    {
+      "decode_mode": "async",
+      "queue_policy": "latest",
+      "run_count": 12,
+      "fresh_valid_fraction_mean": 0.9452083333333333,
+      "publication_age_p95_s_median": 0.04940392583350836,
+      "within_map_ate_rmse_m_median": 0.011110780729085962,
+      "within_map_rpe_1s_translation_rmse_m_median": 0.01609951438591871,
+      "within_map_rpe_1s_rotation_rmse_deg_median": 0.8981603750333906,
+      "input_frames": 7026,
+      "processed_frames": 7021,
+      "dropped_frames": 5,
+      "valid_online_poses": 6649,
+      "valid_input_coverage": 0.9463421576999715,
+      "map_segment_count": 14,
+      "frame_replacements": 2,
+      "map_id_transitions": 2,
+      "successful_relocalization_log_events": 6,
+      "recovery_right_censored_runs": 0
+    },
+    {
+      "decode_mode": "async",
+      "queue_policy": "fresh_gap",
+      "run_count": 12,
+      "fresh_valid_fraction_mean": 0.9460416666666667,
+      "publication_age_p95_s_median": 0.048354845373284425,
+      "within_map_ate_rmse_m_median": 0.011117099280323384,
+      "within_map_rpe_1s_translation_rmse_m_median": 0.016240923544491446,
+      "within_map_rpe_1s_rotation_rmse_deg_median": 0.9198033799239589,
+      "input_frames": 7026,
+      "processed_frames": 7006,
+      "dropped_frames": 20,
+      "valid_online_poses": 6656,
+      "valid_input_coverage": 0.9473384571591232,
+      "map_segment_count": 14,
+      "frame_replacements": 2,
+      "map_id_transitions": 2,
+      "successful_relocalization_log_events": 6,
+      "recovery_right_censored_runs": 0
+    }
+  ],
+  "timing_methods": {
+    "prepared_reference": {
+      "controller": {
+        "parents": 12,
+        "started": 12,
+        "task_commits": 0,
+        "completed": 0,
+        "failed": 0,
+        "safe_abort": 12,
+        "deferred": 0,
+        "min_scored_clearance_margin": 0.15369489688534854,
+        "inspections": 311,
+        "permits": 299,
+        "full_catalog_bad": 0,
+        "release_changes": 115,
+        "epoch_changes": 0,
+        "invalid_or_changed_releases": 0,
+        "future": 0,
+        "reasons_at_backup": {
+          "available": 12
+        },
+        "snapshot_rejections": 0,
+        "wall_ms": {
+          "p50": 149.4982000440359,
+          "p95": 216.53649996733293,
+          "p99": 252.82267000293353
+        },
+        "over20": 250
+      },
+      "sensor_to_dispatch_ms": {
+        "n": 12,
+        "p50": 58.59310005325824,
+        "p95": 98.26299999840555,
+        "p99": 111.42780005000533,
+        "maximum": 114.71900006290525,
+        "over20": 12
+      },
+      "modeled_permissions": 12,
+      "timely_modeled_permissions": 0
+    },
+    "native_serial": {
+      "controller": {
+        "parents": 12,
+        "started": 12,
+        "task_commits": 0,
+        "completed": 0,
+        "failed": 0,
+        "safe_abort": 12,
+        "deferred": 0,
+        "min_scored_clearance_margin": 0.15369489688534854,
+        "inspections": 311,
+        "permits": 299,
+        "full_catalog_bad": 0,
+        "release_changes": 115,
+        "epoch_changes": 0,
+        "invalid_or_changed_releases": 0,
+        "future": 0,
+        "reasons_at_backup": {
+          "available": 12
+        },
+        "snapshot_rejections": 0,
+        "wall_ms": {
+          "p50": 92.59610006120056,
+          "p95": 143.76754994736984,
+          "p99": 165.69657000945878
+        },
+        "over20": 230
+      },
+      "sensor_to_dispatch_ms": {
+        "n": 12,
+        "p50": 44.169750006403774,
+        "p95": 65.04119997844099,
+        "p99": 76.29200000315906,
+        "maximum": 79.10470000933856,
+        "over20": 12
+      },
+      "modeled_permissions": 12,
+      "timely_modeled_permissions": 0
+    }
+  },
+  "control_panels": [
+    {
+      "study": "v0.9",
+      "parents": 2400,
+      "reference_completed": 75,
+      "candidate_completed": 108
+    },
+    {
+      "study": "v0.10",
+      "parents": 1800,
+      "reference_completed": 52,
+      "candidate_completed": 87
+    },
+    {
+      "study": "v0.11",
+      "parents": 1200,
+      "reference_completed": 87,
+      "candidate_completed": 140
+    }
+  ],
+  "source_ids": [
+    "A02",
+    "A03",
+    "E04",
+    "E05"
+  ],
+  "new_experiments": false
+}

@@ -1,0 +1,1032 @@
+{
+  "method": "Read-only original ZIP CSV/NPZ recount; no fitted-model loading, regeneration or experiments.",
+  "archive": "evidence/library/Workcell_R_v08_Experiments_2026-11-25.zip",
+  "protocol_sha256": "b2ee05e0786b35b33d5e8f1ae2caf0df6dc9f07395111a209ec088b93ddebafb",
+  "config": {
+    "version": "0.8.0-controlled-runtime",
+    "seeds": [
+      809,
+      853,
+      887,
+      929,
+      971
+    ],
+    "counts": {
+      "train": 1800,
+      "probability_calibration": 800,
+      "value": 600,
+      "policy_certification": 2400,
+      "test_per_domain": 600,
+      "stress": 300
+    },
+    "test_domains": [
+      "nominal",
+      "joint_shift"
+    ],
+    "calibration_domain_sampling": "independent Bernoulli(.5) per episode; not a fixed stratified total",
+    "stress_domain": "out_of_bounds",
+    "risk_threshold": 0.05,
+    "query_cost": [
+      0.0,
+      0.05,
+      0.3
+    ],
+    "failure_cost": 20.0,
+    "defer_cost": 1.0,
+    "abort_cost": 1.1,
+    "processed_observation_cost": 0.005,
+    "guard_check_cost": 0.001,
+    "monitor_period_s": 0.1,
+    "nominal_command_speed": 0.8,
+    "backup_speed_capability": 1.6,
+    "hazard_edges_s": [
+      0.0,
+      0.25,
+      0.5,
+      0.75,
+      1.0,
+      1.25,
+      1.5,
+      1.75,
+      2.0,
+      2.25,
+      2.5,
+      2.75,
+      3.0,
+      3.25,
+      3.5,
+      3.75,
+      4.0,
+      4.25,
+      4.5
+    ],
+    "hazard_schedule": {
+      "near_window_s": 0.5,
+      "near_risk_threshold": 0.05,
+      "fast_s": 0.05,
+      "slow_s": 0.2
+    },
+    "certificate": {
+      "alpha": 0.05,
+      "delta": 0.01,
+      "min_executions": 30
+    },
+    "certificate_across_runs": {
+      "registered_runs": 5,
+      "union_family_error_probability": 0.05,
+      "scope": "per-run .01 allocated over all policy/group tests; union bound over five registered runs"
+    },
+    "bootstrap_replicates": 2000,
+    "audit_test_parents_per_domain_per_run": 8,
+    "models": {
+      "max_iter": 70,
+      "max_leaf_nodes": 15,
+      "learning_rate": 0.08,
+      "min_samples_leaf": 35,
+      "l2_regularization": 1.0,
+      "early_stopping": false
+    },
+    "policies": [
+      "adaptive_open_risk",
+      "adaptive_start_risk",
+      "adaptive_warning_risk",
+      "adaptive_closed_risk",
+      "reinterpret_closed",
+      "fresh_closed",
+      "adaptive_closed_value",
+      "adaptive_closed_hazard",
+      "always_defer"
+    ],
+    "certificate_candidates": [
+      "adaptive_open_risk",
+      "adaptive_start_risk",
+      "adaptive_warning_risk",
+      "adaptive_closed_risk",
+      "reinterpret_closed",
+      "fresh_closed",
+      "adaptive_closed_value",
+      "adaptive_closed_hazard"
+    ],
+    "certificate_groups": [
+      "all",
+      "nominal",
+      "joint_shift",
+      "stationary",
+      "drift",
+      "temporary_intrusion",
+      "recovery",
+      "nominal__stationary",
+      "nominal__drift",
+      "nominal__temporary_intrusion",
+      "nominal__recovery",
+      "joint_shift__stationary",
+      "joint_shift__drift",
+      "joint_shift__temporary_intrusion",
+      "joint_shift__recovery"
+    ],
+    "case_names": [
+      "stationary",
+      "drift",
+      "temporary_intrusion",
+      "recovery"
+    ],
+    "scope": "synthetic bounded motion, independently generated translation pose graphs and noisy point observations; physical fallback simulation; no robot, phone or new image SLAM execution",
+    "cost_scope": "dimensionless experimental loss; query lump sum plus additional distinct supervision packets and guard checks; excludes measured capture energy, initial model compute and production cost",
+    "hazard_scope": "initial nominal-path first-passage forecast schedules checks; intermediate measurements affect the physical guard, not a refitted hazard model",
+    "assumptions": "known domains obey declared motion/slab/measurement bounds and backup dynamics; out_of_bounds stress intentionally violates sensor/motion/actuator assumptions and is not certified"
+  },
+  "rows": 67500,
+  "test_parents": 7500,
+  "all_stage_parents": 35500,
+  "errors": {},
+  "source_checks": [
+    {
+      "member": "workcell_r_v08/experiment.py",
+      "expected": "0add14458bf818ab0e909f5ffd19ccafabdfd74db6b1756cd9ec36f1081252e1",
+      "actual": "0add14458bf818ab0e909f5ffd19ccafabdfd74db6b1756cd9ec36f1081252e1",
+      "match": true
+    },
+    {
+      "member": "workcell_r_v08/environment.py",
+      "expected": "651cd8858b97457ecc0656ae14a1123d20075c1e3f075d445790cf77c92d83ee",
+      "actual": "651cd8858b97457ecc0656ae14a1123d20075c1e3f075d445790cf77c92d83ee",
+      "match": true
+    },
+    {
+      "member": "workcell_r_v08/physics.py",
+      "expected": "14506f85ccbe09ee16b721e901212a469a955627e2fa2a24c718bd006da0dd97",
+      "actual": "14506f85ccbe09ee16b721e901212a469a955627e2fa2a24c718bd006da0dd97",
+      "match": true
+    },
+    {
+      "member": "workcell_r_v08/runtime.py",
+      "expected": "9bca11894733456edff45e12e49a4805faa04b6f173c023447d9254ba37245da",
+      "actual": "9bca11894733456edff45e12e49a4805faa04b6f173c023447d9254ba37245da",
+      "match": true
+    },
+    {
+      "member": "workcell_r_v08/risk_policy.py",
+      "expected": "d07183c12da6c739be949b6dcdf735bd32bf8d72ac143be8a4288a1ee1836fe2",
+      "actual": "d07183c12da6c739be949b6dcdf735bd32bf8d72ac143be8a4288a1ee1836fe2",
+      "match": true
+    },
+    {
+      "member": "workcell_r_v08/certification.py",
+      "expected": "eef81a97c1d2f397d64e5db34f9b3a8f7554e4fb9755650a98d4b43be301eb9d",
+      "actual": "eef81a97c1d2f397d64e5db34f9b3a8f7554e4fb9755650a98d4b43be301eb9d",
+      "match": true
+    },
+    {
+      "member": "workcell_r_v08/pose_replay.py",
+      "expected": "9057fb91d7f34d6cce214ad7d934c11a5697d5fcd6466e7b54a376c2db52de62",
+      "actual": "9057fb91d7f34d6cce214ad7d934c11a5697d5fcd6466e7b54a376c2db52de62",
+      "match": true
+    },
+    {
+      "member": "workcell_r_v08/audit_checks.py",
+      "expected": "43bf51de39555f7d7075784502dced0e671461d897ba1aab5d9282641c1283bc",
+      "actual": "43bf51de39555f7d7075784502dced0e671461d897ba1aab5d9282641c1283bc",
+      "match": true
+    }
+  ],
+  "split_overlap": [],
+  "split_counts": {
+    "workcell_r_v08/results/locked_v08/run_809/train.npz": 1800,
+    "workcell_r_v08/results/locked_v08/run_809/probability_calibration.npz": 800,
+    "workcell_r_v08/results/locked_v08/run_809/value.npz": 600,
+    "workcell_r_v08/results/locked_v08/run_809/policy_certification.npz": 2400,
+    "workcell_r_v08/results/locked_v08/run_809/test_nominal.npz": 600,
+    "workcell_r_v08/results/locked_v08/run_809/test_joint_shift.npz": 600,
+    "workcell_r_v08/results/locked_v08/run_809/test_out_of_bounds.npz": 300,
+    "workcell_r_v08/results/locked_v08/run_853/train.npz": 1800,
+    "workcell_r_v08/results/locked_v08/run_853/probability_calibration.npz": 800,
+    "workcell_r_v08/results/locked_v08/run_853/value.npz": 600,
+    "workcell_r_v08/results/locked_v08/run_853/policy_certification.npz": 2400,
+    "workcell_r_v08/results/locked_v08/run_853/test_nominal.npz": 600,
+    "workcell_r_v08/results/locked_v08/run_853/test_joint_shift.npz": 600,
+    "workcell_r_v08/results/locked_v08/run_853/test_out_of_bounds.npz": 300,
+    "workcell_r_v08/results/locked_v08/run_887/train.npz": 1800,
+    "workcell_r_v08/results/locked_v08/run_887/probability_calibration.npz": 800,
+    "workcell_r_v08/results/locked_v08/run_887/value.npz": 600,
+    "workcell_r_v08/results/locked_v08/run_887/policy_certification.npz": 2400,
+    "workcell_r_v08/results/locked_v08/run_887/test_nominal.npz": 600,
+    "workcell_r_v08/results/locked_v08/run_887/test_joint_shift.npz": 600,
+    "workcell_r_v08/results/locked_v08/run_887/test_out_of_bounds.npz": 300,
+    "workcell_r_v08/results/locked_v08/run_929/train.npz": 1800,
+    "workcell_r_v08/results/locked_v08/run_929/probability_calibration.npz": 800,
+    "workcell_r_v08/results/locked_v08/run_929/value.npz": 600,
+    "workcell_r_v08/results/locked_v08/run_929/policy_certification.npz": 2400,
+    "workcell_r_v08/results/locked_v08/run_929/test_nominal.npz": 600,
+    "workcell_r_v08/results/locked_v08/run_929/test_joint_shift.npz": 600,
+    "workcell_r_v08/results/locked_v08/run_929/test_out_of_bounds.npz": 300,
+    "workcell_r_v08/results/locked_v08/run_971/train.npz": 1800,
+    "workcell_r_v08/results/locked_v08/run_971/probability_calibration.npz": 800,
+    "workcell_r_v08/results/locked_v08/run_971/value.npz": 600,
+    "workcell_r_v08/results/locked_v08/run_971/policy_certification.npz": 2400,
+    "workcell_r_v08/results/locked_v08/run_971/test_nominal.npz": 600,
+    "workcell_r_v08/results/locked_v08/run_971/test_joint_shift.npz": 600,
+    "workcell_r_v08/results/locked_v08/run_971/test_out_of_bounds.npz": 300
+  },
+  "file_hashes": [
+    {
+      "member": "workcell_r_v08/results/locked_v08/run_809/train.npz",
+      "sha256": "18da72e07c3395ae172ca7d3e92a6f74a4be8e350731a49c6041873183ffbed5",
+      "parents": 1800
+    },
+    {
+      "member": "workcell_r_v08/results/locked_v08/run_809/probability_calibration.npz",
+      "sha256": "d0b6627f079b619dfa2358e68e9e5b2eaa74b60f68578b9a3944297d980a2a56",
+      "parents": 800
+    },
+    {
+      "member": "workcell_r_v08/results/locked_v08/run_809/value.npz",
+      "sha256": "f0f591db47e3fcbc827020571e788f579efdf258a3056c7538229ae2b80f2bb3",
+      "parents": 600
+    },
+    {
+      "member": "workcell_r_v08/results/locked_v08/run_809/policy_certification.npz",
+      "sha256": "1f03c983fd1d272eaf58e547ae6299cb0928eb963cc34237052dfe968fd6da1a",
+      "parents": 2400
+    },
+    {
+      "member": "workcell_r_v08/results/locked_v08/run_809/test_nominal.npz",
+      "sha256": "3391f19a2131878e7a2d1c188271d97717328a61f0ecf5b78bdeb992ec20742a",
+      "parents": 600
+    },
+    {
+      "member": "workcell_r_v08/results/locked_v08/run_809/test_joint_shift.npz",
+      "sha256": "456c72b24d678c36310c44bae11200ddb0f4889cf066ee141b2c12ef3c308e80",
+      "parents": 600
+    },
+    {
+      "member": "workcell_r_v08/results/locked_v08/run_809/test_out_of_bounds.npz",
+      "sha256": "7b5a6fef769f9e102654a7176935aa420de4fd08d7602c71ff58839342d9037f",
+      "parents": 300
+    },
+    {
+      "member": "workcell_r_v08/results/locked_v08/run_809/outcomes_nominal.csv",
+      "sha256": "3a9e9352136b650733c15e82dfadceaad090a322bdc9a747929c384abbf5aa51",
+      "rows": 5400,
+      "parents": 600
+    },
+    {
+      "member": "workcell_r_v08/results/locked_v08/run_809/outcomes_joint_shift.csv",
+      "sha256": "1f615598a4e8bbab67926c3b55ea0725800d85b564a320b7df9ba9f01ce6ddf2",
+      "rows": 5400,
+      "parents": 600
+    },
+    {
+      "member": "workcell_r_v08/results/locked_v08/run_809/outcomes_out_of_bounds.csv",
+      "sha256": "b38b81f91fc1de474feccb1bbf3c30b14a7d47436b2cd9c6c7febfddb3cbef24",
+      "rows": 2700,
+      "parents": 300
+    },
+    {
+      "member": "workcell_r_v08/results/locked_v08/run_853/train.npz",
+      "sha256": "2b17cdef80dbcdea468dc98c43ddcd5271f1998a20a020458e5e8e289c125209",
+      "parents": 1800
+    },
+    {
+      "member": "workcell_r_v08/results/locked_v08/run_853/probability_calibration.npz",
+      "sha256": "43002b214d184f8ea6163435a2cb8f683be68f6fadc631a1cf0ece136da1585c",
+      "parents": 800
+    },
+    {
+      "member": "workcell_r_v08/results/locked_v08/run_853/value.npz",
+      "sha256": "63f65b0df6d46a6c1353952e9738dba8e7349ae3b66d9a561bebd917c676ee76",
+      "parents": 600
+    },
+    {
+      "member": "workcell_r_v08/results/locked_v08/run_853/policy_certification.npz",
+      "sha256": "0aac72ded3725325c4037c3b3f39c98e7d9914c2fed42dfda6d865b8b6a82199",
+      "parents": 2400
+    },
+    {
+      "member": "workcell_r_v08/results/locked_v08/run_853/test_nominal.npz",
+      "sha256": "455292ddb0efdb154f3f31398f4c4e8b163b80365512d5eb3ea0b85c2c0e0cd1",
+      "parents": 600
+    },
+    {
+      "member": "workcell_r_v08/results/locked_v08/run_853/test_joint_shift.npz",
+      "sha256": "3c8a6fe4fa42cbc50f6cb42fc3f7f1e05f9651146a715624ec79426161cb7be8",
+      "parents": 600
+    },
+    {
+      "member": "workcell_r_v08/results/locked_v08/run_853/test_out_of_bounds.npz",
+      "sha256": "0ddb5ebe54b4f1e456a08b72bd1d9fd0835ea841c85d4afd5958ef148feba835",
+      "parents": 300
+    },
+    {
+      "member": "workcell_r_v08/results/locked_v08/run_853/outcomes_nominal.csv",
+      "sha256": "4eca276f9e138b224bbb3478e0ba9c853332e8af9f565450e85431e793dec14f",
+      "rows": 5400,
+      "parents": 600
+    },
+    {
+      "member": "workcell_r_v08/results/locked_v08/run_853/outcomes_joint_shift.csv",
+      "sha256": "f12bfe579c7c21557021bbc59d393c6cefe3ae68688f44c8bf59599ef7b88552",
+      "rows": 5400,
+      "parents": 600
+    },
+    {
+      "member": "workcell_r_v08/results/locked_v08/run_853/outcomes_out_of_bounds.csv",
+      "sha256": "5380ba4a966d6abc9f1036e2d8e9f57bf969a1be43495691ccf9e19a668cb124",
+      "rows": 2700,
+      "parents": 300
+    },
+    {
+      "member": "workcell_r_v08/results/locked_v08/run_887/train.npz",
+      "sha256": "c7e26dfc1a98adb7596022c7fc9022d277800baba2d17590b21620174afea20f",
+      "parents": 1800
+    },
+    {
+      "member": "workcell_r_v08/results/locked_v08/run_887/probability_calibration.npz",
+      "sha256": "0682bfe47043c657df6e3fcaccf97a5ec4af0cf725890318465557f9d8b20a4d",
+      "parents": 800
+    },
+    {
+      "member": "workcell_r_v08/results/locked_v08/run_887/value.npz",
+      "sha256": "9aaf0ddf0934532841e6e219cd67762434b96f7838f522877f9d6c132e478692",
+      "parents": 600
+    },
+    {
+      "member": "workcell_r_v08/results/locked_v08/run_887/policy_certification.npz",
+      "sha256": "9a36365f4660102d868663bf7b6d1216c75541fdbd790fbf5a674535bda923ca",
+      "parents": 2400
+    },
+    {
+      "member": "workcell_r_v08/results/locked_v08/run_887/test_nominal.npz",
+      "sha256": "e9bee662c0b05c3c1340b2692d598bd82b5b4ff2e9c0616d2fb1a5528b659540",
+      "parents": 600
+    },
+    {
+      "member": "workcell_r_v08/results/locked_v08/run_887/test_joint_shift.npz",
+      "sha256": "676775a15aac997703868b4d7329e6df75c83e9fcc2d972bf44979355e194d77",
+      "parents": 600
+    },
+    {
+      "member": "workcell_r_v08/results/locked_v08/run_887/test_out_of_bounds.npz",
+      "sha256": "aa7c041ec76ce639077e0ed5032e8d2532248cf52c22c965f3548bdc720a4b0f",
+      "parents": 300
+    },
+    {
+      "member": "workcell_r_v08/results/locked_v08/run_887/outcomes_nominal.csv",
+      "sha256": "0fa4e05ad561a7667216012b276ddfd356e05939401b31399497faa9bd789d0a",
+      "rows": 5400,
+      "parents": 600
+    },
+    {
+      "member": "workcell_r_v08/results/locked_v08/run_887/outcomes_joint_shift.csv",
+      "sha256": "d3a87d5be56e5cee33855a145cffaddc0bad2de7bc65395162b8686537f9fdfc",
+      "rows": 5400,
+      "parents": 600
+    },
+    {
+      "member": "workcell_r_v08/results/locked_v08/run_887/outcomes_out_of_bounds.csv",
+      "sha256": "2d206b8fb111fc4623b806fba6c447a045f0c67293bc6059c68c4772f0b48964",
+      "rows": 2700,
+      "parents": 300
+    },
+    {
+      "member": "workcell_r_v08/results/locked_v08/run_929/train.npz",
+      "sha256": "664a9fdb2103d446be4b27bf9bd16f28df1a444688cfb7433877351b2a4980f2",
+      "parents": 1800
+    },
+    {
+      "member": "workcell_r_v08/results/locked_v08/run_929/probability_calibration.npz",
+      "sha256": "24c6e57628ad8a6a05b5d6d8eb310765ed65a0fc4492611f02a3f0d977fa008a",
+      "parents": 800
+    },
+    {
+      "member": "workcell_r_v08/results/locked_v08/run_929/value.npz",
+      "sha256": "dafcc46bace5b4fb7922cdee0f7daed597a2c631c421d57bae466cfd3ce7d18e",
+      "parents": 600
+    },
+    {
+      "member": "workcell_r_v08/results/locked_v08/run_929/policy_certification.npz",
+      "sha256": "667254469de0da502af7081d31b86261313d23e35104e4f458a6a7745d87b094",
+      "parents": 2400
+    },
+    {
+      "member": "workcell_r_v08/results/locked_v08/run_929/test_nominal.npz",
+      "sha256": "6e49d4821dfecf11ab94a60c9156470a1fa40a50290dfdabeda4df84bd3aa53c",
+      "parents": 600
+    },
+    {
+      "member": "workcell_r_v08/results/locked_v08/run_929/test_joint_shift.npz",
+      "sha256": "460350dbe8b72b911d316ef2f0547f1b82407d1465cd87e889afac8f6e8e1427",
+      "parents": 600
+    },
+    {
+      "member": "workcell_r_v08/results/locked_v08/run_929/test_out_of_bounds.npz",
+      "sha256": "c659c5ec0d3091c7cfe4f54f1919b64e7160bd1684969c6dfdbaf1a0f8fa91eb",
+      "parents": 300
+    },
+    {
+      "member": "workcell_r_v08/results/locked_v08/run_929/outcomes_nominal.csv",
+      "sha256": "425804a3091a5cbca0d8b62c9c12b91619f85ebc08f0d78c7a189468df600400",
+      "rows": 5400,
+      "parents": 600
+    },
+    {
+      "member": "workcell_r_v08/results/locked_v08/run_929/outcomes_joint_shift.csv",
+      "sha256": "a21f3e605153e2e8749a355623612e0f6131f4bef6a2d09e550e49cc752c18ac",
+      "rows": 5400,
+      "parents": 600
+    },
+    {
+      "member": "workcell_r_v08/results/locked_v08/run_929/outcomes_out_of_bounds.csv",
+      "sha256": "9444f923038f3a58027de526b681f3f41d3a2b475fa0a9d955c517b35d79deef",
+      "rows": 2700,
+      "parents": 300
+    },
+    {
+      "member": "workcell_r_v08/results/locked_v08/run_971/train.npz",
+      "sha256": "6cd42aa653ce355c52d66d4e6dd2c17f50f9787cb6795c52552e78c7e331da09",
+      "parents": 1800
+    },
+    {
+      "member": "workcell_r_v08/results/locked_v08/run_971/probability_calibration.npz",
+      "sha256": "c4fbce3193287d14d5722f82ca28982c7330b70e860bad8584681a09bd155462",
+      "parents": 800
+    },
+    {
+      "member": "workcell_r_v08/results/locked_v08/run_971/value.npz",
+      "sha256": "6c47e62cbd0354130f5dfb69b00a43de1f1888e9de2279af843b0ad8172212ef",
+      "parents": 600
+    },
+    {
+      "member": "workcell_r_v08/results/locked_v08/run_971/policy_certification.npz",
+      "sha256": "cb390f40c941b8a2cfcfa9450d66c25cafdc7f0ac7172e9b0c2f5b58e16b7c63",
+      "parents": 2400
+    },
+    {
+      "member": "workcell_r_v08/results/locked_v08/run_971/test_nominal.npz",
+      "sha256": "dddc30eaba2afe37870bc400f90c84d8917dd08738e549aaea8462abf8430d44",
+      "parents": 600
+    },
+    {
+      "member": "workcell_r_v08/results/locked_v08/run_971/test_joint_shift.npz",
+      "sha256": "b694d924696ff23ca38470eeaed50c7ed0473f3a685a883834a3bc2acda4f798",
+      "parents": 600
+    },
+    {
+      "member": "workcell_r_v08/results/locked_v08/run_971/test_out_of_bounds.npz",
+      "sha256": "2d3d58de1a17e0ed10bdf6576bc1b5b4ccd60a37596093f74af6bb9fa009397f",
+      "parents": 300
+    },
+    {
+      "member": "workcell_r_v08/results/locked_v08/run_971/outcomes_nominal.csv",
+      "sha256": "f3295b23bd5a77709f5b7470144777bbc0dfd76b5e4b734c949add6ab89a8c71",
+      "rows": 5400,
+      "parents": 600
+    },
+    {
+      "member": "workcell_r_v08/results/locked_v08/run_971/outcomes_joint_shift.csv",
+      "sha256": "709a0eb5eec0c61782980089caffd37e521f332fc2b6e232a02e5e3b1a9e9b08",
+      "rows": 5400,
+      "parents": 600
+    },
+    {
+      "member": "workcell_r_v08/results/locked_v08/run_971/outcomes_out_of_bounds.csv",
+      "sha256": "a9287ff501779dd9532b4e8f42408cd0933750d469f293f8c0ae41c9552dc8c6",
+      "rows": 2700,
+      "parents": 300
+    }
+  ],
+  "metrics": [
+    {
+      "population": "known",
+      "policy": "adaptive_closed_hazard",
+      "parents": 6000,
+      "started": 848,
+      "completed": 334,
+      "failed": 0,
+      "safe_abort": 514,
+      "deferred": 5152,
+      "mean_proxy_cost": 0.9698485000000001
+    },
+    {
+      "population": "known",
+      "policy": "adaptive_closed_risk",
+      "parents": 6000,
+      "started": 1685,
+      "completed": 4,
+      "failed": 0,
+      "safe_abort": 1681,
+      "deferred": 4315,
+      "mean_proxy_cost": 1.0412763333333332
+    },
+    {
+      "population": "known",
+      "policy": "adaptive_closed_value",
+      "parents": 6000,
+      "started": 848,
+      "completed": 327,
+      "failed": 0,
+      "safe_abort": 521,
+      "deferred": 5152,
+      "mean_proxy_cost": 0.9709795000000001
+    },
+    {
+      "population": "known",
+      "policy": "adaptive_open_risk",
+      "parents": 6000,
+      "started": 1685,
+      "completed": 1680,
+      "failed": 5,
+      "safe_abort": 0,
+      "deferred": 4315,
+      "mean_proxy_cost": 0.7410083333333334
+    },
+    {
+      "population": "known",
+      "policy": "adaptive_start_risk",
+      "parents": 6000,
+      "started": 1685,
+      "completed": 1680,
+      "failed": 5,
+      "safe_abort": 0,
+      "deferred": 4315,
+      "mean_proxy_cost": 0.7426933333333333
+    },
+    {
+      "population": "known",
+      "policy": "adaptive_warning_risk",
+      "parents": 6000,
+      "started": 1685,
+      "completed": 1680,
+      "failed": 5,
+      "safe_abort": 0,
+      "deferred": 4315,
+      "mean_proxy_cost": 0.7932276666666667
+    },
+    {
+      "population": "known",
+      "policy": "always_defer",
+      "parents": 6000,
+      "started": 0,
+      "completed": 0,
+      "failed": 0,
+      "safe_abort": 0,
+      "deferred": 6000,
+      "mean_proxy_cost": 1.0
+    },
+    {
+      "population": "known",
+      "policy": "fresh_closed",
+      "parents": 6000,
+      "started": 6000,
+      "completed": 279,
+      "failed": 0,
+      "safe_abort": 5721,
+      "deferred": 0,
+      "mean_proxy_cost": 1.3924643333333333
+    },
+    {
+      "population": "known",
+      "policy": "reinterpret_closed",
+      "parents": 6000,
+      "started": 6000,
+      "completed": 337,
+      "failed": 0,
+      "safe_abort": 5663,
+      "deferred": 0,
+      "mean_proxy_cost": 1.1346345
+    },
+    {
+      "population": "stress",
+      "policy": "adaptive_closed_hazard",
+      "parents": 1500,
+      "started": 219,
+      "completed": 58,
+      "failed": 46,
+      "safe_abort": 115,
+      "deferred": 1281,
+      "mean_proxy_cost": 1.566648
+    },
+    {
+      "population": "stress",
+      "policy": "adaptive_closed_risk",
+      "parents": 1500,
+      "started": 249,
+      "completed": 20,
+      "failed": 0,
+      "safe_abort": 229,
+      "deferred": 1251,
+      "mean_proxy_cost": 1.0205546666666665
+    },
+    {
+      "population": "stress",
+      "policy": "adaptive_closed_value",
+      "parents": 1500,
+      "started": 219,
+      "completed": 53,
+      "failed": 49,
+      "safe_abort": 117,
+      "deferred": 1281,
+      "mean_proxy_cost": 1.6075826666666666
+    },
+    {
+      "population": "stress",
+      "policy": "adaptive_open_risk",
+      "parents": 1500,
+      "started": 249,
+      "completed": 249,
+      "failed": 0,
+      "safe_abort": 0,
+      "deferred": 1251,
+      "mean_proxy_cost": 0.8453999999999999
+    },
+    {
+      "population": "stress",
+      "policy": "adaptive_start_risk",
+      "parents": 1500,
+      "started": 249,
+      "completed": 249,
+      "failed": 0,
+      "safe_abort": 0,
+      "deferred": 1251,
+      "mean_proxy_cost": 0.846396
+    },
+    {
+      "population": "stress",
+      "policy": "adaptive_warning_risk",
+      "parents": 1500,
+      "started": 249,
+      "completed": 249,
+      "failed": 0,
+      "safe_abort": 0,
+      "deferred": 1251,
+      "mean_proxy_cost": 0.8761833333333334
+    },
+    {
+      "population": "stress",
+      "policy": "always_defer",
+      "parents": 1500,
+      "started": 0,
+      "completed": 0,
+      "failed": 0,
+      "safe_abort": 0,
+      "deferred": 1500,
+      "mean_proxy_cost": 1.0
+    },
+    {
+      "population": "stress",
+      "policy": "fresh_closed",
+      "parents": 1500,
+      "started": 1500,
+      "completed": 212,
+      "failed": 73,
+      "safe_abort": 1215,
+      "deferred": 0,
+      "mean_proxy_cost": 2.22228
+    },
+    {
+      "population": "stress",
+      "policy": "reinterpret_closed",
+      "parents": 1500,
+      "started": 1500,
+      "completed": 66,
+      "failed": 79,
+      "safe_abort": 1355,
+      "deferred": 0,
+      "mean_proxy_cost": 2.1402940000000004
+    }
+  ],
+  "certificates": [
+    {
+      "member": "workcell_r_v08/results/locked_v08/run_809/policy_certificate.json",
+      "sha256": "b8e242617b0b66a632634146a198bbf94dbeb0f643b34e07a3ee8540a623a548",
+      "seed": 809,
+      "certified": [
+        "reinterpret_closed",
+        "fresh_closed"
+      ],
+      "selected": "reinterpret_closed",
+      "per_comparison_delta": 8.333333333333333e-05,
+      "registered_comparisons": 120,
+      "parent_episodes": 2400,
+      "minimum_selected_executions": 30
+    },
+    {
+      "member": "workcell_r_v08/results/locked_v08/run_853/policy_certificate.json",
+      "sha256": "c7806358e79e28a9fa7565f251a82a722a9a6df900c7c9ad385cda088fe32057",
+      "seed": 853,
+      "certified": [
+        "reinterpret_closed",
+        "fresh_closed"
+      ],
+      "selected": "reinterpret_closed",
+      "per_comparison_delta": 8.333333333333333e-05,
+      "registered_comparisons": 120,
+      "parent_episodes": 2400,
+      "minimum_selected_executions": 30
+    },
+    {
+      "member": "workcell_r_v08/results/locked_v08/run_887/policy_certificate.json",
+      "sha256": "6701d3a12a54442c2a3f46b9040fcfdf06b3b5864e7e1a1ca544649f1f69a124",
+      "seed": 887,
+      "certified": [
+        "reinterpret_closed",
+        "fresh_closed"
+      ],
+      "selected": "reinterpret_closed",
+      "per_comparison_delta": 8.333333333333333e-05,
+      "registered_comparisons": 120,
+      "parent_episodes": 2400,
+      "minimum_selected_executions": 30
+    },
+    {
+      "member": "workcell_r_v08/results/locked_v08/run_929/policy_certificate.json",
+      "sha256": "a55673b19c21baca2c7ce691795b6d39034fcc3220f8c401a4c1aa25555c4405",
+      "seed": 929,
+      "certified": [
+        "reinterpret_closed",
+        "fresh_closed"
+      ],
+      "selected": "reinterpret_closed",
+      "per_comparison_delta": 8.333333333333333e-05,
+      "registered_comparisons": 120,
+      "parent_episodes": 2400,
+      "minimum_selected_executions": 30
+    },
+    {
+      "member": "workcell_r_v08/results/locked_v08/run_971/policy_certificate.json",
+      "sha256": "ac5a7aca9fdde57234e5f6602f842af6ee4fb55ca01d8ce5203ac709c7ad466b",
+      "seed": 971,
+      "certified": [
+        "reinterpret_closed",
+        "fresh_closed"
+      ],
+      "selected": "reinterpret_closed",
+      "per_comparison_delta": 8.333333333333333e-05,
+      "registered_comparisons": 120,
+      "parent_episodes": 2400,
+      "minimum_selected_executions": 30
+    }
+  ],
+  "example_parent_rows": [
+    {
+      "seed": "809",
+      "split": "nominal",
+      "parent": "80950000",
+      "domain": "nominal",
+      "case": "2",
+      "policy": "adaptive_open_risk",
+      "action": "0",
+      "predicted_risk": "0.0",
+      "outcome": "failed",
+      "started": "True",
+      "failed": "True",
+      "aborted": "False",
+      "minimum_margin": "-0.3088826008934632",
+      "first_violation": "1.7274955993682017",
+      "first_warning": "",
+      "warning_lead_s": "",
+      "guard_checks": "0",
+      "monitor_checks": "0",
+      "observations_used": "0",
+      "abort_at": "",
+      "applied_at": "",
+      "returned_home_at": "",
+      "task_end": "3.102129851186246",
+      "nominal_failed": "True",
+      "trigger_reason": "",
+      "query_cost": "0.0",
+      "loss": "20.0"
+    },
+    {
+      "seed": "809",
+      "split": "nominal",
+      "parent": "80950000",
+      "domain": "nominal",
+      "case": "2",
+      "policy": "adaptive_start_risk",
+      "action": "0",
+      "predicted_risk": "0.0",
+      "outcome": "failed",
+      "started": "True",
+      "failed": "True",
+      "aborted": "False",
+      "minimum_margin": "-0.3088826008934632",
+      "first_violation": "1.7274955993682017",
+      "first_warning": "",
+      "warning_lead_s": "",
+      "guard_checks": "1",
+      "monitor_checks": "0",
+      "observations_used": "1",
+      "abort_at": "",
+      "applied_at": "",
+      "returned_home_at": "",
+      "task_end": "3.102129851186246",
+      "nominal_failed": "True",
+      "trigger_reason": "",
+      "query_cost": "0.0",
+      "loss": "20.006"
+    },
+    {
+      "seed": "809",
+      "split": "nominal",
+      "parent": "80950000",
+      "domain": "nominal",
+      "case": "2",
+      "policy": "adaptive_warning_risk",
+      "action": "0",
+      "predicted_risk": "0.0",
+      "outcome": "failed",
+      "started": "True",
+      "failed": "True",
+      "aborted": "False",
+      "minimum_margin": "-0.3088826008934632",
+      "first_violation": "1.7274955993682017",
+      "first_warning": "1.0554011611609468",
+      "warning_lead_s": "0.6720944382072549",
+      "guard_checks": "31",
+      "monitor_checks": "30",
+      "observations_used": "31",
+      "abort_at": "",
+      "applied_at": "",
+      "returned_home_at": "",
+      "task_end": "3.102129851186246",
+      "nominal_failed": "True",
+      "trigger_reason": "",
+      "query_cost": "0.0",
+      "loss": "20.186"
+    },
+    {
+      "seed": "809",
+      "split": "nominal",
+      "parent": "80950000",
+      "domain": "nominal",
+      "case": "2",
+      "policy": "adaptive_closed_risk",
+      "action": "0",
+      "predicted_risk": "0.0",
+      "outcome": "safe_abort",
+      "started": "True",
+      "failed": "False",
+      "aborted": "True",
+      "minimum_margin": "0.4172036416147089",
+      "first_violation": "",
+      "first_warning": "1.0554011611609468",
+      "warning_lead_s": "0.6720944382072549",
+      "guard_checks": "11",
+      "monitor_checks": "10",
+      "observations_used": "11",
+      "abort_at": "1.0554011611609468",
+      "applied_at": "1.0954011611609469",
+      "returned_home_at": "1.915401161160947",
+      "task_end": "3.102129851186246",
+      "nominal_failed": "True",
+      "trigger_reason": "clearance_bound",
+      "query_cost": "0.0",
+      "loss": "1.166"
+    },
+    {
+      "seed": "809",
+      "split": "nominal",
+      "parent": "80950000",
+      "domain": "nominal",
+      "case": "2",
+      "policy": "reinterpret_closed",
+      "action": "1",
+      "predicted_risk": "0.04530575038732927",
+      "outcome": "safe_abort",
+      "started": "True",
+      "failed": "False",
+      "aborted": "True",
+      "minimum_margin": "0.472142910409296",
+      "first_violation": "",
+      "first_warning": "1.0354011611609468",
+      "warning_lead_s": "0.6920944382072549",
+      "guard_checks": "10",
+      "monitor_checks": "9",
+      "observations_used": "10",
+      "abort_at": "1.0354011611609468",
+      "applied_at": "1.0754011611609469",
+      "returned_home_at": "1.8454011611609469",
+      "task_end": "3.182129851186246",
+      "nominal_failed": "True",
+      "trigger_reason": "clearance_bound",
+      "query_cost": "0.05",
+      "loss": "1.2100000000000002"
+    },
+    {
+      "seed": "809",
+      "split": "nominal",
+      "parent": "80950000",
+      "domain": "nominal",
+      "case": "2",
+      "policy": "fresh_closed",
+      "action": "2",
+      "predicted_risk": "0.39814814814814814",
+      "outcome": "safe_abort",
+      "started": "True",
+      "failed": "False",
+      "aborted": "True",
+      "minimum_margin": "0.35473413685926614",
+      "first_violation": "",
+      "first_warning": "1.255401161160947",
+      "warning_lead_s": "0.47171865855592987",
+      "guard_checks": "8",
+      "monitor_checks": "7",
+      "observations_used": "8",
+      "abort_at": "1.255401161160947",
+      "applied_at": "1.295401161160947",
+      "returned_home_at": "1.9654011611609472",
+      "task_end": "3.602129851186246",
+      "nominal_failed": "True",
+      "trigger_reason": "clearance_bound",
+      "query_cost": "0.3",
+      "loss": "1.4480000000000002"
+    },
+    {
+      "seed": "809",
+      "split": "nominal",
+      "parent": "80950000",
+      "domain": "nominal",
+      "case": "2",
+      "policy": "adaptive_closed_value",
+      "action": "1",
+      "predicted_risk": "0.04530575038732927",
+      "outcome": "safe_abort",
+      "started": "True",
+      "failed": "False",
+      "aborted": "True",
+      "minimum_margin": "0.472142910409296",
+      "first_violation": "",
+      "first_warning": "1.0354011611609468",
+      "warning_lead_s": "0.6920944382072549",
+      "guard_checks": "10",
+      "monitor_checks": "9",
+      "observations_used": "10",
+      "abort_at": "1.0354011611609468",
+      "applied_at": "1.0754011611609469",
+      "returned_home_at": "1.8454011611609469",
+      "task_end": "3.182129851186246",
+      "nominal_failed": "True",
+      "trigger_reason": "clearance_bound",
+      "query_cost": "0.05",
+      "loss": "1.2100000000000002"
+    },
+    {
+      "seed": "809",
+      "split": "nominal",
+      "parent": "80950000",
+      "domain": "nominal",
+      "case": "2",
+      "policy": "adaptive_closed_hazard",
+      "action": "1",
+      "predicted_risk": "0.04530575038732927",
+      "outcome": "safe_abort",
+      "started": "True",
+      "failed": "False",
+      "aborted": "True",
+      "minimum_margin": "0.472142910409296",
+      "first_violation": "",
+      "first_warning": "0.935401161160947",
+      "warning_lead_s": "0.7920944382072548",
+      "guard_checks": "5",
+      "monitor_checks": "4",
+      "observations_used": "5",
+      "abort_at": "0.935401161160947",
+      "applied_at": "0.975401161160947",
+      "returned_home_at": "1.695401161160947",
+      "task_end": "3.182129851186246",
+      "nominal_failed": "True",
+      "trigger_reason": "clearance_bound",
+      "query_cost": "0.05",
+      "loss": "1.18"
+    },
+    {
+      "seed": "809",
+      "split": "nominal",
+      "parent": "80950000",
+      "domain": "nominal",
+      "case": "2",
+      "policy": "always_defer",
+      "action": "3",
+      "predicted_risk": "",
+      "outcome": "deferred",
+      "started": "False",
+      "failed": "False",
+      "aborted": "False",
+      "minimum_margin": "0.472142910409296",
+      "first_violation": "",
+      "first_warning": "",
+      "warning_lead_s": "",
+      "guard_checks": "0",
+      "monitor_checks": "0",
+      "observations_used": "0",
+      "abort_at": "",
+      "applied_at": "",
+      "returned_home_at": "",
+      "task_end": "3.602129851186246",
+      "nominal_failed": "True",
+      "trigger_reason": "",
+      "query_cost": "0.0",
+      "loss": "1.0"
+    }
+  ]
+}

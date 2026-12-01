@@ -1,0 +1,229 @@
+{
+  "schema": "workcell-report-publication-v1",
+  "evidence_cutoff": "2026-11-30",
+  "published_documentation_date": "2026-12-01",
+  "scientific_baseline": "v0.12.2",
+  "scientific_source_commit": "92991b9f044c79bc12691cf5df63274d834cdb90",
+  "original_report_package_sha256": "f25da586d31a31f79a1c355cae8bb55d49202ff5577499b4f58c0f69dc0b67a2",
+  "publication_changes": [
+    "Portable citation destinations",
+    "GitHub-compatible navigation anchors",
+    "Normalized source locators and reference metadata",
+    "Explicit historical archive locators"
+  ],
+  "pdf_verification": [
+    {
+      "file": "Workcell_R_Comprehensive_Technical_Report_EN.pdf",
+      "pages": 82,
+      "replaced_links": 150,
+      "page_text_identical": true,
+      "rendered_pixels_identical": true,
+      "source_sha256": "634bb653249d9eee67bf8dfff3e055617e6f9a98b7f43202a8855535a4000c76"
+    },
+    {
+      "file": "Workcell_R_Resume_Brief_EN.pdf",
+      "pages": 8,
+      "replaced_links": 2,
+      "page_text_identical": true,
+      "rendered_pixels_identical": true,
+      "source_sha256": "032afdda0444511d4dc225bc91f4ed55ac54aa1d1f8192644c7ec742b194aa2e"
+    }
+  ],
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 2450,
+      "sha256": "2ebdf1c04c5b5381c4f5d5696b6872ae04924349d489d2c07bb56f47d4649633"
+    },
+    {
+      "path": "Workcell_R_Comprehensive_Technical_Report_EN.md",
+      "bytes": 251782,
+      "sha256": "a997df7b8f79332df7d98601adaa8467b650d7b6525ea6584fde53a053e46fd9"
+    },
+    {
+      "path": "Workcell_R_Comprehensive_Technical_Report_EN.pdf",
+      "bytes": 1536518,
+      "sha256": "74253d8eef2bec84fafd17bc9187083eee7c8391fa0fa2268db8e4604c89347d"
+    },
+    {
+      "path": "Workcell_R_Resume_Brief_EN.docx",
+      "bytes": 48138,
+      "sha256": "da2c1cfb186f6d175c61b666ccbf69703fe7cdcf4de9df03c59d45121fa70cad"
+    },
+    {
+      "path": "Workcell_R_Resume_Brief_EN.md",
+      "bytes": 25400,
+      "sha256": "ddd9b6b7d4d6611572e4bd599db4407fef6e16fb8202c190ab25fd297a50f5ee"
+    },
+    {
+      "path": "Workcell_R_Resume_Brief_EN.pdf",
+      "bytes": 205460,
+      "sha256": "0a5943674ce3bf8a6b64e0663273697c81c8c5c252ee7eb12d801839945addc5"
+    },
+    {
+      "path": "assets/figure_01_architecture.png",
+      "bytes": 220845,
+      "sha256": "e014b51e0ec0b9bc56aa8edf59e488a778b167b68777cf5e339a12b20efc2418"
+    },
+    {
+      "path": "assets/figure_02_control.png",
+      "bytes": 108373,
+      "sha256": "836ce6839b2a9637dc30173ba5b2ebc8898fcc1b9d8f869c1bf22d91af11f564"
+    },
+    {
+      "path": "assets/figure_03_native.png",
+      "bytes": 143608,
+      "sha256": "c0ed34134e9be9d6cb2deea58ab3c1de44fe65f3f2bda7b88ad2f75b856c5269"
+    },
+    {
+      "path": "assets/figure_04_timing.png",
+      "bytes": 88008,
+      "sha256": "f0348f04e38b78897f1d090fc600c7e0936496c206bc3b0c9b535561b9e3c257"
+    },
+    {
+      "path": "assets/figure_data.json",
+      "bytes": 6498,
+      "sha256": "306c5b0b72e2e1b736436e6bca8e745cb83d3445f0de69ea14417bac1ba3c7a6"
+    },
+    {
+      "path": "evidence/library/Project/Workcell_R_v12_G0-G2_Execution_Report_KO.md",
+      "bytes": 6377,
+      "sha256": "4ae2872009eeaa528db43e5d525533ff3ae903ca134dc06dbc191f49705b5a5e"
+    },
+    {
+      "path": "evidence/library/Workcell_R_Initial_Results_KO.md",
+      "bytes": 30027,
+      "sha256": "89d8147c019e287e868811aa1f49f2c8779c17e8fb622d4622e968794698a47a"
+    },
+    {
+      "path": "evidence/library/Workcell_R_v07_Improvement_Report_KO.md",
+      "bytes": 35572,
+      "sha256": "6ccab9955fe59abe6882c184e8af47f6f87cdd5a44c6cebaf7879d95d4eb93b5"
+    },
+    {
+      "path": "evidence/library/Workcell_R_v08_Development_Report_KO.md",
+      "bytes": 32417,
+      "sha256": "d33c4f25d645c02c8402459cacd495456e6ed5619264e6466fd0b4f640f03293"
+    },
+    {
+      "path": "evidence/library/Workcell_R_v09_Development_Report_KO_2026-11-26.md",
+      "bytes": 50974,
+      "sha256": "cff138c5750b254eaf51ef0469f14a1f78518a62d667448399c20a2210a6c214"
+    },
+    {
+      "path": "evidence/library/Workcell_R_v10_Improvement_Verification_KO.md",
+      "bytes": 98101,
+      "sha256": "331073ec9f9d9f309caaee88ee24eb996a1fc079e7607eb8946dca959902908d"
+    },
+    {
+      "path": "evidence/library/Workcell_R_v11_Development_Verification_KO.md",
+      "bytes": 39735,
+      "sha256": "cb3d9e00fb9d76c8fee61e8b9adcf94af432c2c19f541f60a424a967ef363deb"
+    },
+    {
+      "path": "evidence/library/Workcell_R_v12_Development_Design_KO.md",
+      "bytes": 48663,
+      "sha256": "c7c4438e68e0457db303c48998f3496e6a2580b5b65aa69b16ebf64ef6478baf"
+    },
+    {
+      "path": "evidence/readback_portability_validation.json",
+      "bytes": 24145,
+      "sha256": "6f599ff599cf9b3844ececd33a78533c5606dd1aada408ae5f61f961db77fc3b"
+    },
+    {
+      "path": "evidence/readback_portable_archive_receipt.json",
+      "bytes": 991,
+      "sha256": "97ee6f44913d7b18559e666d2dce6936de935d6f2d0143906695c5d72ad699aa"
+    },
+    {
+      "path": "evidence/readback_published_release_receipt.json",
+      "bytes": 3838,
+      "sha256": "969a2d0e1ef7ca8c924c3a477e15079a6a1f31e8c2fe0722cdc6241283df36dc"
+    },
+    {
+      "path": "evidence/source_catalog.json",
+      "bytes": 47562,
+      "sha256": "5731ec38e750acce4b20a8e0a8bd0eba9f505d9e3d4217f87f7ba55409e1be6e"
+    },
+    {
+      "path": "evidence/source_inventory.json",
+      "bytes": 107648,
+      "sha256": "c8c079aae4e89f8294faeb04e4f5c2cc2d6cda1c4769b6569258d974af234e6e"
+    },
+    {
+      "path": "resume_source_index.json",
+      "bytes": 106035,
+      "sha256": "54f828f85015d2e26a5a79a5c98a1d72ecb7531696a7d74573e4fffce4595606"
+    },
+    {
+      "path": "review/early_evidence_recount.json",
+      "bytes": 181585,
+      "sha256": "0d59bc749d6d47bc3f3f65b8672c625390471c0a7f851fa88a90bc78b5cf1440"
+    },
+    {
+      "path": "review/experiment_evidence.json",
+      "bytes": 142064,
+      "sha256": "43b4510947dc6e96faa785b6dc3fe9915f79ad0f402706bd991b280d801d7e72"
+    },
+    {
+      "path": "review/historical_supplement.json",
+      "bytes": 613292,
+      "sha256": "6ca8721d534a5fb904cb635ee758d00d736519ee6ebac6fc1d6b0cb3ec43556b"
+    },
+    {
+      "path": "review/methods_evidence.json",
+      "bytes": 145299,
+      "sha256": "d47a803cd6f71a4708217557e03657a2ae66d5e6d132eae92097d4c6d76e003d"
+    },
+    {
+      "path": "review/native_related_work.md",
+      "bytes": 39757,
+      "sha256": "0e88ca7bb196afdda3e20022134459260c1703fd7fbfa1f9f2e5848a8a8b6899"
+    },
+    {
+      "path": "review/preserved_rows_audit.json",
+      "bytes": 1224654,
+      "sha256": "fbe0680a0c769a4bb47b0a95526143fca9edc27f38c9d16ee7357c1caa7c4d40"
+    },
+    {
+      "path": "review/quantitative_claims.csv",
+      "bytes": 10211,
+      "sha256": "d75f36d7d847d0d21108e9ebca2d9d81583702b3b49863f3ff06085a60c5ec8d"
+    },
+    {
+      "path": "review/quantitative_claims.json",
+      "bytes": 24134,
+      "sha256": "86baf0c113d92b53944fc47c0e7d1cbf33a0afc0543b455be558fcddd7ef8401"
+    },
+    {
+      "path": "review/quantitative_tables.md",
+      "bytes": 8294,
+      "sha256": "1610d2d01bafe50b2db7769afdfb392b5b9bf483b3b9e57cbf029a758793e550"
+    },
+    {
+      "path": "review/recount_early_evidence.py",
+      "bytes": 10723,
+      "sha256": "2851a7e239f8214b51959c2028c4e8138dcc1b6c5c56b78d1f995b4564ef2541"
+    },
+    {
+      "path": "review/remote_raw_readback.json",
+      "bytes": 18535,
+      "sha256": "393ddf22402ca25e3cca5b9b7359c10fe18aa8768e3c46f20ce1ac64667553aa"
+    },
+    {
+      "path": "review/representative_cases.json",
+      "bytes": 147918,
+      "sha256": "003df799423dfaf81ea107b367bfa4927be11c52274772458822234988be0f1d"
+    },
+    {
+      "path": "review/secondary_timing_readback.json",
+      "bytes": 56001,
+      "sha256": "c5caddb3c43cac1ab94046d4a63095b18d12ac9cf7c2c7ab64eccc85aec99589"
+    },
+    {
+      "path": "review/v08_preserved_audit.json",
+      "bytes": 33792,
+      "sha256": "a97105a19457ac992d1366912522741b4dc7c2b9860913391776eb587ff92c00"
+    }
+  ]
+}

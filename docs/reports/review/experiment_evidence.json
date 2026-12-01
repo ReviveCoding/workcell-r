@@ -1,0 +1,4482 @@
+{
+  "schema": "workcell-data-experiment-evidence-v1",
+  "audit_date": "2026-11-30",
+  "scope": "Control, selection, querying, actuator and feasibility studies. Native tracking/timing/external model contracts are audited separately.",
+  "no_new_experiments": true,
+  "repository": "project_records/workcell_polish",
+  "rows": [
+    {
+      "study_id": "v06-v07-early",
+      "version": "v0.6-v0.7",
+      "stage": "historical",
+      "independent_parent_count": null,
+      "known_parent_count": null,
+      "out_of_bounds_parent_count": null,
+      "policy_or_comparison_rows": 1020,
+      "gate_or_status": "DESCRIPTIVE_RECOUNT",
+      "evidence_level": "original_npz_and_saved_summary",
+      "findings": {
+        "risk_per_run_rows_checked": 1020,
+        "risk_pooled_rows": 204,
+        "spatial_slice_rows": 100,
+        "recount_source": "early_evidence_recount.json"
+      },
+      "sources": [
+        "review/early_evidence_recount.json"
+      ],
+      "limitations": [
+        "Details and denominators are in the separate early-stage audit; not pooled with controlled runtime studies."
+      ],
+      "source_identity": null
+    },
+    {
+      "study_id": "v08-locked",
+      "version": "v0.8",
+      "stage": "test",
+      "independent_parent_count": 7500,
+      "known_parent_count": 6000,
+      "out_of_bounds_parent_count": 1500,
+      "policy_or_comparison_rows": 67500,
+      "gate_or_status": "RISK_ONLY_CERTIFICATE_TWO_POLICIES_PER_FIT",
+      "evidence_level": "original_csv_npz_and_source_pin_recount",
+      "findings": {
+        "metrics": [
+          {
+            "population": "known",
+            "policy": "adaptive_closed_hazard",
+            "parents": 6000,
+            "started": 848,
+            "completed": 334,
+            "failed": 0,
+            "safe_abort": 514,
+            "deferred": 5152,
+            "mean_proxy_cost": 0.9698485000000001
+          },
+          {
+            "population": "known",
+            "policy": "adaptive_closed_risk",
+            "parents": 6000,
+            "started": 1685,
+            "completed": 4,
+            "failed": 0,
+            "safe_abort": 1681,
+            "deferred": 4315,
+            "mean_proxy_cost": 1.0412763333333332
+          },
+          {
+            "population": "known",
+            "policy": "adaptive_closed_value",
+            "parents": 6000,
+            "started": 848,
+            "completed": 327,
+            "failed": 0,
+            "safe_abort": 521,
+            "deferred": 5152,
+            "mean_proxy_cost": 0.9709795000000001
+          },
+          {
+            "population": "known",
+            "policy": "adaptive_open_risk",
+            "parents": 6000,
+            "started": 1685,
+            "completed": 1680,
+            "failed": 5,
+            "safe_abort": 0,
+            "deferred": 4315,
+            "mean_proxy_cost": 0.7410083333333334
+          },
+          {
+            "population": "known",
+            "policy": "adaptive_start_risk",
+            "parents": 6000,
+            "started": 1685,
+            "completed": 1680,
+            "failed": 5,
+            "safe_abort": 0,
+            "deferred": 4315,
+            "mean_proxy_cost": 0.7426933333333333
+          },
+          {
+            "population": "known",
+            "policy": "adaptive_warning_risk",
+            "parents": 6000,
+            "started": 1685,
+            "completed": 1680,
+            "failed": 5,
+            "safe_abort": 0,
+            "deferred": 4315,
+            "mean_proxy_cost": 0.7932276666666667
+          },
+          {
+            "population": "known",
+            "policy": "always_defer",
+            "parents": 6000,
+            "started": 0,
+            "completed": 0,
+            "failed": 0,
+            "safe_abort": 0,
+            "deferred": 6000,
+            "mean_proxy_cost": 1.0
+          },
+          {
+            "population": "known",
+            "policy": "fresh_closed",
+            "parents": 6000,
+            "started": 6000,
+            "completed": 279,
+            "failed": 0,
+            "safe_abort": 5721,
+            "deferred": 0,
+            "mean_proxy_cost": 1.3924643333333333
+          },
+          {
+            "population": "known",
+            "policy": "reinterpret_closed",
+            "parents": 6000,
+            "started": 6000,
+            "completed": 337,
+            "failed": 0,
+            "safe_abort": 5663,
+            "deferred": 0,
+            "mean_proxy_cost": 1.1346345
+          },
+          {
+            "population": "stress",
+            "policy": "adaptive_closed_hazard",
+            "parents": 1500,
+            "started": 219,
+            "completed": 58,
+            "failed": 46,
+            "safe_abort": 115,
+            "deferred": 1281,
+            "mean_proxy_cost": 1.566648
+          },
+          {
+            "population": "stress",
+            "policy": "adaptive_closed_risk",
+            "parents": 1500,
+            "started": 249,
+            "completed": 20,
+            "failed": 0,
+            "safe_abort": 229,
+            "deferred": 1251,
+            "mean_proxy_cost": 1.0205546666666665
+          },
+          {
+            "population": "stress",
+            "policy": "adaptive_closed_value",
+            "parents": 1500,
+            "started": 219,
+            "completed": 53,
+            "failed": 49,
+            "safe_abort": 117,
+            "deferred": 1281,
+            "mean_proxy_cost": 1.6075826666666666
+          },
+          {
+            "population": "stress",
+            "policy": "adaptive_open_risk",
+            "parents": 1500,
+            "started": 249,
+            "completed": 249,
+            "failed": 0,
+            "safe_abort": 0,
+            "deferred": 1251,
+            "mean_proxy_cost": 0.8453999999999999
+          },
+          {
+            "population": "stress",
+            "policy": "adaptive_start_risk",
+            "parents": 1500,
+            "started": 249,
+            "completed": 249,
+            "failed": 0,
+            "safe_abort": 0,
+            "deferred": 1251,
+            "mean_proxy_cost": 0.846396
+          },
+          {
+            "population": "stress",
+            "policy": "adaptive_warning_risk",
+            "parents": 1500,
+            "started": 249,
+            "completed": 249,
+            "failed": 0,
+            "safe_abort": 0,
+            "deferred": 1251,
+            "mean_proxy_cost": 0.8761833333333334
+          },
+          {
+            "population": "stress",
+            "policy": "always_defer",
+            "parents": 1500,
+            "started": 0,
+            "completed": 0,
+            "failed": 0,
+            "safe_abort": 0,
+            "deferred": 1500,
+            "mean_proxy_cost": 1.0
+          },
+          {
+            "population": "stress",
+            "policy": "fresh_closed",
+            "parents": 1500,
+            "started": 1500,
+            "completed": 212,
+            "failed": 73,
+            "safe_abort": 1215,
+            "deferred": 0,
+            "mean_proxy_cost": 2.22228
+          },
+          {
+            "population": "stress",
+            "policy": "reinterpret_closed",
+            "parents": 1500,
+            "started": 1500,
+            "completed": 66,
+            "failed": 79,
+            "safe_abort": 1355,
+            "deferred": 0,
+            "mean_proxy_cost": 2.1402940000000004
+          }
+        ],
+        "all_stage_parents": 35500,
+        "source_files_matching": 8,
+        "split_overlaps": 0,
+        "label_cost_nonfinite_errors": {},
+        "certificates": [
+          {
+            "member": "workcell_r_v08/results/locked_v08/run_809/policy_certificate.json",
+            "sha256": "b8e242617b0b66a632634146a198bbf94dbeb0f643b34e07a3ee8540a623a548",
+            "seed": 809,
+            "certified": [
+              "reinterpret_closed",
+              "fresh_closed"
+            ],
+            "selected": "reinterpret_closed",
+            "per_comparison_delta": 8.333333333333333e-05,
+            "registered_comparisons": 120,
+            "parent_episodes": 2400,
+            "minimum_selected_executions": 30
+          },
+          {
+            "member": "workcell_r_v08/results/locked_v08/run_853/policy_certificate.json",
+            "sha256": "c7806358e79e28a9fa7565f251a82a722a9a6df900c7c9ad385cda088fe32057",
+            "seed": 853,
+            "certified": [
+              "reinterpret_closed",
+              "fresh_closed"
+            ],
+            "selected": "reinterpret_closed",
+            "per_comparison_delta": 8.333333333333333e-05,
+            "registered_comparisons": 120,
+            "parent_episodes": 2400,
+            "minimum_selected_executions": 30
+          },
+          {
+            "member": "workcell_r_v08/results/locked_v08/run_887/policy_certificate.json",
+            "sha256": "6701d3a12a54442c2a3f46b9040fcfdf06b3b5864e7e1a1ca544649f1f69a124",
+            "seed": 887,
+            "certified": [
+              "reinterpret_closed",
+              "fresh_closed"
+            ],
+            "selected": "reinterpret_closed",
+            "per_comparison_delta": 8.333333333333333e-05,
+            "registered_comparisons": 120,
+            "parent_episodes": 2400,
+            "minimum_selected_executions": 30
+          },
+          {
+            "member": "workcell_r_v08/results/locked_v08/run_929/policy_certificate.json",
+            "sha256": "a55673b19c21baca2c7ce691795b6d39034fcc3220f8c401a4c1aa25555c4405",
+            "seed": 929,
+            "certified": [
+              "reinterpret_closed",
+              "fresh_closed"
+            ],
+            "selected": "reinterpret_closed",
+            "per_comparison_delta": 8.333333333333333e-05,
+            "registered_comparisons": 120,
+            "parent_episodes": 2400,
+            "minimum_selected_executions": 30
+          },
+          {
+            "member": "workcell_r_v08/results/locked_v08/run_971/policy_certificate.json",
+            "sha256": "ac5a7aca9fdde57234e5f6602f842af6ee4fb55ca01d8ce5203ac709c7ad466b",
+            "seed": 971,
+            "certified": [
+              "reinterpret_closed",
+              "fresh_closed"
+            ],
+            "selected": "reinterpret_closed",
+            "per_comparison_delta": 8.333333333333333e-05,
+            "registered_comparisons": 120,
+            "parent_episodes": 2400,
+            "minimum_selected_executions": 30
+          }
+        ]
+      },
+      "sources": [
+        "evidence/library/Workcell_R_v08_Experiments_2026-11-25.zip::workcell_r_v08/results/locked_v08/",
+        "review/v08_preserved_audit.json"
+      ],
+      "limitations": [
+        "Single modeled backup, 2.5 m/s motion support; risk-only gate differs from later completion/cost gate.",
+        "9 policy rows share each parent; post-query risk is used only after that query.",
+        "Synthetic points/translation pose graph, not image SLAM or hardware."
+      ],
+      "source_identity": "b2ee05e0786b35b33d5e8f1ae2caf0df6dc9f07395111a209ec088b93ddebafb"
+    },
+    {
+      "study_id": "v09-locked",
+      "version": "v0.9",
+      "stage": "test",
+      "independent_parent_count": 3000,
+      "known_parent_count": 2400,
+      "out_of_bounds_parent_count": 600,
+      "policy_or_comparison_rows": 36000,
+      "gate_or_status": "NO_JOINT_RISK_COMPLETION_COST_ACCEPTANCE",
+      "evidence_level": "final_test_csv_recount_with_historical_registration_report",
+      "findings": {
+        "metrics": [
+          {
+            "population": "known",
+            "policy": "always_defer",
+            "rows": 2400,
+            "independent_parents": 2400,
+            "started": 0,
+            "completed": 0,
+            "failed": 0,
+            "safe_abort": 0,
+            "deferred": 2400,
+            "mean_proxy_cost": 1.0
+          },
+          {
+            "population": "known",
+            "policy": "joint_adaptive",
+            "rows": 2400,
+            "independent_parents": 2400,
+            "started": 2400,
+            "completed": 108,
+            "failed": 0,
+            "safe_abort": 2292,
+            "deferred": 0,
+            "mean_proxy_cost": 1.1452258333333334
+          },
+          {
+            "population": "known",
+            "policy": "joint_fixed",
+            "rows": 2400,
+            "independent_parents": 2400,
+            "started": 2400,
+            "completed": 75,
+            "failed": 0,
+            "safe_abort": 2325,
+            "deferred": 0,
+            "mean_proxy_cost": 1.1539491666666668
+          },
+          {
+            "population": "known",
+            "policy": "joint_independent_map",
+            "rows": 2400,
+            "independent_parents": 2400,
+            "started": 2400,
+            "completed": 108,
+            "failed": 0,
+            "safe_abort": 2292,
+            "deferred": 0,
+            "mean_proxy_cost": 1.1452233333333333
+          },
+          {
+            "population": "known",
+            "policy": "learned_gp",
+            "rows": 2400,
+            "independent_parents": 2400,
+            "started": 150,
+            "completed": 45,
+            "failed": 0,
+            "safe_abort": 105,
+            "deferred": 2250,
+            "mean_proxy_cost": 0.9997791666666666
+          },
+          {
+            "population": "known",
+            "policy": "learned_hgb",
+            "rows": 2400,
+            "independent_parents": 2400,
+            "started": 231,
+            "completed": 105,
+            "failed": 0,
+            "safe_abort": 126,
+            "deferred": 2169,
+            "mean_proxy_cost": 0.9892737500000001
+          },
+          {
+            "population": "known",
+            "policy": "robust_wait_retry",
+            "rows": 2400,
+            "independent_parents": 2400,
+            "started": 187,
+            "completed": 1,
+            "failed": 0,
+            "safe_abort": 186,
+            "deferred": 2213,
+            "mean_proxy_cost": 1.2214891666666667
+          },
+          {
+            "population": "known",
+            "policy": "timed_speed",
+            "rows": 2400,
+            "independent_parents": 2400,
+            "started": 2400,
+            "completed": 75,
+            "failed": 0,
+            "safe_abort": 2325,
+            "deferred": 0,
+            "mean_proxy_cost": 1.100115
+          },
+          {
+            "population": "known",
+            "policy": "wait_distance",
+            "rows": 2400,
+            "independent_parents": 2400,
+            "started": 2380,
+            "completed": 108,
+            "failed": 0,
+            "safe_abort": 2272,
+            "deferred": 20,
+            "mean_proxy_cost": 1.15279
+          },
+          {
+            "population": "known",
+            "policy": "wait_forecast",
+            "rows": 2400,
+            "independent_parents": 2400,
+            "started": 776,
+            "completed": 159,
+            "failed": 0,
+            "safe_abort": 617,
+            "deferred": 1624,
+            "mean_proxy_cost": 1.1781783333333333
+          },
+          {
+            "population": "known",
+            "policy": "wait_retry",
+            "rows": 2400,
+            "independent_parents": 2400,
+            "started": 836,
+            "completed": 179,
+            "failed": 0,
+            "safe_abort": 657,
+            "deferred": 1564,
+            "mean_proxy_cost": 1.1797445833333333
+          },
+          {
+            "population": "known",
+            "policy": "wait_slow",
+            "rows": 2400,
+            "independent_parents": 2400,
+            "started": 836,
+            "completed": 146,
+            "failed": 0,
+            "safe_abort": 690,
+            "deferred": 1564,
+            "mean_proxy_cost": 1.1820266666666668
+          },
+          {
+            "population": "stress",
+            "policy": "always_defer",
+            "rows": 600,
+            "independent_parents": 600,
+            "started": 0,
+            "completed": 0,
+            "failed": 0,
+            "safe_abort": 0,
+            "deferred": 600,
+            "mean_proxy_cost": 1.0
+          },
+          {
+            "population": "stress",
+            "policy": "joint_adaptive",
+            "rows": 600,
+            "independent_parents": 600,
+            "started": 600,
+            "completed": 32,
+            "failed": 35,
+            "safe_abort": 533,
+            "deferred": 0,
+            "mean_proxy_cost": 2.2393566666666667
+          },
+          {
+            "population": "stress",
+            "policy": "joint_fixed",
+            "rows": 600,
+            "independent_parents": 600,
+            "started": 600,
+            "completed": 19,
+            "failed": 26,
+            "safe_abort": 555,
+            "deferred": 0,
+            "mean_proxy_cost": 1.9713316666666667
+          },
+          {
+            "population": "stress",
+            "policy": "joint_independent_map",
+            "rows": 600,
+            "independent_parents": 600,
+            "started": 600,
+            "completed": 29,
+            "failed": 35,
+            "safe_abort": 536,
+            "deferred": 0,
+            "mean_proxy_cost": 2.2428150000000002
+          },
+          {
+            "population": "stress",
+            "policy": "learned_gp",
+            "rows": 600,
+            "independent_parents": 600,
+            "started": 29,
+            "completed": 8,
+            "failed": 6,
+            "safe_abort": 15,
+            "deferred": 571,
+            "mean_proxy_cost": 1.1883866666666667
+          },
+          {
+            "population": "stress",
+            "policy": "learned_hgb",
+            "rows": 600,
+            "independent_parents": 600,
+            "started": 69,
+            "completed": 27,
+            "failed": 16,
+            "safe_abort": 26,
+            "deferred": 531,
+            "mean_proxy_cost": 1.4955733333333334
+          },
+          {
+            "population": "stress",
+            "policy": "robust_wait_retry",
+            "rows": 600,
+            "independent_parents": 600,
+            "started": 236,
+            "completed": 29,
+            "failed": 1,
+            "safe_abort": 206,
+            "deferred": 364,
+            "mean_proxy_cost": 1.248865
+          },
+          {
+            "population": "stress",
+            "policy": "timed_speed",
+            "rows": 600,
+            "independent_parents": 600,
+            "started": 600,
+            "completed": 16,
+            "failed": 24,
+            "safe_abort": 560,
+            "deferred": 0,
+            "mean_proxy_cost": 1.8607866666666666
+          },
+          {
+            "population": "stress",
+            "policy": "wait_distance",
+            "rows": 600,
+            "independent_parents": 600,
+            "started": 600,
+            "completed": 32,
+            "failed": 34,
+            "safe_abort": 534,
+            "deferred": 0,
+            "mean_proxy_cost": 2.2100866666666663
+          },
+          {
+            "population": "stress",
+            "policy": "wait_forecast",
+            "rows": 600,
+            "independent_parents": 600,
+            "started": 384,
+            "completed": 144,
+            "failed": 37,
+            "safe_abort": 203,
+            "deferred": 216,
+            "mean_proxy_cost": 2.2107416666666664
+          },
+          {
+            "population": "stress",
+            "policy": "wait_retry",
+            "rows": 600,
+            "independent_parents": 600,
+            "started": 415,
+            "completed": 160,
+            "failed": 37,
+            "safe_abort": 218,
+            "deferred": 185,
+            "mean_proxy_cost": 2.1982666666666666
+          },
+          {
+            "population": "stress",
+            "policy": "wait_slow",
+            "rows": 600,
+            "independent_parents": 600,
+            "started": 415,
+            "completed": 140,
+            "failed": 37,
+            "safe_abort": 238,
+            "deferred": 185,
+            "mean_proxy_cost": 2.2189183333333333
+          }
+        ],
+        "label_cost_errors": {},
+        "paired": [
+          {
+            "population": "known",
+            "reference": "joint_fixed",
+            "candidate": "joint_adaptive",
+            "gained_completions": 33,
+            "lost_completions": 0,
+            "resolved_failures": 0,
+            "new_failures": 0
+          },
+          {
+            "population": "known",
+            "reference": "joint_adaptive",
+            "candidate": "wait_forecast",
+            "gained_completions": 57,
+            "lost_completions": 6,
+            "resolved_failures": 0,
+            "new_failures": 0
+          },
+          {
+            "population": "known",
+            "reference": "wait_slow",
+            "candidate": "wait_retry",
+            "gained_completions": 33,
+            "lost_completions": 0,
+            "resolved_failures": 0,
+            "new_failures": 0
+          },
+          {
+            "population": "known",
+            "reference": "learned_gp",
+            "candidate": "learned_hgb",
+            "gained_completions": 69,
+            "lost_completions": 9,
+            "resolved_failures": 0,
+            "new_failures": 0
+          },
+          {
+            "population": "known",
+            "reference": "wait_retry",
+            "candidate": "learned_hgb",
+            "gained_completions": 1,
+            "lost_completions": 75,
+            "resolved_failures": 0,
+            "new_failures": 0
+          },
+          {
+            "population": "known",
+            "reference": "wait_retry",
+            "candidate": "robust_wait_retry",
+            "gained_completions": 0,
+            "lost_completions": 178,
+            "resolved_failures": 0,
+            "new_failures": 0
+          },
+          {
+            "population": "stress",
+            "reference": "joint_fixed",
+            "candidate": "joint_adaptive",
+            "gained_completions": 13,
+            "lost_completions": 0,
+            "resolved_failures": 0,
+            "new_failures": 9
+          },
+          {
+            "population": "stress",
+            "reference": "joint_adaptive",
+            "candidate": "wait_forecast",
+            "gained_completions": 114,
+            "lost_completions": 2,
+            "resolved_failures": 8,
+            "new_failures": 10
+          },
+          {
+            "population": "stress",
+            "reference": "wait_slow",
+            "candidate": "wait_retry",
+            "gained_completions": 20,
+            "lost_completions": 0,
+            "resolved_failures": 0,
+            "new_failures": 0
+          },
+          {
+            "population": "stress",
+            "reference": "learned_gp",
+            "candidate": "learned_hgb",
+            "gained_completions": 22,
+            "lost_completions": 3,
+            "resolved_failures": 2,
+            "new_failures": 12
+          },
+          {
+            "population": "stress",
+            "reference": "wait_retry",
+            "candidate": "learned_hgb",
+            "gained_completions": 0,
+            "lost_completions": 133,
+            "resolved_failures": 21,
+            "new_failures": 0
+          },
+          {
+            "population": "stress",
+            "reference": "wait_retry",
+            "candidate": "robust_wait_retry",
+            "gained_completions": 3,
+            "lost_completions": 134,
+            "resolved_failures": 36,
+            "new_failures": 0
+          }
+        ]
+      },
+      "sources": [
+        "evidence/library/Workcell_R_v11_Code_Results.zip::workcell_r_v09/results/locked_v09/test_outcomes.csv",
+        "review/historical_supplement.json"
+      ],
+      "limitations": [
+        "This later archive embeds final v09 test rows only; complete original v09 splits/pins are not audited here.",
+        "Modeled clock, operational motion support and one fast backup differ from global G2.",
+        "Learned lower cost can coincide with fewer completed tasks."
+      ],
+      "source_identity": "731af2b490f8643faf6987721a6e7bd8f9567fbd101d891e844ed027a3d885ae"
+    },
+    {
+      "study_id": "v10-locked",
+      "version": "v0.10",
+      "stage": "test",
+      "independent_parent_count": 2400,
+      "known_parent_count": 1800,
+      "out_of_bounds_parent_count": 600,
+      "policy_or_comparison_rows": 28800,
+      "gate_or_status": "NO_JOINT_RISK_SERVICE_COST_ACCEPTANCE",
+      "evidence_level": "original_csv_npz_source_pin_recount",
+      "findings": {
+        "metrics": [
+          {
+            "population": "known",
+            "policy": "always_defer",
+            "rows": 1800,
+            "independent_parents": 1800,
+            "started": 0,
+            "completed": 0,
+            "failed": 0,
+            "safe_abort": 0,
+            "deferred": 1800,
+            "mean_proxy_cost": 1.0
+          },
+          {
+            "population": "known",
+            "policy": "learned_gp",
+            "rows": 1800,
+            "independent_parents": 1800,
+            "started": 797,
+            "completed": 112,
+            "failed": 0,
+            "safe_abort": 685,
+            "deferred": 1003,
+            "mean_proxy_cost": 1.0912994444444444
+          },
+          {
+            "population": "known",
+            "policy": "learned_hgb",
+            "rows": 1800,
+            "independent_parents": 1800,
+            "started": 558,
+            "completed": 117,
+            "failed": 0,
+            "safe_abort": 441,
+            "deferred": 1242,
+            "mean_proxy_cost": 1.031175
+          },
+          {
+            "population": "known",
+            "policy": "legacy_joint_adaptive",
+            "rows": 1800,
+            "independent_parents": 1800,
+            "started": 1800,
+            "completed": 87,
+            "failed": 0,
+            "safe_abort": 1713,
+            "deferred": 0,
+            "mean_proxy_cost": 1.143655
+          },
+          {
+            "population": "known",
+            "policy": "legacy_joint_fixed",
+            "rows": 1800,
+            "independent_parents": 1800,
+            "started": 1800,
+            "completed": 52,
+            "failed": 0,
+            "safe_abort": 1748,
+            "deferred": 0,
+            "mean_proxy_cost": 1.1576044444444444
+          },
+          {
+            "population": "known",
+            "policy": "legacy_robust_wait_retry",
+            "rows": 1800,
+            "independent_parents": 1800,
+            "started": 153,
+            "completed": 1,
+            "failed": 0,
+            "safe_abort": 152,
+            "deferred": 1647,
+            "mean_proxy_cost": 1.2216833333333335
+          },
+          {
+            "population": "known",
+            "policy": "legacy_speed_fixed",
+            "rows": 1800,
+            "independent_parents": 1800,
+            "started": 1800,
+            "completed": 52,
+            "failed": 0,
+            "safe_abort": 1748,
+            "deferred": 0,
+            "mean_proxy_cost": 1.1030455555555556
+          },
+          {
+            "population": "known",
+            "policy": "legacy_wait_retry",
+            "rows": 1800,
+            "independent_parents": 1800,
+            "started": 648,
+            "completed": 141,
+            "failed": 0,
+            "safe_abort": 507,
+            "deferred": 1152,
+            "mean_proxy_cost": 1.1761622222222223
+          },
+          {
+            "population": "known",
+            "policy": "schedule_catalog",
+            "rows": 1800,
+            "independent_parents": 1800,
+            "started": 1800,
+            "completed": 0,
+            "failed": 0,
+            "safe_abort": 1800,
+            "deferred": 0,
+            "mean_proxy_cost": 1.2675761111111112
+          },
+          {
+            "population": "known",
+            "policy": "schedule_retry",
+            "rows": 1800,
+            "independent_parents": 1800,
+            "started": 1800,
+            "completed": 101,
+            "failed": 0,
+            "safe_abort": 1699,
+            "deferred": 0,
+            "mean_proxy_cost": 1.2296644444444444
+          },
+          {
+            "population": "known",
+            "policy": "schedule_wide",
+            "rows": 1800,
+            "independent_parents": 1800,
+            "started": 1800,
+            "completed": 0,
+            "failed": 0,
+            "safe_abort": 1800,
+            "deferred": 0,
+            "mean_proxy_cost": 1.263725
+          },
+          {
+            "population": "known",
+            "policy": "speed_adaptive",
+            "rows": 1800,
+            "independent_parents": 1800,
+            "started": 1800,
+            "completed": 87,
+            "failed": 0,
+            "safe_abort": 1713,
+            "deferred": 0,
+            "mean_proxy_cost": 1.08508
+          },
+          {
+            "population": "stress",
+            "policy": "always_defer",
+            "rows": 600,
+            "independent_parents": 600,
+            "started": 0,
+            "completed": 0,
+            "failed": 0,
+            "safe_abort": 0,
+            "deferred": 600,
+            "mean_proxy_cost": 1.0
+          },
+          {
+            "population": "stress",
+            "policy": "learned_gp",
+            "rows": 600,
+            "independent_parents": 600,
+            "started": 411,
+            "completed": 164,
+            "failed": 35,
+            "safe_abort": 212,
+            "deferred": 189,
+            "mean_proxy_cost": 2.0739183333333333
+          },
+          {
+            "population": "stress",
+            "policy": "learned_hgb",
+            "rows": 600,
+            "independent_parents": 600,
+            "started": 324,
+            "completed": 143,
+            "failed": 31,
+            "safe_abort": 150,
+            "deferred": 276,
+            "mean_proxy_cost": 1.9358583333333335
+          },
+          {
+            "population": "stress",
+            "policy": "legacy_joint_adaptive",
+            "rows": 600,
+            "independent_parents": 600,
+            "started": 600,
+            "completed": 23,
+            "failed": 43,
+            "safe_abort": 534,
+            "deferred": 0,
+            "mean_proxy_cost": 2.504325
+          },
+          {
+            "population": "stress",
+            "policy": "legacy_joint_fixed",
+            "rows": 600,
+            "independent_parents": 600,
+            "started": 600,
+            "completed": 11,
+            "failed": 30,
+            "safe_abort": 559,
+            "deferred": 0,
+            "mean_proxy_cost": 2.108258333333333
+          },
+          {
+            "population": "stress",
+            "policy": "legacy_robust_wait_retry",
+            "rows": 600,
+            "independent_parents": 600,
+            "started": 249,
+            "completed": 45,
+            "failed": 3,
+            "safe_abort": 201,
+            "deferred": 351,
+            "mean_proxy_cost": 1.2894316666666668
+          },
+          {
+            "population": "stress",
+            "policy": "legacy_speed_fixed",
+            "rows": 600,
+            "independent_parents": 600,
+            "started": 600,
+            "completed": 8,
+            "failed": 28,
+            "safe_abort": 564,
+            "deferred": 0,
+            "mean_proxy_cost": 1.9991533333333333
+          },
+          {
+            "population": "stress",
+            "policy": "legacy_wait_retry",
+            "rows": 600,
+            "independent_parents": 600,
+            "started": 424,
+            "completed": 180,
+            "failed": 43,
+            "safe_abort": 201,
+            "deferred": 176,
+            "mean_proxy_cost": 2.3596516666666667
+          },
+          {
+            "population": "stress",
+            "policy": "schedule_catalog",
+            "rows": 600,
+            "independent_parents": 600,
+            "started": 600,
+            "completed": 83,
+            "failed": 0,
+            "safe_abort": 517,
+            "deferred": 0,
+            "mean_proxy_cost": 1.1621966666666665
+          },
+          {
+            "population": "stress",
+            "policy": "schedule_retry",
+            "rows": 600,
+            "independent_parents": 600,
+            "started": 600,
+            "completed": 193,
+            "failed": 41,
+            "safe_abort": 366,
+            "deferred": 0,
+            "mean_proxy_cost": 2.2818016666666665
+          },
+          {
+            "population": "stress",
+            "policy": "schedule_wide",
+            "rows": 600,
+            "independent_parents": 600,
+            "started": 600,
+            "completed": 5,
+            "failed": 0,
+            "safe_abort": 595,
+            "deferred": 0,
+            "mean_proxy_cost": 1.2529649999999999
+          },
+          {
+            "population": "stress",
+            "policy": "speed_adaptive",
+            "rows": 600,
+            "independent_parents": 600,
+            "started": 600,
+            "completed": 16,
+            "failed": 41,
+            "safe_abort": 543,
+            "deferred": 0,
+            "mean_proxy_cost": 2.396946666666667
+          }
+        ],
+        "all_stage_parents": 11040,
+        "split_overlaps": 0,
+        "source_matching": 32,
+        "source_count": 32,
+        "label_cost_errors": {},
+        "paired": [
+          {
+            "population": "known",
+            "reference": "legacy_speed_fixed",
+            "candidate": "speed_adaptive",
+            "gained_completions": 35,
+            "lost_completions": 0,
+            "resolved_failures": 0,
+            "new_failures": 0
+          },
+          {
+            "population": "known",
+            "reference": "legacy_joint_fixed",
+            "candidate": "legacy_joint_adaptive",
+            "gained_completions": 35,
+            "lost_completions": 0,
+            "resolved_failures": 0,
+            "new_failures": 0
+          },
+          {
+            "population": "known",
+            "reference": "legacy_joint_adaptive",
+            "candidate": "speed_adaptive",
+            "gained_completions": 0,
+            "lost_completions": 0,
+            "resolved_failures": 0,
+            "new_failures": 0
+          },
+          {
+            "population": "known",
+            "reference": "legacy_wait_retry",
+            "candidate": "schedule_retry",
+            "gained_completions": 5,
+            "lost_completions": 45,
+            "resolved_failures": 0,
+            "new_failures": 0
+          },
+          {
+            "population": "known",
+            "reference": "legacy_robust_wait_retry",
+            "candidate": "schedule_catalog",
+            "gained_completions": 0,
+            "lost_completions": 1,
+            "resolved_failures": 0,
+            "new_failures": 0
+          },
+          {
+            "population": "known",
+            "reference": "legacy_wait_retry",
+            "candidate": "learned_hgb",
+            "gained_completions": 3,
+            "lost_completions": 27,
+            "resolved_failures": 0,
+            "new_failures": 0
+          },
+          {
+            "population": "known",
+            "reference": "learned_gp",
+            "candidate": "learned_hgb",
+            "gained_completions": 19,
+            "lost_completions": 14,
+            "resolved_failures": 0,
+            "new_failures": 0
+          },
+          {
+            "population": "stress",
+            "reference": "legacy_speed_fixed",
+            "candidate": "speed_adaptive",
+            "gained_completions": 8,
+            "lost_completions": 0,
+            "resolved_failures": 0,
+            "new_failures": 13
+          },
+          {
+            "population": "stress",
+            "reference": "legacy_joint_fixed",
+            "candidate": "legacy_joint_adaptive",
+            "gained_completions": 12,
+            "lost_completions": 0,
+            "resolved_failures": 0,
+            "new_failures": 13
+          },
+          {
+            "population": "stress",
+            "reference": "legacy_joint_adaptive",
+            "candidate": "speed_adaptive",
+            "gained_completions": 0,
+            "lost_completions": 7,
+            "resolved_failures": 2,
+            "new_failures": 0
+          },
+          {
+            "population": "stress",
+            "reference": "legacy_wait_retry",
+            "candidate": "schedule_retry",
+            "gained_completions": 43,
+            "lost_completions": 30,
+            "resolved_failures": 11,
+            "new_failures": 9
+          },
+          {
+            "population": "stress",
+            "reference": "legacy_robust_wait_retry",
+            "candidate": "schedule_catalog",
+            "gained_completions": 45,
+            "lost_completions": 7,
+            "resolved_failures": 3,
+            "new_failures": 0
+          },
+          {
+            "population": "stress",
+            "reference": "legacy_wait_retry",
+            "candidate": "learned_hgb",
+            "gained_completions": 3,
+            "lost_completions": 40,
+            "resolved_failures": 13,
+            "new_failures": 1
+          },
+          {
+            "population": "stress",
+            "reference": "learned_gp",
+            "candidate": "learned_hgb",
+            "gained_completions": 16,
+            "lost_completions": 37,
+            "resolved_failures": 8,
+            "new_failures": 4
+          }
+        ]
+      },
+      "sources": [
+        "evidence/library/Workcell_R_v10_Code_Results.zip::workcell_r_v10/results/locked_v10/test_outcomes.csv",
+        "review/preserved_rows_audit.json",
+        "review/historical_supplement.json"
+      ],
+      "limitations": [
+        "Fixed modeled planning/selector clock; measured latency does not alter scored dispatch.",
+        "Known and OOD populations remain separate. Policies within a parent are paired.",
+        "Expanded robust catalog gains occurred in OOD and did not establish known productivity."
+      ],
+      "source_identity": "31c1a949148a1c5521f03e947ba2b59785e51252abef4be5a7606915579bf048"
+    },
+    {
+      "study_id": "v11-locked",
+      "version": "v0.11",
+      "stage": "test",
+      "independent_parent_count": 1800,
+      "known_parent_count": 1200,
+      "out_of_bounds_parent_count": 600,
+      "policy_or_comparison_rows": 30600,
+      "gate_or_status": "NO_JOINT_RISK_SERVICE_COST_ACCEPTANCE",
+      "evidence_level": "original_csv_npz_source_pin_recount",
+      "findings": {
+        "metrics": [
+          {
+            "population": "known",
+            "policy": "absolute_gp",
+            "rows": 1200,
+            "independent_parents": 1200,
+            "started": 617,
+            "completed": 100,
+            "failed": 0,
+            "safe_abort": 517,
+            "deferred": 583,
+            "mean_proxy_cost": 1.0879233333333334
+          },
+          {
+            "population": "known",
+            "policy": "absolute_hgb",
+            "rows": 1200,
+            "independent_parents": 1200,
+            "started": 369,
+            "completed": 91,
+            "failed": 0,
+            "safe_abort": 278,
+            "deferred": 831,
+            "mean_proxy_cost": 1.0198416666666665
+          },
+          {
+            "population": "known",
+            "policy": "always_defer",
+            "rows": 1200,
+            "independent_parents": 1200,
+            "started": 0,
+            "completed": 0,
+            "failed": 0,
+            "safe_abort": 0,
+            "deferred": 1200,
+            "mean_proxy_cost": 1.0
+          },
+          {
+            "population": "known",
+            "policy": "conditional_retry",
+            "rows": 1200,
+            "independent_parents": 1200,
+            "started": 1149,
+            "completed": 116,
+            "failed": 0,
+            "safe_abort": 1033,
+            "deferred": 51,
+            "mean_proxy_cost": 1.2280125
+          },
+          {
+            "population": "known",
+            "policy": "departure_windows",
+            "rows": 1200,
+            "independent_parents": 1200,
+            "started": 1081,
+            "completed": 79,
+            "failed": 0,
+            "safe_abort": 1002,
+            "deferred": 119,
+            "mean_proxy_cost": 1.2341475000000002
+          },
+          {
+            "population": "known",
+            "policy": "integrated",
+            "rows": 1200,
+            "independent_parents": 1200,
+            "started": 1194,
+            "completed": 140,
+            "failed": 0,
+            "safe_abort": 1054,
+            "deferred": 6,
+            "mean_proxy_cost": 1.23143
+          },
+          {
+            "population": "known",
+            "policy": "legacy_wait_retry",
+            "rows": 1200,
+            "independent_parents": 1200,
+            "started": 448,
+            "completed": 87,
+            "failed": 0,
+            "safe_abort": 361,
+            "deferred": 752,
+            "mean_proxy_cost": 1.182685
+          },
+          {
+            "population": "known",
+            "policy": "monitor_only",
+            "rows": 1200,
+            "independent_parents": 1200,
+            "started": 1200,
+            "completed": 73,
+            "failed": 0,
+            "safe_abort": 1127,
+            "deferred": 0,
+            "mean_proxy_cost": 1.2506833333333334
+          },
+          {
+            "population": "known",
+            "policy": "phase_profiles",
+            "rows": 1200,
+            "independent_parents": 1200,
+            "started": 1194,
+            "completed": 140,
+            "failed": 0,
+            "safe_abort": 1054,
+            "deferred": 6,
+            "mean_proxy_cost": 1.2314258333333334
+          },
+          {
+            "population": "known",
+            "policy": "retained_plan",
+            "rows": 1200,
+            "independent_parents": 1200,
+            "started": 1149,
+            "completed": 118,
+            "failed": 0,
+            "safe_abort": 1031,
+            "deferred": 51,
+            "mean_proxy_cost": 1.2270941666666668
+          },
+          {
+            "population": "known",
+            "policy": "robust_integrated",
+            "rows": 1200,
+            "independent_parents": 1200,
+            "started": 1200,
+            "completed": 5,
+            "failed": 0,
+            "safe_abort": 1195,
+            "deferred": 0,
+            "mean_proxy_cost": 1.333475
+          },
+          {
+            "population": "known",
+            "policy": "selected_consistent",
+            "rows": 1200,
+            "independent_parents": 1200,
+            "started": 522,
+            "completed": 90,
+            "failed": 0,
+            "safe_abort": 432,
+            "deferred": 678,
+            "mean_proxy_cost": 1.0719174999999999
+          },
+          {
+            "population": "known",
+            "policy": "selected_hybrid",
+            "rows": 1200,
+            "independent_parents": 1200,
+            "started": 430,
+            "completed": 86,
+            "failed": 0,
+            "safe_abort": 344,
+            "deferred": 770,
+            "mean_proxy_cost": 1.0748716666666667
+          },
+          {
+            "population": "known",
+            "policy": "selected_paired",
+            "rows": 1200,
+            "independent_parents": 1200,
+            "started": 537,
+            "completed": 94,
+            "failed": 0,
+            "safe_abort": 443,
+            "deferred": 663,
+            "mean_proxy_cost": 1.0627
+          },
+          {
+            "population": "known",
+            "policy": "speed_adaptive",
+            "rows": 1200,
+            "independent_parents": 1200,
+            "started": 1200,
+            "completed": 52,
+            "failed": 0,
+            "safe_abort": 1148,
+            "deferred": 0,
+            "mean_proxy_cost": 1.0896533333333334
+          },
+          {
+            "population": "known",
+            "policy": "v10_schedule",
+            "rows": 1200,
+            "independent_parents": 1200,
+            "started": 1200,
+            "completed": 61,
+            "failed": 0,
+            "safe_abort": 1139,
+            "deferred": 0,
+            "mean_proxy_cost": 1.2327958333333333
+          },
+          {
+            "population": "known",
+            "policy": "wide_integrated",
+            "rows": 1200,
+            "independent_parents": 1200,
+            "started": 1200,
+            "completed": 0,
+            "failed": 0,
+            "safe_abort": 1200,
+            "deferred": 0,
+            "mean_proxy_cost": 1.330385
+          },
+          {
+            "population": "stress",
+            "policy": "absolute_gp",
+            "rows": 600,
+            "independent_parents": 600,
+            "started": 460,
+            "completed": 154,
+            "failed": 35,
+            "safe_abort": 271,
+            "deferred": 140,
+            "mean_proxy_cost": 2.0870283333333335
+          },
+          {
+            "population": "stress",
+            "policy": "absolute_hgb",
+            "rows": 600,
+            "independent_parents": 600,
+            "started": 352,
+            "completed": 119,
+            "failed": 30,
+            "safe_abort": 203,
+            "deferred": 248,
+            "mean_proxy_cost": 1.9192283333333333
+          },
+          {
+            "population": "stress",
+            "policy": "always_defer",
+            "rows": 600,
+            "independent_parents": 600,
+            "started": 0,
+            "completed": 0,
+            "failed": 0,
+            "safe_abort": 0,
+            "deferred": 600,
+            "mean_proxy_cost": 1.0
+          },
+          {
+            "population": "stress",
+            "policy": "conditional_retry",
+            "rows": 600,
+            "independent_parents": 600,
+            "started": 582,
+            "completed": 168,
+            "failed": 36,
+            "safe_abort": 378,
+            "deferred": 18,
+            "mean_proxy_cost": 2.172911666666667
+          },
+          {
+            "population": "stress",
+            "policy": "departure_windows",
+            "rows": 600,
+            "independent_parents": 600,
+            "started": 578,
+            "completed": 109,
+            "failed": 36,
+            "safe_abort": 433,
+            "deferred": 22,
+            "mean_proxy_cost": 2.245026666666667
+          },
+          {
+            "population": "stress",
+            "policy": "integrated",
+            "rows": 600,
+            "independent_parents": 600,
+            "started": 596,
+            "completed": 185,
+            "failed": 35,
+            "safe_abort": 376,
+            "deferred": 4,
+            "mean_proxy_cost": 2.1253333333333333
+          },
+          {
+            "population": "stress",
+            "policy": "legacy_wait_retry",
+            "rows": 600,
+            "independent_parents": 600,
+            "started": 419,
+            "completed": 152,
+            "failed": 43,
+            "safe_abort": 224,
+            "deferred": 181,
+            "mean_proxy_cost": 2.4002566666666665
+          },
+          {
+            "population": "stress",
+            "policy": "monitor_only",
+            "rows": 600,
+            "independent_parents": 600,
+            "started": 600,
+            "completed": 92,
+            "failed": 37,
+            "safe_abort": 471,
+            "deferred": 0,
+            "mean_proxy_cost": 2.3027650000000004
+          },
+          {
+            "population": "stress",
+            "policy": "phase_profiles",
+            "rows": 600,
+            "independent_parents": 600,
+            "started": 596,
+            "completed": 185,
+            "failed": 35,
+            "safe_abort": 376,
+            "deferred": 4,
+            "mean_proxy_cost": 2.1252616666666664
+          },
+          {
+            "population": "stress",
+            "policy": "retained_plan",
+            "rows": 600,
+            "independent_parents": 600,
+            "started": 582,
+            "completed": 168,
+            "failed": 36,
+            "safe_abort": 378,
+            "deferred": 18,
+            "mean_proxy_cost": 2.174916666666667
+          },
+          {
+            "population": "stress",
+            "policy": "robust_integrated",
+            "rows": 600,
+            "independent_parents": 600,
+            "started": 599,
+            "completed": 99,
+            "failed": 2,
+            "safe_abort": 498,
+            "deferred": 1,
+            "mean_proxy_cost": 1.2402366666666667
+          },
+          {
+            "population": "stress",
+            "policy": "selected_consistent",
+            "rows": 600,
+            "independent_parents": 600,
+            "started": 401,
+            "completed": 114,
+            "failed": 37,
+            "safe_abort": 250,
+            "deferred": 199,
+            "mean_proxy_cost": 2.172058333333333
+          },
+          {
+            "population": "stress",
+            "policy": "selected_hybrid",
+            "rows": 600,
+            "independent_parents": 600,
+            "started": 347,
+            "completed": 127,
+            "failed": 38,
+            "safe_abort": 182,
+            "deferred": 253,
+            "mean_proxy_cost": 2.190675
+          },
+          {
+            "population": "stress",
+            "policy": "selected_paired",
+            "rows": 600,
+            "independent_parents": 600,
+            "started": 388,
+            "completed": 134,
+            "failed": 35,
+            "safe_abort": 219,
+            "deferred": 212,
+            "mean_proxy_cost": 2.085
+          },
+          {
+            "population": "stress",
+            "policy": "speed_adaptive",
+            "rows": 600,
+            "independent_parents": 600,
+            "started": 600,
+            "completed": 16,
+            "failed": 45,
+            "safe_abort": 539,
+            "deferred": 0,
+            "mean_proxy_cost": 2.5221666666666667
+          },
+          {
+            "population": "stress",
+            "policy": "v10_schedule",
+            "rows": 600,
+            "independent_parents": 600,
+            "started": 600,
+            "completed": 175,
+            "failed": 39,
+            "safe_abort": 386,
+            "deferred": 0,
+            "mean_proxy_cost": 2.245355
+          },
+          {
+            "population": "stress",
+            "policy": "wide_integrated",
+            "rows": 600,
+            "independent_parents": 600,
+            "started": 599,
+            "completed": 16,
+            "failed": 0,
+            "safe_abort": 583,
+            "deferred": 1,
+            "mean_proxy_cost": 1.2892933333333334
+          }
+        ],
+        "all_stage_parents": 7920,
+        "split_overlaps": 0,
+        "source_matching": 55,
+        "source_count": 55,
+        "label_cost_errors": {},
+        "paired": [
+          {
+            "population": "known",
+            "reference": "legacy_wait_retry",
+            "candidate": "integrated",
+            "gained_completions": 62,
+            "lost_completions": 9,
+            "resolved_failures": 0,
+            "new_failures": 0
+          },
+          {
+            "population": "known",
+            "reference": "v10_schedule",
+            "candidate": "integrated",
+            "gained_completions": 81,
+            "lost_completions": 2,
+            "resolved_failures": 0,
+            "new_failures": 0
+          },
+          {
+            "population": "known",
+            "reference": "departure_windows",
+            "candidate": "retained_plan",
+            "gained_completions": 44,
+            "lost_completions": 5,
+            "resolved_failures": 0,
+            "new_failures": 0
+          },
+          {
+            "population": "known",
+            "reference": "conditional_retry",
+            "candidate": "phase_profiles",
+            "gained_completions": 43,
+            "lost_completions": 19,
+            "resolved_failures": 0,
+            "new_failures": 0
+          },
+          {
+            "population": "known",
+            "reference": "legacy_wait_retry",
+            "candidate": "selected_paired",
+            "gained_completions": 27,
+            "lost_completions": 20,
+            "resolved_failures": 0,
+            "new_failures": 0
+          },
+          {
+            "population": "known",
+            "reference": "integrated",
+            "candidate": "robust_integrated",
+            "gained_completions": 1,
+            "lost_completions": 136,
+            "resolved_failures": 0,
+            "new_failures": 0
+          },
+          {
+            "population": "known",
+            "reference": "robust_integrated",
+            "candidate": "wide_integrated",
+            "gained_completions": 0,
+            "lost_completions": 5,
+            "resolved_failures": 0,
+            "new_failures": 0
+          },
+          {
+            "population": "stress",
+            "reference": "legacy_wait_retry",
+            "candidate": "integrated",
+            "gained_completions": 52,
+            "lost_completions": 19,
+            "resolved_failures": 13,
+            "new_failures": 5
+          },
+          {
+            "population": "stress",
+            "reference": "v10_schedule",
+            "candidate": "integrated",
+            "gained_completions": 34,
+            "lost_completions": 24,
+            "resolved_failures": 7,
+            "new_failures": 3
+          },
+          {
+            "population": "stress",
+            "reference": "departure_windows",
+            "candidate": "retained_plan",
+            "gained_completions": 62,
+            "lost_completions": 3,
+            "resolved_failures": 0,
+            "new_failures": 0
+          },
+          {
+            "population": "stress",
+            "reference": "conditional_retry",
+            "candidate": "phase_profiles",
+            "gained_completions": 39,
+            "lost_completions": 22,
+            "resolved_failures": 1,
+            "new_failures": 0
+          },
+          {
+            "population": "stress",
+            "reference": "legacy_wait_retry",
+            "candidate": "selected_paired",
+            "gained_completions": 24,
+            "lost_completions": 42,
+            "resolved_failures": 11,
+            "new_failures": 3
+          },
+          {
+            "population": "stress",
+            "reference": "integrated",
+            "candidate": "robust_integrated",
+            "gained_completions": 9,
+            "lost_completions": 95,
+            "resolved_failures": 33,
+            "new_failures": 0
+          },
+          {
+            "population": "stress",
+            "reference": "robust_integrated",
+            "candidate": "wide_integrated",
+            "gained_completions": 0,
+            "lost_completions": 83,
+            "resolved_failures": 2,
+            "new_failures": 0
+          }
+        ]
+      },
+      "sources": [
+        "evidence/library/Workcell_R_v11_Code_Results.zip::workcell_r_v11/results/locked_v11/test_outcomes.csv",
+        "review/preserved_rows_audit.json",
+        "review/historical_supplement.json"
+      ],
+      "limitations": [
+        "Fixed modeled planning/selector clock; measured latency does not alter scored dispatch.",
+        "Known and OOD populations remain separate. Policies within a parent are paired.",
+        "v11 combined 1600/fit certificate is eligible; initial 800/fit is diagnostic only."
+      ],
+      "source_identity": "3e3e783038cccfe94c0a57c641b0ad694cd91a456f3faba939cf709f6dc1b178"
+    },
+    {
+      "study_id": "v10-query",
+      "version": "v0.10",
+      "stage": "diagnostic",
+      "independent_parent_count": 60,
+      "known_parent_count": 40,
+      "out_of_bounds_parent_count": 20,
+      "policy_or_comparison_rows": 480,
+      "gate_or_status": "NO_FRESH_CONTENT_OUTCOME_GAIN",
+      "evidence_level": "preserved_csv_recount",
+      "findings": {
+        "member": "workcell_r_v10/results/diagnostics_v1/query_rows.csv",
+        "sha256": "9c953518471910c95721f8d0de8ee7b04d74919983416239129b64fefa45ec8b",
+        "rows": 480,
+        "independent_parents": 60,
+        "conditions": [
+          "free_delay_matched_reuse",
+          "fresh",
+          "fresh_content_hidden",
+          "reuse_immediate"
+        ],
+        "groups": [
+          {
+            "policy": "schedule_retry",
+            "condition": "free_delay_matched_reuse",
+            "domain": "joint_shift",
+            "rows": 20,
+            "independent_parents": 20,
+            "started": 20,
+            "completed": 2,
+            "failed": 0,
+            "safe_abort": 18,
+            "deferred": 0,
+            "mean_proxy_cost": 1.1964000000000001
+          },
+          {
+            "policy": "schedule_retry",
+            "condition": "free_delay_matched_reuse",
+            "domain": "nominal",
+            "rows": 20,
+            "independent_parents": 20,
+            "started": 20,
+            "completed": 2,
+            "failed": 0,
+            "safe_abort": 18,
+            "deferred": 0,
+            "mean_proxy_cost": 1.1942
+          },
+          {
+            "policy": "schedule_retry",
+            "condition": "free_delay_matched_reuse",
+            "domain": "out_of_bounds",
+            "rows": 20,
+            "independent_parents": 20,
+            "started": 20,
+            "completed": 2,
+            "failed": 1,
+            "safe_abort": 17,
+            "deferred": 0,
+            "mean_proxy_cost": 2.07565
+          },
+          {
+            "policy": "schedule_retry",
+            "condition": "fresh",
+            "domain": "joint_shift",
+            "rows": 20,
+            "independent_parents": 20,
+            "started": 20,
+            "completed": 2,
+            "failed": 0,
+            "safe_abort": 18,
+            "deferred": 0,
+            "mean_proxy_cost": 1.1964000000000001
+          },
+          {
+            "policy": "schedule_retry",
+            "condition": "fresh",
+            "domain": "nominal",
+            "rows": 20,
+            "independent_parents": 20,
+            "started": 20,
+            "completed": 2,
+            "failed": 0,
+            "safe_abort": 18,
+            "deferred": 0,
+            "mean_proxy_cost": 1.1942
+          },
+          {
+            "policy": "schedule_retry",
+            "condition": "fresh",
+            "domain": "out_of_bounds",
+            "rows": 20,
+            "independent_parents": 20,
+            "started": 20,
+            "completed": 2,
+            "failed": 1,
+            "safe_abort": 17,
+            "deferred": 0,
+            "mean_proxy_cost": 2.07565
+          },
+          {
+            "policy": "schedule_retry",
+            "condition": "fresh_content_hidden",
+            "domain": "joint_shift",
+            "rows": 20,
+            "independent_parents": 20,
+            "started": 20,
+            "completed": 2,
+            "failed": 0,
+            "safe_abort": 18,
+            "deferred": 0,
+            "mean_proxy_cost": 1.1964000000000001
+          },
+          {
+            "policy": "schedule_retry",
+            "condition": "fresh_content_hidden",
+            "domain": "nominal",
+            "rows": 20,
+            "independent_parents": 20,
+            "started": 20,
+            "completed": 2,
+            "failed": 0,
+            "safe_abort": 18,
+            "deferred": 0,
+            "mean_proxy_cost": 1.1942
+          },
+          {
+            "policy": "schedule_retry",
+            "condition": "fresh_content_hidden",
+            "domain": "out_of_bounds",
+            "rows": 20,
+            "independent_parents": 20,
+            "started": 20,
+            "completed": 2,
+            "failed": 1,
+            "safe_abort": 17,
+            "deferred": 0,
+            "mean_proxy_cost": 2.07565
+          },
+          {
+            "policy": "schedule_retry",
+            "condition": "reuse_immediate",
+            "domain": "joint_shift",
+            "rows": 20,
+            "independent_parents": 20,
+            "started": 20,
+            "completed": 1,
+            "failed": 0,
+            "safe_abort": 19,
+            "deferred": 0,
+            "mean_proxy_cost": 1.23445
+          },
+          {
+            "policy": "schedule_retry",
+            "condition": "reuse_immediate",
+            "domain": "nominal",
+            "rows": 20,
+            "independent_parents": 20,
+            "started": 20,
+            "completed": 2,
+            "failed": 0,
+            "safe_abort": 18,
+            "deferred": 0,
+            "mean_proxy_cost": 1.18885
+          },
+          {
+            "policy": "schedule_retry",
+            "condition": "reuse_immediate",
+            "domain": "out_of_bounds",
+            "rows": 20,
+            "independent_parents": 20,
+            "started": 20,
+            "completed": 7,
+            "failed": 1,
+            "safe_abort": 12,
+            "deferred": 0,
+            "mean_proxy_cost": 1.90575
+          },
+          {
+            "policy": "schedule_wide",
+            "condition": "free_delay_matched_reuse",
+            "domain": "joint_shift",
+            "rows": 20,
+            "independent_parents": 20,
+            "started": 20,
+            "completed": 0,
+            "failed": 0,
+            "safe_abort": 20,
+            "deferred": 0,
+            "mean_proxy_cost": 1.2674500000000002
+          },
+          {
+            "policy": "schedule_wide",
+            "condition": "free_delay_matched_reuse",
+            "domain": "nominal",
+            "rows": 20,
+            "independent_parents": 20,
+            "started": 20,
+            "completed": 0,
+            "failed": 0,
+            "safe_abort": 20,
+            "deferred": 0,
+            "mean_proxy_cost": 1.27835
+          },
+          {
+            "policy": "schedule_wide",
+            "condition": "free_delay_matched_reuse",
+            "domain": "out_of_bounds",
+            "rows": 20,
+            "independent_parents": 20,
+            "started": 20,
+            "completed": 1,
+            "failed": 0,
+            "safe_abort": 19,
+            "deferred": 0,
+            "mean_proxy_cost": 1.1749
+          },
+          {
+            "policy": "schedule_wide",
+            "condition": "fresh",
+            "domain": "joint_shift",
+            "rows": 20,
+            "independent_parents": 20,
+            "started": 20,
+            "completed": 0,
+            "failed": 0,
+            "safe_abort": 20,
+            "deferred": 0,
+            "mean_proxy_cost": 1.2674500000000002
+          },
+          {
+            "policy": "schedule_wide",
+            "condition": "fresh",
+            "domain": "nominal",
+            "rows": 20,
+            "independent_parents": 20,
+            "started": 20,
+            "completed": 0,
+            "failed": 0,
+            "safe_abort": 20,
+            "deferred": 0,
+            "mean_proxy_cost": 1.27835
+          },
+          {
+            "policy": "schedule_wide",
+            "condition": "fresh",
+            "domain": "out_of_bounds",
+            "rows": 20,
+            "independent_parents": 20,
+            "started": 20,
+            "completed": 1,
+            "failed": 0,
+            "safe_abort": 19,
+            "deferred": 0,
+            "mean_proxy_cost": 1.1749
+          },
+          {
+            "policy": "schedule_wide",
+            "condition": "fresh_content_hidden",
+            "domain": "joint_shift",
+            "rows": 20,
+            "independent_parents": 20,
+            "started": 20,
+            "completed": 0,
+            "failed": 0,
+            "safe_abort": 20,
+            "deferred": 0,
+            "mean_proxy_cost": 1.2674500000000002
+          },
+          {
+            "policy": "schedule_wide",
+            "condition": "fresh_content_hidden",
+            "domain": "nominal",
+            "rows": 20,
+            "independent_parents": 20,
+            "started": 20,
+            "completed": 0,
+            "failed": 0,
+            "safe_abort": 20,
+            "deferred": 0,
+            "mean_proxy_cost": 1.27835
+          },
+          {
+            "policy": "schedule_wide",
+            "condition": "fresh_content_hidden",
+            "domain": "out_of_bounds",
+            "rows": 20,
+            "independent_parents": 20,
+            "started": 20,
+            "completed": 1,
+            "failed": 0,
+            "safe_abort": 19,
+            "deferred": 0,
+            "mean_proxy_cost": 1.1749
+          },
+          {
+            "policy": "schedule_wide",
+            "condition": "reuse_immediate",
+            "domain": "joint_shift",
+            "rows": 20,
+            "independent_parents": 20,
+            "started": 20,
+            "completed": 0,
+            "failed": 0,
+            "safe_abort": 20,
+            "deferred": 0,
+            "mean_proxy_cost": 1.2623000000000002
+          },
+          {
+            "policy": "schedule_wide",
+            "condition": "reuse_immediate",
+            "domain": "nominal",
+            "rows": 20,
+            "independent_parents": 20,
+            "started": 20,
+            "completed": 0,
+            "failed": 0,
+            "safe_abort": 20,
+            "deferred": 0,
+            "mean_proxy_cost": 1.2660500000000001
+          },
+          {
+            "policy": "schedule_wide",
+            "condition": "reuse_immediate",
+            "domain": "out_of_bounds",
+            "rows": 20,
+            "independent_parents": 20,
+            "started": 20,
+            "completed": 0,
+            "failed": 0,
+            "safe_abort": 20,
+            "deferred": 0,
+            "mean_proxy_cost": 1.25675
+          }
+        ],
+        "fresh_vs_content_hidden": [
+          {
+            "policy": "schedule_retry",
+            "pairs": 60,
+            "same_outcomes": 60,
+            "same_physical_summary": 60,
+            "scope": "CSV summary equality only; retained source verification separately compares complete paths."
+          },
+          {
+            "policy": "schedule_wide",
+            "pairs": 60,
+            "same_outcomes": 60,
+            "same_physical_summary": 60,
+            "scope": "CSV summary equality only; retained source verification separately compares complete paths."
+          }
+        ]
+      },
+      "sources": [
+        "evidence/library/Workcell_R_v11_Code_Results.zip::workcell_r_v10/results/diagnostics_v1/query_rows.csv"
+      ],
+      "limitations": [
+        "480 cost rows represent 360 physical executions; delayed reuse cost variants share a physical path.",
+        "CSV summaries support equality; full-path equality is separately documented by the original verification."
+      ],
+      "source_identity": null
+    },
+    {
+      "study_id": "v11-query",
+      "version": "v0.11",
+      "stage": "diagnostic",
+      "independent_parent_count": 60,
+      "known_parent_count": 40,
+      "out_of_bounds_parent_count": 20,
+      "policy_or_comparison_rows": 720,
+      "gate_or_status": "ONE_OOD_SINGLE_PACKET_COMPLETION_GAIN",
+      "evidence_level": "preserved_outcome_contrast_hash_recount",
+      "findings": {
+        "contrasts": [
+          {
+            "policy": "integrated",
+            "control": "delayed_onefresh",
+            "treatment": "delayed_fresh_revised",
+            "parents": 60,
+            "trajectory_changes": 0,
+            "completion_delta": 0,
+            "failure_delta": 0,
+            "completion_gains": 0,
+            "completion_losses": 0
+          },
+          {
+            "policy": "integrated",
+            "control": "delayed_passive",
+            "treatment": "delayed_onefresh",
+            "parents": 60,
+            "trajectory_changes": 2,
+            "completion_delta": 1,
+            "failure_delta": 0,
+            "completion_gains": 1,
+            "completion_losses": 0
+          },
+          {
+            "policy": "integrated",
+            "control": "immediate_reuse",
+            "treatment": "delayed_passive",
+            "parents": 60,
+            "trajectory_changes": 54,
+            "completion_delta": -5,
+            "failure_delta": -1,
+            "completion_gains": 2,
+            "completion_losses": 7
+          },
+          {
+            "policy": "v10_schedule",
+            "control": "delayed_onefresh",
+            "treatment": "delayed_fresh_revised",
+            "parents": 60,
+            "trajectory_changes": 0,
+            "completion_delta": 0,
+            "failure_delta": 0,
+            "completion_gains": 0,
+            "completion_losses": 0
+          },
+          {
+            "policy": "v10_schedule",
+            "control": "delayed_passive",
+            "treatment": "delayed_onefresh",
+            "parents": 60,
+            "trajectory_changes": 0,
+            "completion_delta": 0,
+            "failure_delta": 0,
+            "completion_gains": 0,
+            "completion_losses": 0
+          },
+          {
+            "policy": "v10_schedule",
+            "control": "immediate_reuse",
+            "treatment": "delayed_passive",
+            "parents": 60,
+            "trajectory_changes": 60,
+            "completion_delta": 4,
+            "failure_delta": -1,
+            "completion_gains": 7,
+            "completion_losses": 3
+          },
+          {
+            "policy": "wide_integrated",
+            "control": "delayed_onefresh",
+            "treatment": "delayed_fresh_revised",
+            "parents": 60,
+            "trajectory_changes": 0,
+            "completion_delta": 0,
+            "failure_delta": 0,
+            "completion_gains": 0,
+            "completion_losses": 0
+          },
+          {
+            "policy": "wide_integrated",
+            "control": "delayed_passive",
+            "treatment": "delayed_onefresh",
+            "parents": 60,
+            "trajectory_changes": 1,
+            "completion_delta": 0,
+            "failure_delta": 0,
+            "completion_gains": 0,
+            "completion_losses": 0
+          },
+          {
+            "policy": "wide_integrated",
+            "control": "immediate_reuse",
+            "treatment": "delayed_passive",
+            "parents": 60,
+            "trajectory_changes": 52,
+            "completion_delta": 1,
+            "failure_delta": 0,
+            "completion_gains": 1,
+            "completion_losses": 0
+          }
+        ],
+        "contrast_errors": {},
+        "gain_parent": "7064023747808813148",
+        "gain_domain": "out_of_bounds"
+      },
+      "sources": [
+        "evidence/library/Workcell_R_v11_Code_Results.zip::workcell_r_v11/results/query_diagnostics_v1/outcomes.csv",
+        "evidence/library/Workcell_R_v11_Code_Results.zip::workcell_r_v11/results/query_diagnostics_v1/paired_contrasts.csv"
+      ],
+      "limitations": [
+        "A single packet increased completion only in OOD; known completion gain is zero.",
+        "Fresh acquisition charge is separate from controller loss.",
+        "Original query protocol omitted the query runner pin; later rerun provenance cannot retroactively preregister it."
+      ],
+      "source_identity": null
+    },
+    {
+      "study_id": "g2_feasibility_formal",
+      "version": "v0.12",
+      "stage": "global G2",
+      "independent_parent_count": 600,
+      "known_parent_count": 400,
+      "out_of_bounds_parent_count": 200,
+      "policy_or_comparison_rows": 1200,
+      "gate_or_status": "FAILED_GLOBAL_PRODUCTIVITY_GATE",
+      "evidence_level": "local_frozen_raw_csv_recount",
+      "findings": {
+        "groups": [
+          {
+            "population": "known",
+            "arm": "F0_global_reference",
+            "rows": 400,
+            "independent_parents": 400,
+            "started": 400,
+            "completed": 0,
+            "failed": 0,
+            "safe_abort": 400,
+            "deferred": 0,
+            "mean_proxy_cost": null
+          },
+          {
+            "population": "known",
+            "arm": "FEXP_expanded_library",
+            "rows": 400,
+            "independent_parents": 400,
+            "started": 400,
+            "completed": 0,
+            "failed": 0,
+            "safe_abort": 400,
+            "deferred": 0,
+            "mean_proxy_cost": null
+          },
+          {
+            "population": "stress",
+            "arm": "F0_global_reference",
+            "rows": 200,
+            "independent_parents": 200,
+            "started": 200,
+            "completed": 8,
+            "failed": 0,
+            "safe_abort": 192,
+            "deferred": 0,
+            "mean_proxy_cost": null
+          },
+          {
+            "population": "stress",
+            "arm": "FEXP_expanded_library",
+            "rows": 200,
+            "independent_parents": 200,
+            "started": 200,
+            "completed": 10,
+            "failed": 0,
+            "safe_abort": 190,
+            "deferred": 0,
+            "mean_proxy_cost": null
+          }
+        ],
+        "label_errors": {}
+      },
+      "sources": [
+        "project_source/baselines/v0.12_g2_extended/results/g2_feasibility_formal/feasibility_rows.csv"
+      ],
+      "limitations": [
+        "No pooled independence across policy/variant rows or reused baseline parents.",
+        "Full task dwell/home/5s remains the success definition; no physical timing qualification."
+      ],
+      "source_identity": "c9d5522b3980f5ebe729abf527aa277bf4d477b0f118fb9ca7bf6b1f77c9c9a9"
+    },
+    {
+      "study_id": "g2_qualification_factorial",
+      "version": "v0.12",
+      "stage": "M A S T factorial",
+      "independent_parent_count": 40,
+      "known_parent_count": 40,
+      "out_of_bounds_parent_count": 0,
+      "policy_or_comparison_rows": 640,
+      "gate_or_status": "COUNTERFACTUAL_NOT_RELEASE_EVIDENCE",
+      "evidence_level": "local_frozen_raw_csv_recount",
+      "findings": {
+        "groups": [
+          {
+            "population": "known",
+            "arm": "----",
+            "rows": 40,
+            "independent_parents": 40,
+            "started": 40,
+            "completed": 0,
+            "failed": 0,
+            "safe_abort": 40,
+            "deferred": 0,
+            "mean_proxy_cost": null
+          },
+          {
+            "population": "known",
+            "arm": "---T",
+            "rows": 40,
+            "independent_parents": 40,
+            "started": 40,
+            "completed": 0,
+            "failed": 0,
+            "safe_abort": 40,
+            "deferred": 0,
+            "mean_proxy_cost": null
+          },
+          {
+            "population": "known",
+            "arm": "--S-",
+            "rows": 40,
+            "independent_parents": 40,
+            "started": 40,
+            "completed": 0,
+            "failed": 0,
+            "safe_abort": 40,
+            "deferred": 0,
+            "mean_proxy_cost": null
+          },
+          {
+            "population": "known",
+            "arm": "--ST",
+            "rows": 40,
+            "independent_parents": 40,
+            "started": 40,
+            "completed": 0,
+            "failed": 0,
+            "safe_abort": 40,
+            "deferred": 0,
+            "mean_proxy_cost": null
+          },
+          {
+            "population": "known",
+            "arm": "-A--",
+            "rows": 40,
+            "independent_parents": 40,
+            "started": 40,
+            "completed": 0,
+            "failed": 0,
+            "safe_abort": 40,
+            "deferred": 0,
+            "mean_proxy_cost": null
+          },
+          {
+            "population": "known",
+            "arm": "-A-T",
+            "rows": 40,
+            "independent_parents": 40,
+            "started": 40,
+            "completed": 0,
+            "failed": 0,
+            "safe_abort": 40,
+            "deferred": 0,
+            "mean_proxy_cost": null
+          },
+          {
+            "population": "known",
+            "arm": "-AS-",
+            "rows": 40,
+            "independent_parents": 40,
+            "started": 40,
+            "completed": 1,
+            "failed": 0,
+            "safe_abort": 39,
+            "deferred": 0,
+            "mean_proxy_cost": null
+          },
+          {
+            "population": "known",
+            "arm": "-AST",
+            "rows": 40,
+            "independent_parents": 40,
+            "started": 40,
+            "completed": 0,
+            "failed": 0,
+            "safe_abort": 40,
+            "deferred": 0,
+            "mean_proxy_cost": null
+          },
+          {
+            "population": "known",
+            "arm": "M---",
+            "rows": 40,
+            "independent_parents": 40,
+            "started": 40,
+            "completed": 0,
+            "failed": 0,
+            "safe_abort": 40,
+            "deferred": 0,
+            "mean_proxy_cost": null
+          },
+          {
+            "population": "known",
+            "arm": "M--T",
+            "rows": 40,
+            "independent_parents": 40,
+            "started": 40,
+            "completed": 0,
+            "failed": 0,
+            "safe_abort": 40,
+            "deferred": 0,
+            "mean_proxy_cost": null
+          },
+          {
+            "population": "known",
+            "arm": "M-S-",
+            "rows": 40,
+            "independent_parents": 40,
+            "started": 40,
+            "completed": 0,
+            "failed": 0,
+            "safe_abort": 40,
+            "deferred": 0,
+            "mean_proxy_cost": null
+          },
+          {
+            "population": "known",
+            "arm": "M-ST",
+            "rows": 40,
+            "independent_parents": 40,
+            "started": 40,
+            "completed": 0,
+            "failed": 0,
+            "safe_abort": 40,
+            "deferred": 0,
+            "mean_proxy_cost": null
+          },
+          {
+            "population": "known",
+            "arm": "MA--",
+            "rows": 40,
+            "independent_parents": 40,
+            "started": 40,
+            "completed": 4,
+            "failed": 0,
+            "safe_abort": 36,
+            "deferred": 0,
+            "mean_proxy_cost": null
+          },
+          {
+            "population": "known",
+            "arm": "MA-T",
+            "rows": 40,
+            "independent_parents": 40,
+            "started": 40,
+            "completed": 9,
+            "failed": 0,
+            "safe_abort": 31,
+            "deferred": 0,
+            "mean_proxy_cost": null
+          },
+          {
+            "population": "known",
+            "arm": "MAS-",
+            "rows": 40,
+            "independent_parents": 40,
+            "started": 40,
+            "completed": 5,
+            "failed": 0,
+            "safe_abort": 35,
+            "deferred": 0,
+            "mean_proxy_cost": null
+          },
+          {
+            "population": "known",
+            "arm": "MAST",
+            "rows": 40,
+            "independent_parents": 40,
+            "started": 40,
+            "completed": 9,
+            "failed": 0,
+            "safe_abort": 31,
+            "deferred": 0,
+            "mean_proxy_cost": null
+          }
+        ],
+        "label_errors": {}
+      },
+      "sources": [
+        "project_source/baselines/v0.12_g2_extended/results/g2_qualification_factorial/rows.csv"
+      ],
+      "limitations": [
+        "No pooled independence across policy/variant rows or reused baseline parents.",
+        "M:4/16 to2.5/8; A:four backups tofast; T:20ms/100ms to5ms/50ms; S:half extra inflation."
+      ],
+      "source_identity": "c31df3c40d6d25371e28bde3dd52cb5df47a7b7089db46af376a7004885c532b"
+    },
+    {
+      "study_id": "g2_formal_qualified",
+      "version": "v0.12",
+      "stage": "MA-T/MAST development counterfactual",
+      "independent_parent_count": 600,
+      "known_parent_count": 400,
+      "out_of_bounds_parent_count": 200,
+      "policy_or_comparison_rows": 1200,
+      "gate_or_status": "COUNTERFACTUAL_NOT_RELEASE_EVIDENCE",
+      "evidence_level": "local_frozen_raw_csv_recount",
+      "findings": {
+        "groups": [
+          {
+            "population": "known",
+            "arm": "MA-T",
+            "rows": 400,
+            "independent_parents": 400,
+            "started": 400,
+            "completed": 72,
+            "failed": 0,
+            "safe_abort": 328,
+            "deferred": 0,
+            "mean_proxy_cost": null
+          },
+          {
+            "population": "known",
+            "arm": "MAST",
+            "rows": 400,
+            "independent_parents": 400,
+            "started": 400,
+            "completed": 76,
+            "failed": 0,
+            "safe_abort": 324,
+            "deferred": 0,
+            "mean_proxy_cost": null
+          },
+          {
+            "population": "stress",
+            "arm": "MA-T",
+            "rows": 200,
+            "independent_parents": 200,
+            "started": 200,
+            "completed": 89,
+            "failed": 24,
+            "safe_abort": 87,
+            "deferred": 0,
+            "mean_proxy_cost": null
+          },
+          {
+            "population": "stress",
+            "arm": "MAST",
+            "rows": 200,
+            "independent_parents": 200,
+            "started": 200,
+            "completed": 89,
+            "failed": 24,
+            "safe_abort": 87,
+            "deferred": 0,
+            "mean_proxy_cost": null
+          }
+        ],
+        "label_errors": {}
+      },
+      "sources": [
+        "project_source/baselines/v0.12_g2_extended/results/g2_formal_qualified/rows.csv"
+      ],
+      "limitations": [
+        "No pooled independence across policy/variant rows or reused baseline parents.",
+        "M:4/16 to2.5/8; A:four backups tofast; T:20ms/100ms to5ms/50ms; S:half extra inflation."
+      ],
+      "source_identity": "a470b19a12b1a6bafe611d7b701846c72dd440a3cbea3ef97e7ba20f8c8f4bc1"
+    },
+    {
+      "study_id": "g2_control_search",
+      "version": "v0.12",
+      "stage": "control library diagnostic",
+      "independent_parent_count": 60,
+      "known_parent_count": 40,
+      "out_of_bounds_parent_count": 20,
+      "policy_or_comparison_rows": 540,
+      "gate_or_status": "NO_KNOWN_COMPLETION",
+      "evidence_level": "local_frozen_raw_csv_recount",
+      "findings": {
+        "groups": [
+          {
+            "population": "known",
+            "arm": "direct_backup_2p4",
+            "rows": 40,
+            "independent_parents": 40,
+            "started": 40,
+            "completed": 0,
+            "failed": 0,
+            "safe_abort": 40,
+            "deferred": 0,
+            "mean_proxy_cost": null
+          },
+          {
+            "population": "known",
+            "arm": "direct_event",
+            "rows": 40,
+            "independent_parents": 40,
+            "started": 40,
+            "completed": 0,
+            "failed": 0,
+            "safe_abort": 40,
+            "deferred": 0,
+            "mean_proxy_cost": null
+          },
+          {
+            "population": "known",
+            "arm": "direct_event_precommit",
+            "rows": 40,
+            "independent_parents": 40,
+            "started": 0,
+            "completed": 0,
+            "failed": 0,
+            "safe_abort": 0,
+            "deferred": 40,
+            "mean_proxy_cost": null
+          },
+          {
+            "population": "known",
+            "arm": "direct_global",
+            "rows": 40,
+            "independent_parents": 40,
+            "started": 40,
+            "completed": 0,
+            "failed": 0,
+            "safe_abort": 40,
+            "deferred": 0,
+            "mean_proxy_cost": null
+          },
+          {
+            "population": "known",
+            "arm": "direct_precommit",
+            "rows": 40,
+            "independent_parents": 40,
+            "started": 0,
+            "completed": 0,
+            "failed": 0,
+            "safe_abort": 0,
+            "deferred": 40,
+            "mean_proxy_cost": null
+          },
+          {
+            "population": "known",
+            "arm": "stage_0p60",
+            "rows": 40,
+            "independent_parents": 40,
+            "started": 34,
+            "completed": 0,
+            "failed": 0,
+            "safe_abort": 34,
+            "deferred": 6,
+            "mean_proxy_cost": null
+          },
+          {
+            "population": "known",
+            "arm": "stage_0p60_event",
+            "rows": 40,
+            "independent_parents": 40,
+            "started": 34,
+            "completed": 0,
+            "failed": 0,
+            "safe_abort": 34,
+            "deferred": 6,
+            "mean_proxy_cost": null
+          },
+          {
+            "population": "known",
+            "arm": "stage_0p60_precommit",
+            "rows": 40,
+            "independent_parents": 40,
+            "started": 34,
+            "completed": 0,
+            "failed": 0,
+            "safe_abort": 34,
+            "deferred": 6,
+            "mean_proxy_cost": null
+          },
+          {
+            "population": "known",
+            "arm": "stage_0p75",
+            "rows": 40,
+            "independent_parents": 40,
+            "started": 34,
+            "completed": 0,
+            "failed": 0,
+            "safe_abort": 34,
+            "deferred": 6,
+            "mean_proxy_cost": null
+          },
+          {
+            "population": "stress",
+            "arm": "direct_backup_2p4",
+            "rows": 20,
+            "independent_parents": 20,
+            "started": 20,
+            "completed": 0,
+            "failed": 0,
+            "safe_abort": 20,
+            "deferred": 0,
+            "mean_proxy_cost": null
+          },
+          {
+            "population": "stress",
+            "arm": "direct_event",
+            "rows": 20,
+            "independent_parents": 20,
+            "started": 20,
+            "completed": 0,
+            "failed": 0,
+            "safe_abort": 20,
+            "deferred": 0,
+            "mean_proxy_cost": null
+          },
+          {
+            "population": "stress",
+            "arm": "direct_event_precommit",
+            "rows": 20,
+            "independent_parents": 20,
+            "started": 0,
+            "completed": 0,
+            "failed": 0,
+            "safe_abort": 0,
+            "deferred": 20,
+            "mean_proxy_cost": null
+          },
+          {
+            "population": "stress",
+            "arm": "direct_global",
+            "rows": 20,
+            "independent_parents": 20,
+            "started": 20,
+            "completed": 0,
+            "failed": 0,
+            "safe_abort": 20,
+            "deferred": 0,
+            "mean_proxy_cost": null
+          },
+          {
+            "population": "stress",
+            "arm": "direct_precommit",
+            "rows": 20,
+            "independent_parents": 20,
+            "started": 0,
+            "completed": 0,
+            "failed": 0,
+            "safe_abort": 0,
+            "deferred": 20,
+            "mean_proxy_cost": null
+          },
+          {
+            "population": "stress",
+            "arm": "stage_0p60",
+            "rows": 20,
+            "independent_parents": 20,
+            "started": 16,
+            "completed": 0,
+            "failed": 0,
+            "safe_abort": 16,
+            "deferred": 4,
+            "mean_proxy_cost": null
+          },
+          {
+            "population": "stress",
+            "arm": "stage_0p60_event",
+            "rows": 20,
+            "independent_parents": 20,
+            "started": 16,
+            "completed": 0,
+            "failed": 0,
+            "safe_abort": 16,
+            "deferred": 4,
+            "mean_proxy_cost": null
+          },
+          {
+            "population": "stress",
+            "arm": "stage_0p60_precommit",
+            "rows": 20,
+            "independent_parents": 20,
+            "started": 16,
+            "completed": 0,
+            "failed": 0,
+            "safe_abort": 16,
+            "deferred": 4,
+            "mean_proxy_cost": null
+          },
+          {
+            "population": "stress",
+            "arm": "stage_0p75",
+            "rows": 20,
+            "independent_parents": 20,
+            "started": 16,
+            "completed": 0,
+            "failed": 0,
+            "safe_abort": 16,
+            "deferred": 4,
+            "mean_proxy_cost": null
+          }
+        ],
+        "label_errors": {}
+      },
+      "sources": [
+        "project_source/baselines/v0.12_g2_extended/results/g2_control_search/rows.csv"
+      ],
+      "limitations": [
+        "No pooled independence across policy/variant rows or reused baseline parents.",
+        "Full task dwell/home/5s remains the success definition; no physical timing qualification."
+      ],
+      "source_identity": "a6488b3311e9ccdb0e8f2b68c3f4515f9546f2714b371c1e367bbcd6403f0cbf"
+    },
+    {
+      "study_id": "g2_sensing_geometry",
+      "version": "v0.12",
+      "stage": "sensing diagnostic",
+      "independent_parent_count": 60,
+      "known_parent_count": 40,
+      "out_of_bounds_parent_count": 20,
+      "policy_or_comparison_rows": 300,
+      "gate_or_status": "NO_KNOWN_COMPLETION",
+      "evidence_level": "local_frozen_raw_csv_recount",
+      "findings": {
+        "groups": [
+          {
+            "population": "known",
+            "arm": "box_plus_overhead",
+            "rows": 40,
+            "independent_parents": 40,
+            "started": 40,
+            "completed": 0,
+            "failed": 0,
+            "safe_abort": 40,
+            "deferred": 0,
+            "mean_proxy_cost": null
+          },
+          {
+            "population": "known",
+            "arm": "box_support",
+            "rows": 40,
+            "independent_parents": 40,
+            "started": 40,
+            "completed": 0,
+            "failed": 0,
+            "safe_abort": 40,
+            "deferred": 0,
+            "mean_proxy_cost": null
+          },
+          {
+            "population": "known",
+            "arm": "overhead_10mm",
+            "rows": 40,
+            "independent_parents": 40,
+            "started": 40,
+            "completed": 0,
+            "failed": 0,
+            "safe_abort": 40,
+            "deferred": 0,
+            "mean_proxy_cost": null
+          },
+          {
+            "population": "known",
+            "arm": "overhead_20mm",
+            "rows": 40,
+            "independent_parents": 40,
+            "started": 40,
+            "completed": 0,
+            "failed": 0,
+            "safe_abort": 40,
+            "deferred": 0,
+            "mean_proxy_cost": null
+          },
+          {
+            "population": "known",
+            "arm": "sphere_base",
+            "rows": 40,
+            "independent_parents": 40,
+            "started": 40,
+            "completed": 0,
+            "failed": 0,
+            "safe_abort": 40,
+            "deferred": 0,
+            "mean_proxy_cost": null
+          },
+          {
+            "population": "stress",
+            "arm": "box_plus_overhead",
+            "rows": 20,
+            "independent_parents": 20,
+            "started": 20,
+            "completed": 0,
+            "failed": 0,
+            "safe_abort": 20,
+            "deferred": 0,
+            "mean_proxy_cost": null
+          },
+          {
+            "population": "stress",
+            "arm": "box_support",
+            "rows": 20,
+            "independent_parents": 20,
+            "started": 20,
+            "completed": 0,
+            "failed": 0,
+            "safe_abort": 20,
+            "deferred": 0,
+            "mean_proxy_cost": null
+          },
+          {
+            "population": "stress",
+            "arm": "overhead_10mm",
+            "rows": 20,
+            "independent_parents": 20,
+            "started": 20,
+            "completed": 0,
+            "failed": 0,
+            "safe_abort": 20,
+            "deferred": 0,
+            "mean_proxy_cost": null
+          },
+          {
+            "population": "stress",
+            "arm": "overhead_20mm",
+            "rows": 20,
+            "independent_parents": 20,
+            "started": 20,
+            "completed": 0,
+            "failed": 0,
+            "safe_abort": 20,
+            "deferred": 0,
+            "mean_proxy_cost": null
+          },
+          {
+            "population": "stress",
+            "arm": "sphere_base",
+            "rows": 20,
+            "independent_parents": 20,
+            "started": 20,
+            "completed": 0,
+            "failed": 0,
+            "safe_abort": 20,
+            "deferred": 0,
+            "mean_proxy_cost": null
+          }
+        ],
+        "label_errors": {}
+      },
+      "sources": [
+        "project_source/baselines/v0.12_g2_extended/results/g2_sensing_geometry/rows.csv"
+      ],
+      "limitations": [
+        "No pooled independence across policy/variant rows or reused baseline parents.",
+        "Full task dwell/home/5s remains the success definition; no physical timing qualification."
+      ],
+      "source_identity": "b57bb6dac99dff870d028e98f40ff6cfed43d39a7d47833aa6fddf1d95548fa8"
+    },
+    {
+      "study_id": "g2_dual_envelope",
+      "version": "v0.12",
+      "stage": "dual-envelope diagnostic",
+      "independent_parent_count": 60,
+      "known_parent_count": 40,
+      "out_of_bounds_parent_count": 20,
+      "policy_or_comparison_rows": 300,
+      "gate_or_status": "NO_KNOWN_COMPLETION",
+      "evidence_level": "local_frozen_raw_csv_recount",
+      "findings": {
+        "groups": [
+          {
+            "population": "known",
+            "arm": "0.0",
+            "rows": 40,
+            "independent_parents": 40,
+            "started": 0,
+            "completed": 0,
+            "failed": 0,
+            "safe_abort": 0,
+            "deferred": 40,
+            "mean_proxy_cost": null
+          },
+          {
+            "population": "known",
+            "arm": "0.05",
+            "rows": 40,
+            "independent_parents": 40,
+            "started": 0,
+            "completed": 0,
+            "failed": 0,
+            "safe_abort": 0,
+            "deferred": 40,
+            "mean_proxy_cost": null
+          },
+          {
+            "population": "known",
+            "arm": "0.1",
+            "rows": 40,
+            "independent_parents": 40,
+            "started": 0,
+            "completed": 0,
+            "failed": 0,
+            "safe_abort": 0,
+            "deferred": 40,
+            "mean_proxy_cost": null
+          },
+          {
+            "population": "known",
+            "arm": "0.2",
+            "rows": 40,
+            "independent_parents": 40,
+            "started": 0,
+            "completed": 0,
+            "failed": 0,
+            "safe_abort": 0,
+            "deferred": 40,
+            "mean_proxy_cost": null
+          },
+          {
+            "population": "known",
+            "arm": "0.4",
+            "rows": 40,
+            "independent_parents": 40,
+            "started": 0,
+            "completed": 0,
+            "failed": 0,
+            "safe_abort": 0,
+            "deferred": 40,
+            "mean_proxy_cost": null
+          },
+          {
+            "population": "stress",
+            "arm": "0.0",
+            "rows": 20,
+            "independent_parents": 20,
+            "started": 0,
+            "completed": 0,
+            "failed": 0,
+            "safe_abort": 0,
+            "deferred": 20,
+            "mean_proxy_cost": null
+          },
+          {
+            "population": "stress",
+            "arm": "0.05",
+            "rows": 20,
+            "independent_parents": 20,
+            "started": 0,
+            "completed": 0,
+            "failed": 0,
+            "safe_abort": 0,
+            "deferred": 20,
+            "mean_proxy_cost": null
+          },
+          {
+            "population": "stress",
+            "arm": "0.1",
+            "rows": 20,
+            "independent_parents": 20,
+            "started": 0,
+            "completed": 0,
+            "failed": 0,
+            "safe_abort": 0,
+            "deferred": 20,
+            "mean_proxy_cost": null
+          },
+          {
+            "population": "stress",
+            "arm": "0.2",
+            "rows": 20,
+            "independent_parents": 20,
+            "started": 0,
+            "completed": 0,
+            "failed": 0,
+            "safe_abort": 0,
+            "deferred": 20,
+            "mean_proxy_cost": null
+          },
+          {
+            "population": "stress",
+            "arm": "0.4",
+            "rows": 20,
+            "independent_parents": 20,
+            "started": 1,
+            "completed": 0,
+            "failed": 0,
+            "safe_abort": 1,
+            "deferred": 19,
+            "mean_proxy_cost": null
+          }
+        ],
+        "label_errors": {}
+      },
+      "sources": [
+        "project_source/baselines/v0.12_g2_extended/results/g2_dual_envelope/rows.csv"
+      ],
+      "limitations": [
+        "No pooled independence across policy/variant rows or reused baseline parents.",
+        "Full task dwell/home/5s remains the success definition; no physical timing qualification."
+      ],
+      "source_identity": "c76da2d7ff1194694ceeae69ca424e3d652885894def585bda4ebce2226daa1a"
+    },
+    {
+      "study_id": "g2_backup_capability_sweep",
+      "version": "v0.12",
+      "stage": "backup sweep",
+      "independent_parent_count": 20,
+      "known_parent_count": 20,
+      "out_of_bounds_parent_count": 0,
+      "policy_or_comparison_rows": 600,
+      "gate_or_status": "NO_KNOWN_COMPLETION",
+      "evidence_level": "local_frozen_raw_csv_recount",
+      "findings": {
+        "groups": [
+          {
+            "population": "known",
+            "arm": "catalog4_b1.6_base",
+            "rows": 20,
+            "independent_parents": 20,
+            "started": 20,
+            "completed": 0,
+            "failed": 0,
+            "safe_abort": 20,
+            "deferred": 0,
+            "mean_proxy_cost": null
+          },
+          {
+            "population": "known",
+            "arm": "catalog4_b1.6_fast",
+            "rows": 20,
+            "independent_parents": 20,
+            "started": 20,
+            "completed": 0,
+            "failed": 0,
+            "safe_abort": 20,
+            "deferred": 0,
+            "mean_proxy_cost": null
+          },
+          {
+            "population": "known",
+            "arm": "catalog4_b1.6_ultra",
+            "rows": 20,
+            "independent_parents": 20,
+            "started": 20,
+            "completed": 0,
+            "failed": 0,
+            "safe_abort": 20,
+            "deferred": 0,
+            "mean_proxy_cost": null
+          },
+          {
+            "population": "known",
+            "arm": "catalog4_b2.4_base",
+            "rows": 20,
+            "independent_parents": 20,
+            "started": 20,
+            "completed": 0,
+            "failed": 0,
+            "safe_abort": 20,
+            "deferred": 0,
+            "mean_proxy_cost": null
+          },
+          {
+            "population": "known",
+            "arm": "catalog4_b2.4_fast",
+            "rows": 20,
+            "independent_parents": 20,
+            "started": 20,
+            "completed": 0,
+            "failed": 0,
+            "safe_abort": 20,
+            "deferred": 0,
+            "mean_proxy_cost": null
+          },
+          {
+            "population": "known",
+            "arm": "catalog4_b2.4_ultra",
+            "rows": 20,
+            "independent_parents": 20,
+            "started": 20,
+            "completed": 0,
+            "failed": 0,
+            "safe_abort": 20,
+            "deferred": 0,
+            "mean_proxy_cost": null
+          },
+          {
+            "population": "known",
+            "arm": "catalog4_b2_base",
+            "rows": 20,
+            "independent_parents": 20,
+            "started": 20,
+            "completed": 0,
+            "failed": 0,
+            "safe_abort": 20,
+            "deferred": 0,
+            "mean_proxy_cost": null
+          },
+          {
+            "population": "known",
+            "arm": "catalog4_b2_fast",
+            "rows": 20,
+            "independent_parents": 20,
+            "started": 20,
+            "completed": 0,
+            "failed": 0,
+            "safe_abort": 20,
+            "deferred": 0,
+            "mean_proxy_cost": null
+          },
+          {
+            "population": "known",
+            "arm": "catalog4_b2_ultra",
+            "rows": 20,
+            "independent_parents": 20,
+            "started": 20,
+            "completed": 0,
+            "failed": 0,
+            "safe_abort": 20,
+            "deferred": 0,
+            "mean_proxy_cost": null
+          },
+          {
+            "population": "known",
+            "arm": "catalog4_b3.2_base",
+            "rows": 20,
+            "independent_parents": 20,
+            "started": 20,
+            "completed": 0,
+            "failed": 0,
+            "safe_abort": 20,
+            "deferred": 0,
+            "mean_proxy_cost": null
+          },
+          {
+            "population": "known",
+            "arm": "catalog4_b3.2_fast",
+            "rows": 20,
+            "independent_parents": 20,
+            "started": 20,
+            "completed": 0,
+            "failed": 0,
+            "safe_abort": 20,
+            "deferred": 0,
+            "mean_proxy_cost": null
+          },
+          {
+            "population": "known",
+            "arm": "catalog4_b3.2_ultra",
+            "rows": 20,
+            "independent_parents": 20,
+            "started": 20,
+            "completed": 0,
+            "failed": 0,
+            "safe_abort": 20,
+            "deferred": 0,
+            "mean_proxy_cost": null
+          },
+          {
+            "population": "known",
+            "arm": "catalog4_b4_base",
+            "rows": 20,
+            "independent_parents": 20,
+            "started": 20,
+            "completed": 0,
+            "failed": 0,
+            "safe_abort": 20,
+            "deferred": 0,
+            "mean_proxy_cost": null
+          },
+          {
+            "population": "known",
+            "arm": "catalog4_b4_fast",
+            "rows": 20,
+            "independent_parents": 20,
+            "started": 20,
+            "completed": 0,
+            "failed": 0,
+            "safe_abort": 20,
+            "deferred": 0,
+            "mean_proxy_cost": null
+          },
+          {
+            "population": "known",
+            "arm": "catalog4_b4_ultra",
+            "rows": 20,
+            "independent_parents": 20,
+            "started": 20,
+            "completed": 0,
+            "failed": 0,
+            "safe_abort": 20,
+            "deferred": 0,
+            "mean_proxy_cost": null
+          },
+          {
+            "population": "known",
+            "arm": "fast_b1.6_base",
+            "rows": 20,
+            "independent_parents": 20,
+            "started": 20,
+            "completed": 0,
+            "failed": 0,
+            "safe_abort": 20,
+            "deferred": 0,
+            "mean_proxy_cost": null
+          },
+          {
+            "population": "known",
+            "arm": "fast_b1.6_fast",
+            "rows": 20,
+            "independent_parents": 20,
+            "started": 20,
+            "completed": 0,
+            "failed": 0,
+            "safe_abort": 20,
+            "deferred": 0,
+            "mean_proxy_cost": null
+          },
+          {
+            "population": "known",
+            "arm": "fast_b1.6_ultra",
+            "rows": 20,
+            "independent_parents": 20,
+            "started": 20,
+            "completed": 0,
+            "failed": 0,
+            "safe_abort": 20,
+            "deferred": 0,
+            "mean_proxy_cost": null
+          },
+          {
+            "population": "known",
+            "arm": "fast_b2.4_base",
+            "rows": 20,
+            "independent_parents": 20,
+            "started": 20,
+            "completed": 0,
+            "failed": 0,
+            "safe_abort": 20,
+            "deferred": 0,
+            "mean_proxy_cost": null
+          },
+          {
+            "population": "known",
+            "arm": "fast_b2.4_fast",
+            "rows": 20,
+            "independent_parents": 20,
+            "started": 20,
+            "completed": 0,
+            "failed": 0,
+            "safe_abort": 20,
+            "deferred": 0,
+            "mean_proxy_cost": null
+          },
+          {
+            "population": "known",
+            "arm": "fast_b2.4_ultra",
+            "rows": 20,
+            "independent_parents": 20,
+            "started": 20,
+            "completed": 0,
+            "failed": 0,
+            "safe_abort": 20,
+            "deferred": 0,
+            "mean_proxy_cost": null
+          },
+          {
+            "population": "known",
+            "arm": "fast_b2_base",
+            "rows": 20,
+            "independent_parents": 20,
+            "started": 20,
+            "completed": 0,
+            "failed": 0,
+            "safe_abort": 20,
+            "deferred": 0,
+            "mean_proxy_cost": null
+          },
+          {
+            "population": "known",
+            "arm": "fast_b2_fast",
+            "rows": 20,
+            "independent_parents": 20,
+            "started": 20,
+            "completed": 0,
+            "failed": 0,
+            "safe_abort": 20,
+            "deferred": 0,
+            "mean_proxy_cost": null
+          },
+          {
+            "population": "known",
+            "arm": "fast_b2_ultra",
+            "rows": 20,
+            "independent_parents": 20,
+            "started": 20,
+            "completed": 0,
+            "failed": 0,
+            "safe_abort": 20,
+            "deferred": 0,
+            "mean_proxy_cost": null
+          },
+          {
+            "population": "known",
+            "arm": "fast_b3.2_base",
+            "rows": 20,
+            "independent_parents": 20,
+            "started": 20,
+            "completed": 0,
+            "failed": 0,
+            "safe_abort": 20,
+            "deferred": 0,
+            "mean_proxy_cost": null
+          },
+          {
+            "population": "known",
+            "arm": "fast_b3.2_fast",
+            "rows": 20,
+            "independent_parents": 20,
+            "started": 20,
+            "completed": 0,
+            "failed": 0,
+            "safe_abort": 20,
+            "deferred": 0,
+            "mean_proxy_cost": null
+          },
+          {
+            "population": "known",
+            "arm": "fast_b3.2_ultra",
+            "rows": 20,
+            "independent_parents": 20,
+            "started": 20,
+            "completed": 0,
+            "failed": 0,
+            "safe_abort": 20,
+            "deferred": 0,
+            "mean_proxy_cost": null
+          },
+          {
+            "population": "known",
+            "arm": "fast_b4_base",
+            "rows": 20,
+            "independent_parents": 20,
+            "started": 20,
+            "completed": 0,
+            "failed": 0,
+            "safe_abort": 20,
+            "deferred": 0,
+            "mean_proxy_cost": null
+          },
+          {
+            "population": "known",
+            "arm": "fast_b4_fast",
+            "rows": 20,
+            "independent_parents": 20,
+            "started": 20,
+            "completed": 0,
+            "failed": 0,
+            "safe_abort": 20,
+            "deferred": 0,
+            "mean_proxy_cost": null
+          },
+          {
+            "population": "known",
+            "arm": "fast_b4_ultra",
+            "rows": 20,
+            "independent_parents": 20,
+            "started": 20,
+            "completed": 0,
+            "failed": 0,
+            "safe_abort": 20,
+            "deferred": 0,
+            "mean_proxy_cost": null
+          }
+        ],
+        "label_errors": {}
+      },
+      "sources": [
+        "project_source/baselines/v0.12_g2_extended/results/g2_backup_capability_sweep/rows.csv"
+      ],
+      "limitations": [
+        "No pooled independence across policy/variant rows or reused baseline parents.",
+        "Full task dwell/home/5s remains the success definition; no physical timing qualification."
+      ],
+      "source_identity": "c8dc75b9369dcf3445de6477964d4e5b36d664c15a5fce8997162e273e58e5ca"
+    },
+    {
+      "study_id": "g2-box-support",
+      "version": "v0.12",
+      "stage": "diagnostic",
+      "independent_parent_count": 40,
+      "known_parent_count": 40,
+      "out_of_bounds_parent_count": 0,
+      "policy_or_comparison_rows": 40,
+      "gate_or_status": "NO_NEW_PERMITS",
+      "evidence_level": "local_frozen_paired_csv",
+      "findings": {
+        "pairs": 40,
+        "improved_margins": 5,
+        "maximum_margin_gain_m": 0.005782440581840187,
+        "new_permits": 0
+      },
+      "sources": [
+        "project_source/baselines/v0.12_g2_extended/results/g2_box_guard_diagnostic/paired.csv"
+      ],
+      "limitations": [
+        "Paired decision geometry improvement, not a completed-episode improvement."
+      ],
+      "source_identity": "9b63b87e1f0947c9ac74a74333994a4e749dab4c31e034010c3c88deed7af289"
+    },
+    {
+      "study_id": "g2-margin-attribution",
+      "version": "v0.12",
+      "stage": "paired first-monitor diagnostic",
+      "independent_parent_count": 400,
+      "known_parent_count": 400,
+      "out_of_bounds_parent_count": 0,
+      "policy_or_comparison_rows": 800,
+      "gate_or_status": "PASS_REPLAY_DIAGNOSTIC",
+      "evidence_level": "tracked_receipt_and_original_replay_hash",
+      "findings": {
+        "F0_global_reference": {
+          "independent_parents": 400,
+          "started": 400,
+          "completed": 0,
+          "failed": 0,
+          "safe_abort": 400,
+          "deferred": 0,
+          "completion_rate": 0.0,
+          "failure_rate": 0.0,
+          "started_failure_rate": 0.0,
+          "observations": 17403,
+          "guards": 5658,
+          "controller_decision_ms": {
+            "p50": 40.96360001130961,
+            "p95": 85.17370000190566,
+            "p99": 99.88372599298613
+          },
+          "measured_over_20ms": 4726,
+          "enforced_watchdog_misses": 0,
+          "first_abort_reasons": {
+            "clearance_bound": 400
+          },
+          "first_monitor_clearance": {
+            "global": {
+              "events": 400,
+              "allowed": 0,
+              "finite_pairs": 400,
+              "median_delta_mm": 0.0
+            },
+            "motion": {
+              "events": 400,
+              "allowed": 72,
+              "finite_pairs": 400,
+              "median_delta_mm": 3.739665745884635
+            },
+            "actuator": {
+              "events": 400,
+              "allowed": 122,
+              "finite_pairs": 400,
+              "median_delta_mm": 89.28673558873467
+            },
+            "timing": {
+              "events": 400,
+              "allowed": 34,
+              "finite_pairs": 400,
+              "median_delta_mm": 66.7967402968631
+            },
+            "sensor": {
+              "events": 400,
+              "allowed": 0,
+              "finite_pairs": 400,
+              "median_delta_mm": 0.0
+            },
+            "geometry": {
+              "events": 400,
+              "allowed": 0,
+              "finite_pairs": 400,
+              "median_delta_mm": 0.0
+            },
+            "map": {
+              "events": 400,
+              "allowed": 0,
+              "finite_pairs": 400,
+              "median_delta_mm": 0.0
+            },
+            "MA": {
+              "events": 400,
+              "allowed": 235,
+              "finite_pairs": 400,
+              "median_delta_mm": 100.90444425635681
+            },
+            "MA-T": {
+              "events": 400,
+              "allowed": 400,
+              "finite_pairs": 400,
+              "median_delta_mm": 194.17480948247072
+            },
+            "MAST": {
+              "events": 400,
+              "allowed": 400,
+              "finite_pairs": 400,
+              "median_delta_mm": 204.34479993252353
+            }
+          }
+        },
+        "FEXP_expanded_library": {
+          "independent_parents": 400,
+          "started": 400,
+          "completed": 0,
+          "failed": 0,
+          "safe_abort": 400,
+          "deferred": 0,
+          "completion_rate": 0.0,
+          "failure_rate": 0.0,
+          "started_failure_rate": 0.0,
+          "observations": 19098,
+          "guards": 6365,
+          "controller_decision_ms": {
+            "p50": 83.21229997090995,
+            "p95": 141.44152003573248,
+            "p99": 166.92254003137347
+          },
+          "measured_over_20ms": 5615,
+          "enforced_watchdog_misses": 0,
+          "first_abort_reasons": {
+            "clearance_bound": 400
+          },
+          "first_monitor_clearance": {
+            "global": {
+              "events": 400,
+              "allowed": 0,
+              "finite_pairs": 400,
+              "median_delta_mm": 0.0
+            },
+            "motion": {
+              "events": 400,
+              "allowed": 75,
+              "finite_pairs": 400,
+              "median_delta_mm": 3.739665745884635
+            },
+            "actuator": {
+              "events": 400,
+              "allowed": 126,
+              "finite_pairs": 400,
+              "median_delta_mm": 89.28673558873467
+            },
+            "timing": {
+              "events": 400,
+              "allowed": 40,
+              "finite_pairs": 400,
+              "median_delta_mm": 66.79674029686299
+            },
+            "sensor": {
+              "events": 400,
+              "allowed": 0,
+              "finite_pairs": 400,
+              "median_delta_mm": 0.0
+            },
+            "geometry": {
+              "events": 400,
+              "allowed": 0,
+              "finite_pairs": 400,
+              "median_delta_mm": 0.0
+            },
+            "map": {
+              "events": 400,
+              "allowed": 0,
+              "finite_pairs": 400,
+              "median_delta_mm": 0.0
+            },
+            "MA": {
+              "events": 400,
+              "allowed": 238,
+              "finite_pairs": 400,
+              "median_delta_mm": 101.1170708781745
+            },
+            "MA-T": {
+              "events": 400,
+              "allowed": 400,
+              "finite_pairs": 400,
+              "median_delta_mm": 200.52180768358
+            },
+            "MAST": {
+              "events": 400,
+              "allowed": 400,
+              "finite_pairs": 400,
+              "median_delta_mm": 211.28826735516918
+            }
+          }
+        }
+      },
+      "sources": [
+        "project_source/experiments/receipts/g2-known-margin-attribution-v1.json"
+      ],
+      "limitations": [
+        "Same 400 frozen G2 parents, not 400 new episodes.",
+        "Counterfactual permit at first rejected monitor is not full task completion."
+      ],
+      "source_identity": null
+    },
+    {
+      "study_id": "actuator-qualification-v1",
+      "version": "v0.12",
+      "stage": "synthetic device fixture and first-monitor replay",
+      "independent_parent_count": 400,
+      "known_parent_count": 400,
+      "out_of_bounds_parent_count": 0,
+      "policy_or_comparison_rows": 800,
+      "gate_or_status": "BLOCKED_REAL_ACTUATOR_EVIDENCE",
+      "evidence_level": "tracked_fixture_receipt_and_generator_source",
+      "findings": {
+        "statistics": {
+          "counts": {
+            "sessions": 80,
+            "parents": 80,
+            "samples": 640,
+            "split_disjoint": true,
+            "devices": 40,
+            "dataset_digest": "31cda533678f1d7aafc0b6d086b8bedd70d779fd77a6b6d4282dba6cbc0c3e8c"
+          },
+          "split": {
+            "train": {
+              "devices": 12,
+              "sessions": 24,
+              "commands": 192
+            },
+            "calibration": {
+              "devices": 20,
+              "sessions": 40,
+              "commands": 320
+            },
+            "test": {
+              "devices": 8,
+              "sessions": 16,
+              "commands": 128
+            }
+          },
+          "method": "disjoint devices and sessions; causal arrived history; one-sided device-max rank 20/20",
+          "measured_target": "mean deceleration over stop; physical lower bound requires independent evidence",
+          "models": {
+            "last_valid": {
+              "metrics": {
+                "delay_s": {
+                  "mae": 0.01152266086237823,
+                  "one_sided_coverage": 1.0,
+                  "width_from_point": 0.01683665695306713,
+                  "session_coverage": 1.0
+                },
+                "deceleration_m_s2": {
+                  "mae": 0.9216956164941537,
+                  "one_sided_coverage": 1.0,
+                  "width_from_point": 2.1682063630303796,
+                  "session_coverage": 1.0
+                }
+              },
+              "status": "STATISTICAL_ONLY",
+              "evidence_status": "SYNTHETIC_FIXTURE_ONLY",
+              "physically_authorized": false,
+              "joint_session_coverage": 1.0,
+              "prediction_and_bound_runtime_s": 9.400013368576765e-06,
+              "commands": 128,
+              "out_of_support_rate": 0.0703125,
+              "missing_required_rate": 0.0,
+              "missing_optional_electrical_rate": 0.125,
+              "missing_history_rate": 0.125
+            },
+            "ewma": {
+              "metrics": {
+                "delay_s": {
+                  "mae": 0.010894940991723228,
+                  "one_sided_coverage": 0.9921875,
+                  "width_from_point": 0.014560219630717117,
+                  "session_coverage": 0.9375
+                },
+                "deceleration_m_s2": {
+                  "mae": 0.8554277014411145,
+                  "one_sided_coverage": 1.0,
+                  "width_from_point": 2.1682063630303796,
+                  "session_coverage": 1.0
+                }
+              },
+              "status": "STATISTICAL_ONLY",
+              "evidence_status": "SYNTHETIC_FIXTURE_ONLY",
+              "physically_authorized": false,
+              "joint_session_coverage": 0.9375,
+              "prediction_and_bound_runtime_s": 7.399998139590025e-06,
+              "commands": 128,
+              "out_of_support_rate": 0.0703125,
+              "missing_required_rate": 0.0,
+              "missing_optional_electrical_rate": 0.125,
+              "missing_history_rate": 0.125
+            },
+            "condition_ridge": {
+              "metrics": {
+                "delay_s": {
+                  "mae": 0.0027556316614388773,
+                  "one_sided_coverage": 0.984375,
+                  "width_from_point": 0.0055093709915975675,
+                  "session_coverage": 0.875
+                },
+                "deceleration_m_s2": {
+                  "mae": 0.14880887476904503,
+                  "one_sided_coverage": 1.0,
+                  "width_from_point": 0.47964279165678825,
+                  "session_coverage": 1.0
+                }
+              },
+              "status": "STATISTICAL_ONLY",
+              "evidence_status": "SYNTHETIC_FIXTURE_ONLY",
+              "physically_authorized": false,
+              "joint_session_coverage": 0.875,
+              "prediction_and_bound_runtime_s": 0.00019460002658888698,
+              "commands": 128,
+              "out_of_support_rate": 0.0703125,
+              "missing_required_rate": 0.0,
+              "missing_optional_electrical_rate": 0.125,
+              "missing_history_rate": 0.125
+            },
+            "history_ridge": {
+              "metrics": {
+                "delay_s": {
+                  "mae": 0.0015039292374775686,
+                  "one_sided_coverage": 0.9609375,
+                  "width_from_point": 0.002589638910592676,
+                  "session_coverage": 0.875
+                },
+                "deceleration_m_s2": {
+                  "mae": 0.07732821660242487,
+                  "one_sided_coverage": 0.984375,
+                  "width_from_point": 0.2611454352297029,
+                  "session_coverage": 0.9375
+                }
+              },
+              "status": "STATISTICAL_ONLY",
+              "evidence_status": "SYNTHETIC_FIXTURE_ONLY",
+              "physically_authorized": false,
+              "joint_session_coverage": 0.8125,
+              "prediction_and_bound_runtime_s": 0.0002012000186368823,
+              "commands": 128,
+              "out_of_support_rate": 0.0703125,
+              "missing_required_rate": 0.0,
+              "missing_optional_electrical_rate": 0.125,
+              "missing_history_rate": 0.125
+            }
+          }
+        },
+        "diagnostic": {
+          "independent_parents": 400,
+          "decisions_per_case": 800,
+          "first_monitor_pass": {
+            "F0_global_reference": {
+              "global": 0,
+              "fast": 122,
+              "partial": 44,
+              "statistical": 0,
+              "expired": 0,
+              "out_of_support": 0,
+              "mismatch": 0
+            },
+            "FEXP_expanded_library": {
+              "global": 0,
+              "fast": 126,
+              "partial": 49,
+              "statistical": 0,
+              "expired": 0,
+              "out_of_support": 0,
+              "mismatch": 0
+            }
+          },
+          "global_catalog_fallback_counts": {
+            "global": 800,
+            "fast": 0,
+            "partial": 0,
+            "statistical": 800,
+            "expired": 800,
+            "out_of_support": 800,
+            "mismatch": 800
+          },
+          "replay_sha256": "4759d69434a92deb998b50e62413c01c5d37510d49084c7cf37c1243de9b0409"
+        },
+        "real_devices": 0,
+        "real_sessions": 0,
+        "physical_authorizations": 0
+      },
+      "sources": [
+        "project_source/experiments/receipts/actuator-qualification-v1.json",
+        "project_source/experiments/actuator_qualification_fixture.py"
+      ],
+      "limitations": [
+        "The device model uses 40 synthetic devices/80 sessions/640 commands, not 640 independent devices.",
+        "This is the same fixture before/after interface hardening, not an independent replication.",
+        "Mean stopping deceleration target does not establish a continuous physical lower bound."
+      ],
+      "source_identity": null
+    },
+    {
+      "study_id": "actuator-qualification-hardening-v1",
+      "version": "v0.12",
+      "stage": "synthetic device fixture and first-monitor replay",
+      "independent_parent_count": 400,
+      "known_parent_count": 400,
+      "out_of_bounds_parent_count": 0,
+      "policy_or_comparison_rows": 800,
+      "gate_or_status": "BLOCKED_REAL_ACTUATOR_EVIDENCE",
+      "evidence_level": "tracked_fixture_receipt_and_generator_source",
+      "findings": {
+        "statistics": {
+          "counts": {
+            "sessions": 80,
+            "parents": 80,
+            "samples": 640,
+            "split_disjoint": true,
+            "devices": 40,
+            "dataset_digest": "31cda533678f1d7aafc0b6d086b8bedd70d779fd77a6b6d4282dba6cbc0c3e8c"
+          },
+          "split": {
+            "train": {
+              "devices": 12,
+              "sessions": 24,
+              "commands": 192
+            },
+            "calibration": {
+              "devices": 20,
+              "sessions": 40,
+              "commands": 320
+            },
+            "test": {
+              "devices": 8,
+              "sessions": 16,
+              "commands": 128
+            }
+          },
+          "method": "disjoint devices and sessions; causal arrived history; one-sided device-max rank 20/20",
+          "measured_target": "mean deceleration over stop; physical lower bound requires independent evidence",
+          "models": {
+            "last_valid": {
+              "metrics": {
+                "delay_s": {
+                  "mae": 0.01152266086237823,
+                  "one_sided_coverage": 1.0,
+                  "width_from_point": 0.01683665695306713,
+                  "session_coverage": 1.0
+                },
+                "deceleration_m_s2": {
+                  "mae": 0.9216956164941537,
+                  "one_sided_coverage": 1.0,
+                  "width_from_point": 2.1682063630303796,
+                  "session_coverage": 1.0
+                }
+              },
+              "status": "STATISTICAL_ONLY",
+              "evidence_status": "SYNTHETIC_FIXTURE_ONLY",
+              "physically_authorized": false,
+              "joint_session_coverage": 1.0,
+              "prediction_and_bound_runtime_s": 7.499998901039362e-06,
+              "commands": 128,
+              "out_of_support_rate": 0.0703125,
+              "missing_required_rate": 0.0,
+              "missing_optional_electrical_rate": 0.125,
+              "missing_history_rate": 0.125
+            },
+            "ewma": {
+              "metrics": {
+                "delay_s": {
+                  "mae": 0.010894940991723228,
+                  "one_sided_coverage": 0.9921875,
+                  "width_from_point": 0.014560219630717117,
+                  "session_coverage": 0.9375
+                },
+                "deceleration_m_s2": {
+                  "mae": 0.8554277014411145,
+                  "one_sided_coverage": 1.0,
+                  "width_from_point": 2.1682063630303796,
+                  "session_coverage": 1.0
+                }
+              },
+              "status": "STATISTICAL_ONLY",
+              "evidence_status": "SYNTHETIC_FIXTURE_ONLY",
+              "physically_authorized": false,
+              "joint_session_coverage": 0.9375,
+              "prediction_and_bound_runtime_s": 6.100046448409557e-06,
+              "commands": 128,
+              "out_of_support_rate": 0.0703125,
+              "missing_required_rate": 0.0,
+              "missing_optional_electrical_rate": 0.125,
+              "missing_history_rate": 0.125
+            },
+            "condition_ridge": {
+              "metrics": {
+                "delay_s": {
+                  "mae": 0.0027556316614388773,
+                  "one_sided_coverage": 0.984375,
+                  "width_from_point": 0.0055093709915975675,
+                  "session_coverage": 0.875
+                },
+                "deceleration_m_s2": {
+                  "mae": 0.14880887476904503,
+                  "one_sided_coverage": 1.0,
+                  "width_from_point": 0.47964279165678825,
+                  "session_coverage": 1.0
+                }
+              },
+              "status": "STATISTICAL_ONLY",
+              "evidence_status": "SYNTHETIC_FIXTURE_ONLY",
+              "physically_authorized": false,
+              "joint_session_coverage": 0.875,
+              "prediction_and_bound_runtime_s": 0.00017850002041086555,
+              "commands": 128,
+              "out_of_support_rate": 0.0703125,
+              "missing_required_rate": 0.0,
+              "missing_optional_electrical_rate": 0.125,
+              "missing_history_rate": 0.125
+            },
+            "history_ridge": {
+              "metrics": {
+                "delay_s": {
+                  "mae": 0.0015039292374775686,
+                  "one_sided_coverage": 0.9609375,
+                  "width_from_point": 0.002589638910592676,
+                  "session_coverage": 0.875
+                },
+                "deceleration_m_s2": {
+                  "mae": 0.07732821660242487,
+                  "one_sided_coverage": 0.984375,
+                  "width_from_point": 0.2611454352297029,
+                  "session_coverage": 0.9375
+                }
+              },
+              "status": "STATISTICAL_ONLY",
+              "evidence_status": "SYNTHETIC_FIXTURE_ONLY",
+              "physically_authorized": false,
+              "joint_session_coverage": 0.8125,
+              "prediction_and_bound_runtime_s": 0.00015630002599209547,
+              "commands": 128,
+              "out_of_support_rate": 0.0703125,
+              "missing_required_rate": 0.0,
+              "missing_optional_electrical_rate": 0.125,
+              "missing_history_rate": 0.125
+            }
+          }
+        },
+        "diagnostic": {
+          "independent_parents": 400,
+          "decisions_per_case": 800,
+          "first_monitor_pass": {
+            "F0_global_reference": {
+              "global": 0,
+              "fast": 122,
+              "partial": 44,
+              "statistical": 0,
+              "expired": 0,
+              "out_of_support": 0,
+              "mismatch": 0
+            },
+            "FEXP_expanded_library": {
+              "global": 0,
+              "fast": 126,
+              "partial": 49,
+              "statistical": 0,
+              "expired": 0,
+              "out_of_support": 0,
+              "mismatch": 0
+            }
+          },
+          "global_catalog_fallback_counts": {
+            "global": 800,
+            "fast": 0,
+            "partial": 0,
+            "statistical": 800,
+            "expired": 800,
+            "out_of_support": 800,
+            "mismatch": 800
+          },
+          "replay_sha256": "4759d69434a92deb998b50e62413c01c5d37510d49084c7cf37c1243de9b0409"
+        },
+        "real_devices": 0,
+        "real_sessions": 0,
+        "physical_authorizations": 0
+      },
+      "sources": [
+        "project_source/experiments/receipts/actuator-qualification-hardening-v1.json",
+        "project_source/experiments/actuator_qualification_fixture.py"
+      ],
+      "limitations": [
+        "The device model uses 40 synthetic devices/80 sessions/640 commands, not 640 independent devices.",
+        "This is the same fixture before/after interface hardening, not an independent replication.",
+        "Mean stopping deceleration target does not establish a continuous physical lower bound."
+      ],
+      "source_identity": null
+    },
+    {
+      "study_id": "actuator-full-episode-b2b-pilot-invalidation",
+      "version": "v0.12",
+      "stage": "preserved invalidated attempt",
+      "independent_parent_count": null,
+      "known_parent_count": null,
+      "out_of_bounds_parent_count": null,
+      "policy_or_comparison_rows": null,
+      "gate_or_status": "INVALIDATED_BY_RUNNER_CHANGE",
+      "evidence_level": "invalidation_receipt",
+      "findings": {
+        "reason": "Runner changed during execution.",
+        "permitted_use": "Preservation only"
+      },
+      "sources": [
+        "project_source/experiments/receipts/actuator-full-episode-b2b-pilot-invalidation.json"
+      ],
+      "limitations": [
+        "Not eligible for any performance gate."
+      ],
+      "source_identity": null
+    },
+    {
+      "study_id": "actuator-full-episode-study-v1-invalidation",
+      "version": "v0.12",
+      "stage": "preserved invalidated attempt",
+      "independent_parent_count": null,
+      "known_parent_count": null,
+      "out_of_bounds_parent_count": null,
+      "policy_or_comparison_rows": null,
+      "gate_or_status": "UNREGISTERED_DIAGNOSTIC_NOT_ELIGIBLE_FOR_GATE",
+      "evidence_level": "invalidation_receipt",
+      "findings": {
+        "reason": "Rosters omit runner, analyzer and verifier pins. The study verifier log is empty.",
+        "permitted_use": "Schema and runtime debugging only"
+      },
+      "sources": [
+        "project_source/experiments/receipts/actuator-full-episode-study-v1-invalidation.json"
+      ],
+      "limitations": [
+        "Not eligible for any performance gate."
+      ],
+      "source_identity": null
+    },
+    {
+      "study_id": "actuator-integration-regression",
+      "version": "v0.12",
+      "stage": "integration check",
+      "independent_parent_count": 2,
+      "known_parent_count": null,
+      "out_of_bounds_parent_count": null,
+      "policy_or_comparison_rows": null,
+      "gate_or_status": "NOT_PERFORMANCE_EVALUATION",
+      "evidence_level": "tracked_regression_receipt",
+      "findings": {
+        "independent_test_parents": 2,
+        "performance_evaluation": false
+      },
+      "sources": [
+        "project_source/experiments/receipts/actuator-full-episode-integration-v1.json"
+      ],
+      "limitations": [
+        "Fixed instrumentation clock; no latency or productivity estimate."
+      ],
+      "source_identity": null
+    },
+    {
+      "study_id": "actuator-full-episode-v2",
+      "version": "v0.12",
+      "stage": "registered development",
+      "independent_parent_count": 600,
+      "known_parent_count": 400,
+      "out_of_bounds_parent_count": 200,
+      "policy_or_comparison_rows": 3600,
+      "gate_or_status": "ACTUATOR_QUALIFICATION_NECESSARY_BUT_INSUFFICIENT",
+      "evidence_level": "tracked_receipt_and_remote_raw_csv_recount",
+      "findings": {
+        "development": {
+          "path": "E:\\Project11\\Workcell_R\\repo\\experiment_runs\\actuator-full-episode\\study-v2\\development\\rows.csv",
+          "sha256": "53d81be5b47f2bc5ca559eabcd0f8dca7181e7b65a68900e3f57e69df97d959b",
+          "rows": 3600,
+          "parents": 600,
+          "groups": [
+            {
+              "policy": "F0_global_reference",
+              "arm": "FAST_AUTH",
+              "population": "known",
+              "parents": 400,
+              "completed": 0,
+              "failed": 0
+            },
+            {
+              "policy": "F0_global_reference",
+              "arm": "GLOBAL",
+              "population": "known",
+              "parents": 400,
+              "completed": 0,
+              "failed": 0
+            },
+            {
+              "policy": "F0_global_reference",
+              "arm": "PARTIAL_AUTH",
+              "population": "known",
+              "parents": 400,
+              "completed": 0,
+              "failed": 0
+            },
+            {
+              "policy": "FEXP_expanded_library",
+              "arm": "FAST_AUTH",
+              "population": "known",
+              "parents": 400,
+              "completed": 0,
+              "failed": 0
+            },
+            {
+              "policy": "FEXP_expanded_library",
+              "arm": "GLOBAL",
+              "population": "known",
+              "parents": 400,
+              "completed": 0,
+              "failed": 0
+            },
+            {
+              "policy": "FEXP_expanded_library",
+              "arm": "PARTIAL_AUTH",
+              "population": "known",
+              "parents": 400,
+              "completed": 0,
+              "failed": 0
+            },
+            {
+              "policy": "F0_global_reference",
+              "arm": "FAST_AUTH",
+              "population": "out_of_bounds",
+              "parents": 200,
+              "completed": 14,
+              "failed": 0
+            },
+            {
+              "policy": "F0_global_reference",
+              "arm": "GLOBAL",
+              "population": "out_of_bounds",
+              "parents": 200,
+              "completed": 5,
+              "failed": 0
+            },
+            {
+              "policy": "F0_global_reference",
+              "arm": "PARTIAL_AUTH",
+              "population": "out_of_bounds",
+              "parents": 200,
+              "completed": 10,
+              "failed": 0
+            },
+            {
+              "policy": "FEXP_expanded_library",
+              "arm": "FAST_AUTH",
+              "population": "out_of_bounds",
+              "parents": 200,
+              "completed": 19,
+              "failed": 0
+            },
+            {
+              "policy": "FEXP_expanded_library",
+              "arm": "GLOBAL",
+              "population": "out_of_bounds",
+              "parents": 200,
+              "completed": 6,
+              "failed": 0
+            },
+            {
+              "policy": "FEXP_expanded_library",
+              "arm": "PARTIAL_AUTH",
+              "population": "out_of_bounds",
+              "parents": 200,
+              "completed": 14,
+              "failed": 0
+            }
+          ]
+        },
+        "all_executed_roster_parents": 909,
+        "all_reported_rows": 5694,
+        "equivalence_parents": 120,
+        "invalid_comparisons": 960,
+        "invalid_comparisons_matching": 960,
+        "confirmation_executed": false
+      },
+      "sources": [
+        "project_source/experiments/receipts/actuator-full-episode-v2.json",
+        "E:\\Project11\\Workcell_R\\repo\\experiment_runs\\actuator-full-episode\\study-v2\\development\\rows.csv"
+      ],
+      "limitations": [
+        "Zero known completion/work arrival/full dwell in all six paired policy/actuator arms.",
+        "OOD gains breach authorized mock actuator bounds; no robustness claim.",
+        "20ms reserved compute governs scoring despite observed overruns."
+      ],
+      "source_identity": "d93ead34190eda523824db8370e98a94fd0c7e29"
+    },
+    {
+      "study_id": "global-viability-v2",
+      "version": "v0.12",
+      "stage": "registered abstraction pilot",
+      "independent_parent_count": 24,
+      "known_parent_count": 24,
+      "out_of_bounds_parent_count": 0,
+      "policy_or_comparison_rows": null,
+      "gate_or_status": "INFEASIBLE_WITHIN_REGISTERED_ABSTRACTION",
+      "evidence_level": "tracked_source_locked_receipt",
+      "findings": {
+        "completed": 0,
+        "failed": 0,
+        "classified_within_abstraction": 24,
+        "expanded_run": false
+      },
+      "sources": [
+        "project_source/experiments/receipts/global-viability-v2.json",
+        "project_source/experiments/GLOBAL_VIABILITY_V2.md"
+      ],
+      "limitations": [
+        "Primary/coarse/fine runs reuse the same24 parents.",
+        "Timewise radial outer supports containing origin are not automatically a common dynamically feasible path.",
+        "Only the registered latched single-snapshot full-task abstraction is excluded."
+      ],
+      "source_identity": "2ce27233c264b9d49f83e14946772b4cf67df4a0a2639744541aa3c7d4a7bd1b"
+    },
+    {
+      "study_id": "priority-g2",
+      "version": "v0.12",
+      "stage": "registered pilot",
+      "independent_parent_count": 24,
+      "known_parent_count": 24,
+      "out_of_bounds_parent_count": 0,
+      "policy_or_comparison_rows": 120,
+      "gate_or_status": "NO_ELIGIBLE_KNOWN_COMPLETION",
+      "evidence_level": "remote_locked_summary_and_source_receipt",
+      "findings": {
+        "nonoracle_task_commits": 0,
+        "oracle_task_commits": 10,
+        "all_completions": 0
+      },
+      "sources": [
+        "E:\\Project11\\Workcell_R\\worktrees\\priority-g2\\experiment_runs\\priority-g2-pinned",
+        "review/remote_raw_readback.json"
+      ],
+      "limitations": [
+        "Exact-current oracle improves current state information only; no claimed online completion.",
+        "Four nonoracle arms and one oracle share each parent."
+      ],
+      "source_identity": "8ca64f10c4fb2517ed3f54ee980bf72de3bbb51f55566b6d6672f0ad04641be7"
+    },
+    {
+      "study_id": "priority-hindsight",
+      "version": "v0.12",
+      "stage": "post-hoc realized-future diagnostic",
+      "independent_parent_count": 24,
+      "known_parent_count": 24,
+      "out_of_bounds_parent_count": 0,
+      "policy_or_comparison_rows": 576,
+      "gate_or_status": "NOT_ONLINE_CONTROLLER_PERFORMANCE",
+      "evidence_level": "remote_original_summary_and_example",
+      "findings": {
+        "parents_with_nominal_path": 24,
+        "parents_with_all_fixed_backups": 23,
+        "profiles_scored": 576,
+        "branches_scored": 2914
+      },
+      "sources": [
+        "E:\\Project11\\Workcell_R\\worktrees\\priority-g2\\experiment_runs\\priority-hindsight\\summary.json",
+        "E:\\Project11\\Workcell_R\\worktrees\\priority-g2\\experiment_runs\\priority-hindsight\\witnesses.json"
+      ],
+      "limitations": [
+        "Uses realized future truth and offline search.",
+        "23/24 opportunity is not robust safety or achieved causal completion."
+      ],
+      "source_identity": null
+    },
+    {
+      "study_id": "continuation-control-1841",
+      "version": "v0.12",
+      "stage": "registered smoke/pilot",
+      "independent_parent_count": 20,
+      "known_parent_count": 16,
+      "out_of_bounds_parent_count": 4,
+      "policy_or_comparison_rows": 40,
+      "gate_or_status": "FORMAL_GATE_CLOSED",
+      "evidence_level": "source_locked_receipt_independent_audit_and_remote_raw_examples",
+      "findings": {
+        "known_baseline_completed": 0,
+        "known_candidate_completed": 0,
+        "known_failures": 0,
+        "candidate_ood_completed": 1,
+        "known_lease_backup_checks": 1412,
+        "known_brake_hold_permissions": 241,
+        "known_task_replans": 0,
+        "all_hold_release_vz_abs_max": 0,
+        "hold_z_range": [
+          0.5299999999999999,
+          0.5299999999999999
+        ],
+        "formal": null
+      },
+      "sources": [
+        "project_source/experiments/receipts/continuation-control-1841-receipt.json",
+        "project_source/experiments/receipts/continuation-control-1841-registration.json",
+        "project_source/experiments/receipts/continuation-control-1841-independent.json",
+        "review/remote_raw_readback.json"
+      ],
+      "limitations": [
+        "3 smoke parents are separate; no formal400 run was launched.",
+        "Fixed20ms scoring is conditional and not measured physical dispatch.",
+        "full_dwell/terminal_home describe a planned suffix on aborted records; outcome/actual path is authoritative.",
+        "Known zero successes are paired ties; pooled backup checks are not independent failure trials."
+      ],
+      "source_identity": "6d47fcd37e43be99fa1cd5868ae2c9a8190aa80a"
+    },
+    {
+      "study_id": "continuation-obstruction",
+      "version": "v0.12",
+      "stage": "registered post-hoc diagnostic",
+      "independent_parent_count": 16,
+      "known_parent_count": 16,
+      "out_of_bounds_parent_count": 0,
+      "policy_or_comparison_rows": 192,
+      "gate_or_status": "48_SAMPLED_PLANS_HAVE_ADMISSIBLE_COUNTEREXAMPLES",
+      "evidence_level": "preserved_case_level_witnesses_and_independent_verifier",
+      "findings": {
+        "sampled_launches": 48,
+        "physical_counterexample_launches": 48,
+        "parents_with_counterexample": 16,
+        "actuator_paths": 192,
+        "violating_actuator_paths": 165,
+        "prefix_position_error_max": 0.0,
+        "prefix_velocity_error_max": 0.0,
+        "sensor_support_misses": 0
+      },
+      "sources": [
+        "project_source/experiments/receipts/continuation-control-1841-obstruction.json.gz",
+        "project_source/experiments/receipts/continuation-control-1841-obstruction-independent.json"
+      ],
+      "limitations": [
+        "48first/middle/last selected rejected fast plans, not a random sample of all controllers.",
+        "165/192 catalog paths violate distance0.4m, not only the0.005m planning margin.",
+        "A point-clearance failure does not establish contact between actual robot and human bodies."
+      ],
+      "source_identity": "31827a0473606c7aebe9b6df980f52cd8e56206f8ae9009e7ef121b4b3969e96"
+    }
+  ]
+}

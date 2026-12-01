@@ -1,0 +1,628 @@
+{
+  "source_path": "E:\\Project11\\Workcell_R\\releases\\v0.12.2\\portability_validation.json",
+  "access": "read-only remote file read",
+  "note": "Parsed JSON readback. This local serialization is not a byte-for-byte copy of the original file.",
+  "record": {
+    "ci": {
+      "main": {
+        "conclusion": "success",
+        "head": "92991b9f044c79bc12691cf5df63274d834cdb90",
+        "platforms": [
+          {
+            "archive_sha256": "8a99d2f5b6ad4aff891d0ac041f2ad7fb243f6ec30db0f944d5095d4fad74de4",
+            "baseline_counts": {
+              "checks": 28,
+              "files": 31
+            },
+            "baseline_status": "PASS",
+            "compiled_kernels": true,
+            "name": "validation-ubuntu-latest-python-3.13.14",
+            "portable_junit": {
+              "errors": 0,
+              "failures": 0,
+              "skipped": 0,
+              "testcase_elements": 36,
+              "tests": 36
+            },
+            "preflight_check_count": 15,
+            "preflight_status": "PASS",
+            "research_junit": {
+              "errors": 0,
+              "failures": 0,
+              "skipped": 0,
+              "testcase_elements": 230,
+              "tests": 239
+            }
+          },
+          {
+            "archive_sha256": "85a14dc65ec46f4da11da66f28c361b6c14683964a8997297f7ff82e1238b75b",
+            "baseline_counts": {
+              "checks": 28,
+              "files": 31
+            },
+            "baseline_status": "PASS",
+            "compiled_kernels": true,
+            "name": "validation-windows-latest-python-3.13.14",
+            "portable_junit": {
+              "errors": 0,
+              "failures": 0,
+              "skipped": 0,
+              "testcase_elements": 36,
+              "tests": 36
+            },
+            "preflight_check_count": 15,
+            "preflight_status": "PASS",
+            "research_junit": {
+              "errors": 0,
+              "failures": 0,
+              "skipped": 0,
+              "testcase_elements": 230,
+              "tests": 239
+            }
+          }
+        ],
+        "review_sha256": "9a397d9df441d5c262f300516da409d7b4c2bca52bf6d9f31ed5749a8f9dbfc3",
+        "run_id": "46505353161",
+        "url": "https://github.com/ReviveCoding/workcell-r/actions/runs/46505353161"
+      },
+      "tag": {
+        "conclusion": "success",
+        "head": "92991b9f044c79bc12691cf5df63274d834cdb90",
+        "platforms": [
+          {
+            "archive_sha256": "0dec7ad2420e12e30bd2a6cf34be22f2b243febe08890c762ca443b8ded5eb5b",
+            "baseline_counts": {
+              "checks": 28,
+              "files": 31
+            },
+            "baseline_status": "PASS",
+            "compiled_kernels": true,
+            "name": "validation-windows-latest-python-3.13.14",
+            "portable_junit": {
+              "errors": 0,
+              "failures": 0,
+              "skipped": 0,
+              "testcase_elements": 36,
+              "tests": 36
+            },
+            "preflight_check_count": 15,
+            "preflight_status": "PASS",
+            "research_junit": {
+              "errors": 0,
+              "failures": 0,
+              "skipped": 0,
+              "testcase_elements": 230,
+              "tests": 239
+            }
+          },
+          {
+            "archive_sha256": "523fd3b49a594127c7a2bce15fcd7f52a213a617046c5e1dbbcd06672089d578",
+            "baseline_counts": {
+              "checks": 28,
+              "files": 31
+            },
+            "baseline_status": "PASS",
+            "compiled_kernels": true,
+            "name": "validation-ubuntu-latest-python-3.13.14",
+            "portable_junit": {
+              "errors": 0,
+              "failures": 0,
+              "skipped": 0,
+              "testcase_elements": 36,
+              "tests": 36
+            },
+            "preflight_check_count": 15,
+            "preflight_status": "PASS",
+            "research_junit": {
+              "errors": 0,
+              "failures": 0,
+              "skipped": 0,
+              "testcase_elements": 230,
+              "tests": 239
+            }
+          }
+        ],
+        "review_sha256": "94dd206b142e55cb8d4569d4ca3ef524c330a6704c5ec234cba598e87fb3f9bf",
+        "run_id": "46507340322",
+        "url": "https://github.com/ReviveCoding/workcell-r/actions/runs/46507340322"
+      }
+    },
+    "created_utc": "2026-11-30T20:50:46.364709+00:00",
+    "limits": [
+      "The full portable archive, original Git objects/reference maps, raw historical logs, datasets and third-party binaries are not included in this public validation ZIP.",
+      "Windows and native relocation were tested on the original host at new paths; another computer was not tested.",
+      "Native libraries use -march=native and may require rebuilding for a different CPU.",
+      "Compatible Ubuntu 22.04 system libraries and build tools remain required; the kit is not an operating system image.",
+      "The final native permission fix has a targeted regression; the earlier full relocation used the recorded earlier helper hash.",
+      "No new scientific experiment, physical actuator qualification, end-to-end timing guarantee, or closed-loop completion claim is added."
+    ],
+    "native": {
+      "cpu_build_flags": {
+        "workspace/build/orb/CMakeFiles/ORB_SLAM3.dir/flags.make": {
+          "architecture_flag": "-march=native",
+          "sha256": "0b84826ce0a92c8f3f7897fcd191cfa61de58c3d31598fcba7a156932e709e50"
+        },
+        "workspace/build/orb/Thirdparty/g2o/CMakeFiles/g2o.dir/flags.make": {
+          "architecture_flag": "-march=native",
+          "sha256": "16330d92a41d4d383c7e19b6c592149c7f3403d71f965d081de9475af0531ad7"
+        }
+      },
+      "dependency_archive": {
+        "archive_sha256": "699fbf2c40e715044d52fe2b4bae60828cfdcde77c3ee3b7e28840f93eb7882d",
+        "entries": 63077,
+        "regular_bytes": 3005960164,
+        "regular_files": 60546,
+        "symbolic_links": 2531
+      },
+      "final_helper_full_relocation_repeated": false,
+      "final_helper_sha256": "ba0452f04ee3136880c22bcfb860d089fb70cbd965cc07e69472a829ca481da5",
+      "final_helper_targeted_permission_regression": "PASS",
+      "foreign_project_library_paths": 0,
+      "missing_dynamic_libraries": 0,
+      "native_replay_performed": false,
+      "offline_packages_verified": 248,
+      "original_relocation_helper_sha256": "d5cbc484c9c5d0b41f5934d78f27a8636b10e5799e2655c6182c6e2dfbb1a1f0",
+      "source_receipt_sha256": "2dc36bfea59e46bc5b559726fa3e9c05b650bc1f99502de555e2332ce2a24842",
+      "status": "PASS",
+      "workspace_archive": {
+        "bytes": 805163560,
+        "file": "continuation-workspace.tar.gz",
+        "sha256": "528fa047fa63df9eca2a539f0e4cf8bf15b67d6068c0e9a30165d2347454efab"
+      },
+      "workspace_verified_entries": 1992
+    },
+    "original_bundle": {
+      "advertised_head_count": 36,
+      "auxiliary_head_count": 14,
+      "auxiliary_head_map_sha256": "2ad8d3b120e0dc0a2b8e30e86b2a6e58db09c2e9114607b26c101baf2fd7f341",
+      "bundle_bytes": 2991651,
+      "bundle_sha256": "711f2a2d49e5ddb37e9e892d6bbb314b5e7c2976128e591199f85ba7b1271346",
+      "canonical_reference_count": 22,
+      "canonical_reference_map_sha256": "a06affe7ea82794e7be694c41c6f47984bd4f9b65fc43aa89f66a01473d0b866",
+      "original_bundle_bytes_and_mtime_unchanged": true,
+      "preserved_reference_count": 36,
+      "publication_scope": "Counts and hashes only; original Git objects and reference maps remain in the external kit.",
+      "source_receipt_sha256": "1ae9f695d7b1c67143eeaf6000ba85c54a4b843a1357707cbb40f1dad74102f2"
+    },
+    "original_copy": {
+      "bytes": 3014139398,
+      "files": 8083,
+      "groups": {
+        "checkpoint": {
+          "bytes": 525086813,
+          "files": 539
+        },
+        "datasets": {
+          "bytes": 2480909610,
+          "files": 7533
+        },
+        "original": {
+          "bytes": 8142975,
+          "files": 11
+        }
+      }
+    },
+    "portable_package": {
+      "archive": "Workcell_R_20261130_portable.zip",
+      "archive_bytes": 5890473923,
+      "archive_members_verified": 24737,
+      "archive_sha256": "c40d1e95e7e39d51bd8610a64bc5a96fd27d060dbfffe555b6f3fc5165a76072",
+      "kit_bytes": 6453796665,
+      "kit_files": 24736,
+      "manifest_sha256": "21827d44136a870cec4c52a72ef634ba907291389225443cfaadd77ba402f8d6",
+      "published_as_release_asset": false
+    },
+    "raw_evidence_preservation": {
+      "archive_members_verified": 4879,
+      "manifest_files": 4879,
+      "original_files_matched": 4879,
+      "pass": true,
+      "restored_files": 4879
+    },
+    "release": "v0.12.2",
+    "release_note_files": [
+      {
+        "name": "release-notes.md",
+        "sha256": "f8d984ad51e3d80096d31cf0ddf09f85db31ea5d2e5b2dca4aed4b28414769df"
+      }
+    ],
+    "resolved_issues": [
+      {
+        "failure_receipt_sha256": "b4c1da2b51be986599c74a19f4f281bb7f603d407c2945aa1d04ff0d288ff7c4",
+        "issue": "Git ownership checks on an exFAT transfer drive",
+        "resolution": "Repository-scoped process configuration; final complete Windows restoration passed.",
+        "resolution_receipt_sha256": "5669dcda0bf24ea8ba2683346218b0a8a1174dc523c61a19b27520194dd1c639"
+      },
+      {
+        "failure_receipt_sha256": "ad49b02ebe94c61f7fbffb3a32457f81615de2d554d9fb50252dcbcef5b0188b",
+        "issue": "Additional worktree HEAD entries in the original Git bundle",
+        "resolution": "Canonical refs and auxiliary commit roots retained; counts and hashes verified.",
+        "resolution_receipt_sha256": "1ae9f695d7b1c67143eeaf6000ba85c54a4b843a1357707cbb40f1dad74102f2"
+      },
+      {
+        "failure_receipt_sha256": "7dfa717629ad2d4533c800aa5654aba944bf31e0d4d5fd43527feb330ce2857b",
+        "issue": "Private validation editable-build temporary path reached 261 characters",
+        "resolution": "Failed attempt retained; remaining checks passed using a shorter temporary directory.",
+        "resolution_receipt_sha256": "fa19db3acaccab4e8895fdc61d94ef8648748fd77aae81898ade64f1c255e449"
+      },
+      {
+        "issue": "MSVC14 DLLs were private to the scikit-learn wheel",
+        "resolution": "Exact wheel bytes copied app-local; Numba-first compilation and module resolution passed.",
+        "resolution_receipt_sha256": "0c6b5e7e3203fe568c6b47fa3ccee07b89d771197de322d64e6ee50d0b579a4b"
+      },
+      {
+        "failure_receipt_sha256": "c63376b58754d9ea33089a1e8b1ca0fa76ec7c3fec849b004ca82d35ad444b10",
+        "issue": "Archived native runtime lacked the libcblas.so.3 SONAME",
+        "resolution": "Original matching library bytes added to the portable runtime; loader checks passed.",
+        "resolution_receipt_sha256": "89dd0448c831cf20c8b37a76d5c93d84c475d36f94acbbda17eaa460eb88befb"
+      },
+      {
+        "issue": "Transferred native executables can arrive without execute permission",
+        "resolution": "Final helper restores mode 0755 on destination copies; targeted regression preserved original bytes.",
+        "resolution_receipt_sha256": "4eee7ebd3d7159ee56c14bcc88fd6da33ae7b952693d6bcee4c6b9a3c8cc1fd6"
+      }
+    ],
+    "schema": "workcell-release-portability-validation-v1",
+    "source_commit": "92991b9f044c79bc12691cf5df63274d834cdb90",
+    "source_export": {
+      "all_members_verified": true,
+      "archive": "workcell-r-v0.12.2-source.zip",
+      "bytes": 3232889,
+      "files": 509,
+      "sha256": "29e19e4c034815b015bc421c740d6e1222b5d4580f80e3d741e74c10f9d48c14",
+      "source_commit": "92991b9f044c79bc12691cf5df63274d834cdb90",
+      "unchanged_research_files": 433
+    },
+    "source_manifest_sha256": "94a3a56c41345a979bc463fcfb12b29d665d37f885f79d037bb996429dd6b614",
+    "status": "PASS",
+    "windows_full_restore": {
+      "command_results": [
+        {
+          "log_sha256": "5d8dbcf8c8652dc5cf4b623f58930e1255c35a47b9a89e07eaa9e63a049b5651",
+          "name": "python-runtime",
+          "returncode": 0
+        },
+        {
+          "log_sha256": "15477f6b0cfd3127758d6d29b4598244a449d4086790fed8c63b7d18f046318a",
+          "name": "git-version",
+          "returncode": 0
+        },
+        {
+          "log_sha256": "2346505cc64765db195cd3fa43656ffcf8cdb62788e6bb5e745a5f93858a1203",
+          "name": "source-bundle-refs",
+          "returncode": 0
+        },
+        {
+          "log_sha256": "51b12dc4b3d3028609cc5c6409515409277cff0615279b6973def8c8cc76b6da",
+          "name": "source-clone",
+          "returncode": 0
+        },
+        {
+          "log_sha256": "92cd60b606812f3e8f6b9d6e4c6182142e33315fe0760ab421604de6277a05f4",
+          "name": "source-line-endings",
+          "returncode": 0
+        },
+        {
+          "log_sha256": "92cd60b606812f3e8f6b9d6e4c6182142e33315fe0760ab421604de6277a05f4",
+          "name": "source-long-paths",
+          "returncode": 0
+        },
+        {
+          "log_sha256": "92cd60b606812f3e8f6b9d6e4c6182142e33315fe0760ab421604de6277a05f4",
+          "name": "source-origin",
+          "returncode": 0
+        },
+        {
+          "log_sha256": "9bf5f29f5f5bfd791df77d024f028dc371f971d688bd780c91b3ff9aa66fa54d",
+          "name": "source-commit",
+          "returncode": 0
+        },
+        {
+          "log_sha256": "3d8dc030fc99796ecc3e83d858466ac61fbb5cac45b222169ea91a416c513a2e",
+          "name": "research-bundle-refs",
+          "returncode": 0
+        },
+        {
+          "log_sha256": "c4b626f0f050bc9e1aedfc0cd6f132a249af200f5ea212368008a59173453fef",
+          "name": "research-mirror",
+          "returncode": 0
+        },
+        {
+          "log_sha256": "92cd60b606812f3e8f6b9d6e4c6182142e33315fe0760ab421604de6277a05f4",
+          "name": "research-line-endings",
+          "returncode": 0
+        },
+        {
+          "log_sha256": "92cd60b606812f3e8f6b9d6e4c6182142e33315fe0760ab421604de6277a05f4",
+          "name": "research-long-paths",
+          "returncode": 0
+        },
+        {
+          "log_sha256": "b5b976030ed97361c46c0e0f8beb2450f6ad27876c3613f32fad4035c8a5b57b",
+          "name": "research-refs-before",
+          "returncode": 0
+        },
+        {
+          "log_sha256": "6880e5bab7c6ee7cb7f17cc2f4eb3a5ab9f4d111fe2b9c4936b4860e94173099",
+          "name": "research-head-object-1",
+          "returncode": 0
+        },
+        {
+          "log_sha256": "92cd60b606812f3e8f6b9d6e4c6182142e33315fe0760ab421604de6277a05f4",
+          "name": "research-archive-head-1",
+          "returncode": 0
+        },
+        {
+          "log_sha256": "6880e5bab7c6ee7cb7f17cc2f4eb3a5ab9f4d111fe2b9c4936b4860e94173099",
+          "name": "research-head-object-2",
+          "returncode": 0
+        },
+        {
+          "log_sha256": "92cd60b606812f3e8f6b9d6e4c6182142e33315fe0760ab421604de6277a05f4",
+          "name": "research-archive-head-2",
+          "returncode": 0
+        },
+        {
+          "log_sha256": "6880e5bab7c6ee7cb7f17cc2f4eb3a5ab9f4d111fe2b9c4936b4860e94173099",
+          "name": "research-head-object-3",
+          "returncode": 0
+        },
+        {
+          "log_sha256": "92cd60b606812f3e8f6b9d6e4c6182142e33315fe0760ab421604de6277a05f4",
+          "name": "research-archive-head-3",
+          "returncode": 0
+        },
+        {
+          "log_sha256": "6880e5bab7c6ee7cb7f17cc2f4eb3a5ab9f4d111fe2b9c4936b4860e94173099",
+          "name": "research-head-object-4",
+          "returncode": 0
+        },
+        {
+          "log_sha256": "92cd60b606812f3e8f6b9d6e4c6182142e33315fe0760ab421604de6277a05f4",
+          "name": "research-archive-head-4",
+          "returncode": 0
+        },
+        {
+          "log_sha256": "6880e5bab7c6ee7cb7f17cc2f4eb3a5ab9f4d111fe2b9c4936b4860e94173099",
+          "name": "research-head-object-5",
+          "returncode": 0
+        },
+        {
+          "log_sha256": "92cd60b606812f3e8f6b9d6e4c6182142e33315fe0760ab421604de6277a05f4",
+          "name": "research-archive-head-5",
+          "returncode": 0
+        },
+        {
+          "log_sha256": "6880e5bab7c6ee7cb7f17cc2f4eb3a5ab9f4d111fe2b9c4936b4860e94173099",
+          "name": "research-head-object-6",
+          "returncode": 0
+        },
+        {
+          "log_sha256": "92cd60b606812f3e8f6b9d6e4c6182142e33315fe0760ab421604de6277a05f4",
+          "name": "research-archive-head-6",
+          "returncode": 0
+        },
+        {
+          "log_sha256": "6880e5bab7c6ee7cb7f17cc2f4eb3a5ab9f4d111fe2b9c4936b4860e94173099",
+          "name": "research-head-object-7",
+          "returncode": 0
+        },
+        {
+          "log_sha256": "92cd60b606812f3e8f6b9d6e4c6182142e33315fe0760ab421604de6277a05f4",
+          "name": "research-archive-head-7",
+          "returncode": 0
+        },
+        {
+          "log_sha256": "6880e5bab7c6ee7cb7f17cc2f4eb3a5ab9f4d111fe2b9c4936b4860e94173099",
+          "name": "research-head-object-8",
+          "returncode": 0
+        },
+        {
+          "log_sha256": "92cd60b606812f3e8f6b9d6e4c6182142e33315fe0760ab421604de6277a05f4",
+          "name": "research-archive-head-8",
+          "returncode": 0
+        },
+        {
+          "log_sha256": "6880e5bab7c6ee7cb7f17cc2f4eb3a5ab9f4d111fe2b9c4936b4860e94173099",
+          "name": "research-head-object-9",
+          "returncode": 0
+        },
+        {
+          "log_sha256": "92cd60b606812f3e8f6b9d6e4c6182142e33315fe0760ab421604de6277a05f4",
+          "name": "research-archive-head-9",
+          "returncode": 0
+        },
+        {
+          "log_sha256": "6880e5bab7c6ee7cb7f17cc2f4eb3a5ab9f4d111fe2b9c4936b4860e94173099",
+          "name": "research-head-object-10",
+          "returncode": 0
+        },
+        {
+          "log_sha256": "92cd60b606812f3e8f6b9d6e4c6182142e33315fe0760ab421604de6277a05f4",
+          "name": "research-archive-head-10",
+          "returncode": 0
+        },
+        {
+          "log_sha256": "6880e5bab7c6ee7cb7f17cc2f4eb3a5ab9f4d111fe2b9c4936b4860e94173099",
+          "name": "research-head-object-11",
+          "returncode": 0
+        },
+        {
+          "log_sha256": "92cd60b606812f3e8f6b9d6e4c6182142e33315fe0760ab421604de6277a05f4",
+          "name": "research-archive-head-11",
+          "returncode": 0
+        },
+        {
+          "log_sha256": "6880e5bab7c6ee7cb7f17cc2f4eb3a5ab9f4d111fe2b9c4936b4860e94173099",
+          "name": "research-head-object-12",
+          "returncode": 0
+        },
+        {
+          "log_sha256": "92cd60b606812f3e8f6b9d6e4c6182142e33315fe0760ab421604de6277a05f4",
+          "name": "research-archive-head-12",
+          "returncode": 0
+        },
+        {
+          "log_sha256": "6880e5bab7c6ee7cb7f17cc2f4eb3a5ab9f4d111fe2b9c4936b4860e94173099",
+          "name": "research-head-object-13",
+          "returncode": 0
+        },
+        {
+          "log_sha256": "92cd60b606812f3e8f6b9d6e4c6182142e33315fe0760ab421604de6277a05f4",
+          "name": "research-archive-head-13",
+          "returncode": 0
+        },
+        {
+          "log_sha256": "6880e5bab7c6ee7cb7f17cc2f4eb3a5ab9f4d111fe2b9c4936b4860e94173099",
+          "name": "research-head-object-14",
+          "returncode": 0
+        },
+        {
+          "log_sha256": "92cd60b606812f3e8f6b9d6e4c6182142e33315fe0760ab421604de6277a05f4",
+          "name": "research-archive-head-14",
+          "returncode": 0
+        },
+        {
+          "log_sha256": "04fd498dbc000fa49bf8398646f5ab27aced91af00bb8d6683beec323733e661",
+          "name": "research-refs-pinned",
+          "returncode": 0
+        },
+        {
+          "log_sha256": "92cd60b606812f3e8f6b9d6e4c6182142e33315fe0760ab421604de6277a05f4",
+          "name": "research-remove-remote",
+          "returncode": 0
+        },
+        {
+          "log_sha256": "c9bd9b1f88afdb0fc67aa89ca979b845b2bd46e18ea65c411fb7a81af81bf27a",
+          "name": "research-worktree",
+          "returncode": 0
+        },
+        {
+          "log_sha256": "04fd498dbc000fa49bf8398646f5ab27aced91af00bb8d6683beec323733e661",
+          "name": "research-refs-after",
+          "returncode": 0
+        },
+        {
+          "log_sha256": "92cd60b606812f3e8f6b9d6e4c6182142e33315fe0760ab421604de6277a05f4",
+          "name": "research-remotes",
+          "returncode": 0
+        },
+        {
+          "log_sha256": "92cd60b606812f3e8f6b9d6e4c6182142e33315fe0760ab421604de6277a05f4",
+          "name": "create-environment",
+          "returncode": 0
+        },
+        {
+          "log_sha256": "1649b4c90619d749dceaf0339c04e6b5067ce2465a23d7a5c695476e9fdd3812",
+          "name": "install-locked-packages",
+          "returncode": 0
+        },
+        {
+          "log_sha256": "6334fbc29594fad15fedf95f2a00bf6445a128cc411b36b3f3a02ed01a3f24de",
+          "name": "install-project",
+          "returncode": 0
+        },
+        {
+          "log_sha256": "a139bbe47dccb855108358e169b9f4343be76293664cf507d7825f89e1c1116d",
+          "name": "dependency-check",
+          "returncode": 0
+        },
+        {
+          "log_sha256": "7eb83cb160463d54002512290ea392e7256c92d5134ac264781b52f9a33790e4",
+          "name": "installed-runtime",
+          "returncode": 0
+        }
+      ],
+      "compiled_kernels": true,
+      "copied_runtime_counts": {
+        "git": {
+          "all_copied_hashes_match_manifest": true,
+          "bytes": 425255054,
+          "files": 9514
+        },
+        "python": {
+          "all_copied_hashes_match_manifest": true,
+          "bytes": 102144282,
+          "files": 5828
+        }
+      },
+      "environment_rebuilt": true,
+      "jit_warmup_checked": true,
+      "kit_preserved": true,
+      "packages": {
+        "Pygments": "2.21.0",
+        "colorama": "0.4.6",
+        "iniconfig": "2.3.1",
+        "joblib": "1.5.3",
+        "llvmlite": "0.46.0",
+        "numba": "0.63.1",
+        "numpy": "2.3.5",
+        "packaging": "26.4",
+        "pandas": "2.2.3",
+        "pip": "26.3",
+        "pluggy": "1.7.0",
+        "pytest": "9.2.0",
+        "python-dateutil": "4.0.0",
+        "pytz": "2026.6",
+        "scikit-learn": "1.8.0",
+        "scipy": "1.17.0",
+        "setuptools": "84.2.1",
+        "threadpoolctl": "3.8.0",
+        "tzdata": "2026.6",
+        "wheel": "0.48.0",
+        "workcell-r-research": "0.12.2"
+      },
+      "source_commit": "92991b9f044c79bc12691cf5df63274d834cdb90",
+      "source_receipt_sha256": "5669dcda0bf24ea8ba2683346218b0a8a1174dc523c61a19b27520194dd1c639",
+      "status": "PASS"
+    },
+    "windows_separate_functional_validation": {
+      "all_msvc_runtime_modules_in_restored_workspace": true,
+      "baseline_files": 44,
+      "checks": [
+        {
+          "log_sha256": "eb9a85af1735f56dc90ff8410fce94fa7b685a441fa495835f0b5184fe180c0a",
+          "name": "native_kernel_runtime",
+          "returncode": 0
+        },
+        {
+          "log_sha256": "56b875b39f2fa59a3bbce811ae9e80bf2ebc5aba8f67deddc27b954cdafa0e19",
+          "name": "full_suite",
+          "returncode": 0
+        },
+        {
+          "log_sha256": "7043020623001d698e6331fca7625a9cbad62689af1ff3e3095c754d1bac48c2",
+          "name": "baseline",
+          "returncode": 0
+        },
+        {
+          "log_sha256": "fef852cb6b8235f9e8ecf31e418a979eeb788907bccd5f7ae0964f4cb2acfc35",
+          "name": "preflight",
+          "returncode": 0
+        }
+      ],
+      "compiled_kernel_names": [
+        "dual_sweep",
+        "forecast_lower"
+      ],
+      "locked_packages_verified": 20,
+      "msvc_runtime_module_names": [
+        "msvcp140-0f2ea95580b32bcfc81c235d5751ce78.dll",
+        "msvcp140-8f141b4454fa78db34bc1f28c571b4da.dll",
+        "msvcp140-a4c2229bdc2a2a630acdc095b4d86008.dll",
+        "msvcp140.dll",
+        "vcomp140.dll",
+        "vcruntime140.dll",
+        "vcruntime140_1.dll"
+      ],
+      "numba_first": true,
+      "relationship_to_release": "Earlier distribution tree used to validate the new environment; final source is tested separately by exact-head CI.",
+      "source_and_baseline_preserved": true,
+      "source_commit": "f1083a6a8a7e0455a7fefe9789639a263cd7d745",
+      "source_receipt_sha256": "fa19db3acaccab4e8895fdc61d94ef8648748fd77aae81898ade64f1c255e449",
+      "status": "WINDOWS_ENVIRONMENT_VALIDATION_PASS",
+      "subtests_passed": 9,
+      "tests_passed": 230
+    }
+  }
+}

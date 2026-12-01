@@ -1,0 +1,1123 @@
+{
+  "schema": "workcell-report-source-catalog-v1",
+  "as_of_date": "2026-11-30",
+  "time_zone": "America/New_York",
+  "repository_access": "private at published-release readback",
+  "repository_unchanged": true,
+  "sources": [
+    {
+      "id": "E01",
+      "title": "Project overview and results index",
+      "type": "project_source_or_record",
+      "source_version": "v0.12.2 distribution; study-specific commits in the records",
+      "link": "https://github.com/ReviveCoding/workcell-r/blob/v0.12.2/README.md",
+      "files": [
+        {
+          "path_absolute": "project_source/README.md",
+          "bytes": 8001,
+          "sha256_raw": "a3ed44c8944c56d1c8f2047ca301cff977159b0634ed3873516f4b4544e0517b"
+        },
+        {
+          "path_absolute": "project_source/docs/RESULTS_INDEX.md",
+          "bytes": 1831,
+          "sha256_raw": "b3d40aacce39ce6def76dfc62d16741685a672b0982b17103c11001548d3054b"
+        }
+      ],
+      "inspection_scope": "",
+      "limitations": ""
+    },
+    {
+      "id": "E02",
+      "title": "Frozen global benchmark and development counterfactual",
+      "type": "project_source_or_record",
+      "source_version": "v0.12.2 distribution; study-specific commits in the records",
+      "link": "https://github.com/ReviveCoding/workcell-r/blob/v0.12.2/docs/BASELINE_FACTS.md",
+      "files": [
+        {
+          "path_absolute": "project_source/docs/BASELINE_FACTS.md",
+          "bytes": 2098,
+          "sha256_raw": "55b32a3be29d14aca0286d5a481935e640d061799108860da524fcc071d2c686"
+        },
+        {
+          "path_absolute": "project_source/configs/frozen_v12_global_g2.json",
+          "bytes": 655,
+          "sha256_raw": "0947946eed88e7b5dc3bfbe4edadf5498100d3af0a8f28f3c74f54c4bed4a23b"
+        },
+        {
+          "path_absolute": "project_source/baselines/v0.12_g2_extended/reports/Workcell_R_v12_G2_Extended_Experiment_Report_KO.md",
+          "bytes": 10803,
+          "sha256_raw": "1aa8489f15350697d8b26dc6273d9b604a825f78a245584cadaecce2da2044d8"
+        },
+        {
+          "path_absolute": "project_source/baselines/v0.12_g2_extended/results/g2_feasibility_formal/feasibility_rows.csv",
+          "bytes": 143348,
+          "sha256_raw": "c9d5522b3980f5ebe729abf527aa277bf4d477b0f118fb9ca7bf6b1f77c9c9a9"
+        }
+      ],
+      "inspection_scope": "Frozen docs/config/rows inspected and reaggregated. Detailed raw comparisons in A02/A05.",
+      "limitations": ""
+    },
+    {
+      "id": "E03",
+      "title": "Causal control and admissible obstruction witnesses",
+      "type": "project_source_or_record",
+      "source_version": "v0.12.2 distribution; study-specific commits in the records",
+      "link": "https://github.com/ReviveCoding/workcell-r/blob/v0.12.2/docs/CONTINUATION_CONTROL_20261130.md",
+      "files": [
+        {
+          "path_absolute": "project_source/docs/CONTINUATION_CONTROL_20261130.md",
+          "bytes": 11872,
+          "sha256_raw": "2537424e6e8b078af0c0b4e59001d4bc8e53cd19f81b632574bf90db5fbe0a42"
+        },
+        {
+          "path_absolute": "project_source/experiments/receipts/continuation-control-1841-receipt.json",
+          "bytes": 9949,
+          "sha256_raw": "a11d8685c29e27de097258af0a660a5941d002970ef16951f3baa33a37c11185"
+        },
+        {
+          "path_absolute": "project_source/experiments/receipts/continuation-control-1841-independent.json",
+          "bytes": 277,
+          "sha256_raw": "5a57c308817c90c9c09301b461bbaff1459cbb457305e69eda39b5e1811332d8"
+        },
+        {
+          "path_absolute": "project_source/experiments/receipts/continuation-control-1841-obstruction-independent.json",
+          "bytes": 80459,
+          "sha256_raw": "7399a5829587f677e936f3737733f687a9f923b803cc8d3f635086b0e35b406e"
+        },
+        {
+          "path_absolute": "project_source/experiments/receipts/continuation-control-1841-obstruction-attempts.json",
+          "bytes": 3183,
+          "sha256_raw": "05e07280cefa19f9d343948d285a66593d8ea1f756cc74de56336791f6352ebb"
+        }
+      ],
+      "inspection_scope": "Report, receipts, independent verifier scope and selected raw readback.",
+      "limitations": "Synthetic reserved clock; sampled rejected plans; no external physical study."
+    },
+    {
+      "id": "E04",
+      "title": "Corrected native RGB-D matrix",
+      "type": "project_source_or_record",
+      "source_version": "v0.12.2 distribution; study-specific commits in the records",
+      "link": "https://github.com/ReviveCoding/workcell-r/blob/v0.12.2/docs/NATIVE_CONTINUATION_20261130.md",
+      "files": [
+        {
+          "path_absolute": "project_source/docs/NATIVE_CONTINUATION_20261130.md",
+          "bytes": 12944,
+          "sha256_raw": "c0f947520c4658734883953162b3419373c0153003f96036f277aa484a879d5e"
+        },
+        {
+          "path_absolute": "project_source/docs/NATIVE_CONTINUATION_RESULTS_20261130.json",
+          "bytes": 21424,
+          "sha256_raw": "d1f76c45e6b79ff6d0de75c32b86f8b2587f7f7673b2842d06c50f69acf56e05"
+        }
+      ],
+      "inspection_scope": "60-run results, code/packet/audit and selected raw records, source/hash readback.",
+      "limitations": "Two scenes; shared host; task-frame readiness null."
+    },
+    {
+      "id": "E05",
+      "title": "Held-out serial timing and software watchdog",
+      "type": "project_source_or_record",
+      "source_version": "v0.12.2 distribution; study-specific commits in the records",
+      "link": "https://github.com/ReviveCoding/workcell-r/blob/v0.12.2/experiments/CONTINUATION_TIMING.md",
+      "files": [
+        {
+          "path_absolute": "project_source/experiments/CONTINUATION_TIMING.md",
+          "bytes": 10281,
+          "sha256_raw": "4d22370b33afaa6c4350fce1c7d200a85537f25620659131dd720dc575030fff"
+        },
+        {
+          "path_absolute": "project_source/experiments/receipts/continuation-timing-v2.json",
+          "bytes": 16077,
+          "sha256_raw": "147fe3fc8e83c170b974feafb980356935b6d03cccedc9f3e6937fbf716c6206"
+        },
+        {
+          "path_absolute": "project_source/experiments/registrations/continuation-timing-v2.json",
+          "bytes": 28332,
+          "sha256_raw": "aade3b36d20faafb522f6527f1b7d68f068a6bdb654860c3625c9c57f7b98e32"
+        }
+      ],
+      "inspection_scope": "Registered warm paired outcomes, preserved timings, independent recount and physical intake.",
+      "limitations": "12 parents; no physical dispatch measurements."
+    },
+    {
+      "id": "E06",
+      "title": "Secondary prepared/prefix/watchdog/batch timing readback",
+      "type": "preparation_audit",
+      "source_version": null,
+      "link": "review/secondary_timing_readback.json",
+      "files": [
+        {
+          "path_absolute": "review/secondary_timing_readback.json",
+          "bytes": 56100,
+          "sha256_raw": "d9a4f0e517e623a81da4e5d6832325d294209427928fe1ee41fda7c81e9924c6"
+        }
+      ],
+      "inspection_scope": "Original remote JSON and raw percentile/digest recount. Exact remote paths/hashes embedded.",
+      "limitations": "Separate source/host/sample scopes; do not compose speedups."
+    },
+    {
+      "id": "E07",
+      "title": "Published release and portability readback",
+      "type": "preparation_audit",
+      "source_version": null,
+      "link": "https://github.com/ReviveCoding/workcell-r/releases/tag/v0.12.2",
+      "files": [
+        {
+          "path_absolute": "evidence/readback_published_release_receipt.json",
+          "bytes": 3838,
+          "sha256_raw": "969a2d0e1ef7ca8c924c3a477e15079a6a1f31e8c2fe0722cdc6241283df36dc"
+        },
+        {
+          "path_absolute": "evidence/readback_portability_validation.json",
+          "bytes": 24145,
+          "sha256_raw": "6f599ff599cf9b3844ececd33a78533c5606dd1aada408ae5f61f961db77fc3b"
+        },
+        {
+          "path_absolute": "evidence/readback_portable_archive_receipt.json",
+          "bytes": 991,
+          "sha256_raw": "97ee6f44913d7b18559e666d2dce6936de935d6f2d0143906695c5d72ad699aa"
+        }
+      ],
+      "inspection_scope": "Read-only parsed copies of E-drive original release/restore receipts.",
+      "limitations": "Local JSON serialization differs from original bytes; original asset hashes are retained. Original host at new paths only."
+    },
+    {
+      "id": "E08",
+      "title": "Claim boundaries and current research plan",
+      "type": "project_source_or_record",
+      "source_version": "v0.12.2 distribution; study-specific commits in the records",
+      "link": "https://github.com/ReviveCoding/workcell-r/blob/v0.12.2/docs/CLAIM_BOUNDARIES.md",
+      "files": [
+        {
+          "path_absolute": "project_source/docs/CLAIM_BOUNDARIES.md",
+          "bytes": 2867,
+          "sha256_raw": "6b473ad6c84c8924d3264e48940303527a63064935f761bc7d839c646fd31b91"
+        },
+        {
+          "path_absolute": "project_source/docs/NEXT_RESEARCH_PLAN.md",
+          "bytes": 4004,
+          "sha256_raw": "ee77f7d40015af6248b11c1c4624e4acea8083bb6f6d021b448a2cedb166d86c"
+        }
+      ],
+      "inspection_scope": "",
+      "limitations": ""
+    },
+    {
+      "id": "E09",
+      "title": "Registered snapshot viability abstraction",
+      "type": "project_source_or_record",
+      "source_version": "v0.12.2 distribution; study-specific commits in the records",
+      "link": "https://github.com/ReviveCoding/workcell-r/blob/v0.12.2/experiments/GLOBAL_VIABILITY_V2.md",
+      "files": [
+        {
+          "path_absolute": "project_source/experiments/GLOBAL_VIABILITY_V2.md",
+          "bytes": 13621,
+          "sha256_raw": "4c0de967ceee4a5edd1c3548d14a0dbd0077c1a500a1d17ee592a624aa91515d"
+        },
+        {
+          "path_absolute": "project_source/experiments/receipts/global-viability-v2.json",
+          "bytes": 42484,
+          "sha256_raw": "d6edb4df4ef7068f0e21115f2f4b69d56a5383e9aaf0b637626d71d11b3725b5"
+        }
+      ],
+      "inspection_scope": "",
+      "limitations": ""
+    },
+    {
+      "id": "E10",
+      "title": "Actuator fixture, integration and full-episode study",
+      "type": "project_source_or_record",
+      "source_version": "v0.12.2 distribution; study-specific commits in the records",
+      "link": "https://github.com/ReviveCoding/workcell-r/blob/v0.12.2/experiments/ACTUATOR_FULL_EPISODE.md",
+      "files": [
+        {
+          "path_absolute": "project_source/experiments/ACTUATOR_FULL_EPISODE.md",
+          "bytes": 9311,
+          "sha256_raw": "e78b4df7c57e31592a336695eb4ae2a17a2c50001f90afeaa64e53fd105d5ef6"
+        },
+        {
+          "path_absolute": "project_source/experiments/receipts/actuator-qualification-hardening-v1.json",
+          "bytes": 8603,
+          "sha256_raw": "bca82e93e11924149f4d90c909df2a83e879234ae04b3e90d7fe385ce36e24c1"
+        },
+        {
+          "path_absolute": "project_source/experiments/receipts/actuator-full-episode-integration-v1.json",
+          "bytes": 1676,
+          "sha256_raw": "050e5420a91e0a4dd873004d4bd0f469920fa8a791e3985f308ddac50d33aa84"
+        },
+        {
+          "path_absolute": "project_source/experiments/receipts/actuator-full-episode-v2.json",
+          "bytes": 468271,
+          "sha256_raw": "cf26c2a136905c3601c3f2ba9af17e2577c055e6a389fdc01c7f6b601dcec6cc"
+        }
+      ],
+      "inspection_scope": "Synthetic device split, regression/coverage, full-episode receipt and remote raw development CSV.",
+      "limitations": "Real devices/sessions/physical authorizations all zero."
+    },
+    {
+      "id": "E11",
+      "title": "Known-parent first-rejection attribution",
+      "type": "project_source_or_record",
+      "source_version": "v0.12.2 distribution; study-specific commits in the records",
+      "link": "https://github.com/ReviveCoding/workcell-r/blob/v0.12.2/experiments/MARGIN_ATTRIBUTION.md",
+      "files": [
+        {
+          "path_absolute": "project_source/experiments/MARGIN_ATTRIBUTION.md",
+          "bytes": 7108,
+          "sha256_raw": "ea2797d2439af4fde3f0211b1dc0bea12ff7782f41ef54fda9fcf76a7df9dcf6"
+        },
+        {
+          "path_absolute": "project_source/experiments/receipts/g2-known-margin-attribution-v1.json",
+          "bytes": 5989,
+          "sha256_raw": "7894f8986261ab8e538b57ce37e6c1383f46f8cf989a826687de6f767b614f9b"
+        }
+      ],
+      "inspection_scope": "",
+      "limitations": ""
+    },
+    {
+      "id": "E12",
+      "title": "Retained invalidated actuator attempts",
+      "type": "project_source_or_record",
+      "source_version": "v0.12.2 distribution; study-specific commits in the records",
+      "link": "https://github.com/ReviveCoding/workcell-r/blob/v0.12.2/experiments/receipts/actuator-full-episode-b2b-pilot-invalidation.json",
+      "files": [
+        {
+          "path_absolute": "project_source/experiments/receipts/actuator-full-episode-b2b-pilot-invalidation.json",
+          "bytes": 456,
+          "sha256_raw": "bd86247e689c66928ed8f1504646a628dd48c184bc0dba71af5f4c1234a1c001"
+        },
+        {
+          "path_absolute": "project_source/experiments/receipts/actuator-full-episode-study-v1-invalidation.json",
+          "bytes": 538,
+          "sha256_raw": "d125d3b8f8337b1b35e876cae59ba0af91edad86681ffd7a3f0a5d5042e1551a"
+        }
+      ],
+      "inspection_scope": "",
+      "limitations": ""
+    },
+    {
+      "id": "H06",
+      "title": "Workcell_R_Initial_Results_KO.md",
+      "type": "original_project_report",
+      "source_version": null,
+      "link": "https://github.com/ReviveCoding/workcell-r/blob/main/docs/reports/evidence/library/Workcell_R_Initial_Results_KO.md",
+      "files": [
+        {
+          "path_absolute": "evidence/library/Workcell_R_Initial_Results_KO.md",
+          "bytes": 29952,
+          "sha256_raw": "10f5763de453f30b83badf3dc175cd9e0d06dbc31d349df42995d7bca635a809"
+        }
+      ],
+      "inspection_scope": "Corrected original v0.6 report plus original archived prediction recount.",
+      "limitations": "Trained weights not persisted.",
+      "original_file_id": "file_000000007bb881f687cdeccce8913812"
+    },
+    {
+      "id": "H07",
+      "title": "Workcell_R_v07_Improvement_Report_KO.md",
+      "type": "original_project_report",
+      "source_version": null,
+      "link": "https://github.com/ReviveCoding/workcell-r/blob/main/docs/reports/evidence/library/Workcell_R_v07_Improvement_Report_KO.md",
+      "files": [
+        {
+          "path_absolute": "evidence/library/Workcell_R_v07_Improvement_Report_KO.md",
+          "bytes": 35572,
+          "sha256_raw": "6ccab9955fe59abe6882c184e8af47f6f87cdd5a44c6cebaf7879d95d4eb93b5"
+        }
+      ],
+      "inspection_scope": "Corrected original report, risk/spatial NPZ recount, stored protocol and results.",
+      "limitations": "",
+      "original_file_id": "file_000000007ff481f584b52925f1c04ef6"
+    },
+    {
+      "id": "H08",
+      "title": "Workcell_R_v08_Development_Report_KO.md",
+      "type": "original_project_report",
+      "source_version": null,
+      "link": "https://github.com/ReviveCoding/workcell-r/blob/main/docs/reports/evidence/library/Workcell_R_v08_Development_Report_KO.md",
+      "files": [
+        {
+          "path_absolute": "evidence/library/Workcell_R_v08_Development_Report_KO.md",
+          "bytes": 32417,
+          "sha256_raw": "d33c4f25d645c02c8402459cacd495456e6ed5619264e6466fd0b4f640f03293"
+        }
+      ],
+      "inspection_scope": "Corrected original report and original CSV/NPZ/source-pin/split audit.",
+      "limitations": "",
+      "original_file_id": "file_00000000a3dc81f7b32332639c55b73f"
+    },
+    {
+      "id": "H09",
+      "title": "Workcell_R_v09_Development_Report_KO_2026-11-26.md",
+      "type": "original_project_report",
+      "source_version": null,
+      "link": "https://github.com/ReviveCoding/workcell-r/blob/main/docs/reports/evidence/library/Workcell_R_v09_Development_Report_KO_2026-11-26.md",
+      "files": [
+        {
+          "path_absolute": "evidence/library/Workcell_R_v09_Development_Report_KO_2026-11-26.md",
+          "bytes": 50974,
+          "sha256_raw": "cff138c5750b254eaf51ef0469f14a1f78518a62d667448399c20a2210a6c214"
+        }
+      ],
+      "inspection_scope": "Corrected original report; final outcome CSV preserved in v0.11 archive reaggregated.",
+      "limitations": "Full v0.9 archive/split/source pin not rechecked this turn.",
+      "original_file_id": "file_00000000224081f58c9c7e74c34bf5c7"
+    },
+    {
+      "id": "H10",
+      "title": "Workcell_R_v10_Improvement_Verification_KO.md",
+      "type": "original_project_report",
+      "source_version": null,
+      "link": "https://github.com/ReviveCoding/workcell-r/blob/main/docs/reports/evidence/library/Workcell_R_v10_Improvement_Verification_KO.md",
+      "files": [
+        {
+          "path_absolute": "evidence/library/Workcell_R_v10_Improvement_Verification_KO.md",
+          "bytes": 98101,
+          "sha256_raw": "331073ec9f9d9f309caaee88ee24eb996a1fc079e7607eb8946dca959902908d"
+        }
+      ],
+      "inspection_scope": "Corrected original report and original final rows, source and split audit.",
+      "limitations": "",
+      "original_file_id": "file_000000000bc881f5909d29acdfad512e"
+    },
+    {
+      "id": "H11",
+      "title": "Workcell_R_v11_Development_Verification_KO.md",
+      "type": "original_project_report",
+      "source_version": null,
+      "link": "https://github.com/ReviveCoding/workcell-r/blob/main/docs/reports/evidence/library/Workcell_R_v11_Development_Verification_KO.md",
+      "files": [
+        {
+          "path_absolute": "evidence/library/Workcell_R_v11_Development_Verification_KO.md",
+          "bytes": 38991,
+          "sha256_raw": "a80370bfb875f9d24afab6332c9ccfbf2e9ae5c7ce802b2ed69f201ae9b3a259"
+        }
+      ],
+      "inspection_scope": "Corrected original report and final rows, CI and certification endpoints.",
+      "limitations": "",
+      "original_file_id": "file_00000000b0d882129cc8135af304ff6c"
+    },
+    {
+      "id": "D12",
+      "title": "Workcell_R_v12_Development_Design_KO.md",
+      "type": "original_project_report",
+      "source_version": null,
+      "link": "https://github.com/ReviveCoding/workcell-r/blob/main/docs/reports/evidence/library/Workcell_R_v12_Development_Design_KO.md",
+      "files": [
+        {
+          "path_absolute": "evidence/library/Workcell_R_v12_Development_Design_KO.md",
+          "bytes": 48663,
+          "sha256_raw": "c7c4438e68e0457db303c48998f3496e6a2580b5b65aa69b16ebf64ef6478baf"
+        }
+      ],
+      "inspection_scope": "Design document compared with actual code and performed studies.",
+      "limitations": "Planned targets/methods are not all implemented or evaluated.",
+      "original_file_id": "file_00000000d3ac821281234f963fcb4bf2"
+    },
+    {
+      "id": "D13",
+      "title": "Workcell_R_v12_G0-G2_Execution_Report_KO.md",
+      "type": "original_project_report",
+      "source_version": null,
+      "link": "https://github.com/ReviveCoding/workcell-r/blob/main/docs/reports/evidence/library/Project/Workcell_R_v12_G0-G2_Execution_Report_KO.md",
+      "files": [
+        {
+          "path_absolute": "evidence/library/Project/Workcell_R_v12_G0-G2_Execution_Report_KO.md",
+          "bytes": 6377,
+          "sha256_raw": "4ae2872009eeaa528db43e5d525533ff3ae903ca134dc06dbc191f49705b5a5e"
+        }
+      ],
+      "inspection_scope": "Recorded early v0.12 execution report; later frozen extended baseline takes precedence for current G2.",
+      "limitations": "",
+      "original_file_id": "file_000000007e808212bde7687dbfa6dc92"
+    },
+    {
+      "id": "A01",
+      "title": "Early prediction/coverage/spatial recount",
+      "type": "preparation_audit",
+      "source_version": null,
+      "link": "review/early_evidence_recount.json",
+      "files": [
+        {
+          "path_absolute": "review/early_evidence_recount.json",
+          "bytes": 181629,
+          "sha256_raw": "98ea6f47f0d3d1e90567f52aacba2d2f7a016e7aa55478bbca15949d97ef54d5"
+        }
+      ],
+      "inspection_scope": "",
+      "limitations": ""
+    },
+    {
+      "id": "A02",
+      "title": "v0.10/v0.11 and frozen baseline raw row audit",
+      "type": "preparation_audit",
+      "source_version": null,
+      "link": "review/preserved_rows_audit.json",
+      "files": [
+        {
+          "path_absolute": "review/preserved_rows_audit.json",
+          "bytes": 1224991,
+          "sha256_raw": "df20683050db973b2038ae75dd3ec15f8d2b6f5aec032a2e1a25eaaaf9d00153"
+        }
+      ],
+      "inspection_scope": "",
+      "limitations": ""
+    },
+    {
+      "id": "A03",
+      "title": "v0.9 final outcomes and historical queries/CI/certificates",
+      "type": "preparation_audit",
+      "source_version": null,
+      "link": "review/historical_supplement.json",
+      "files": [
+        {
+          "path_absolute": "review/historical_supplement.json",
+          "bytes": 613345,
+          "sha256_raw": "c6cd9362c81849b7f70a5c784a79b456e3f0fd8111e3917764c394024c1e0bb2"
+        }
+      ],
+      "inspection_scope": "",
+      "limitations": ""
+    },
+    {
+      "id": "A04",
+      "title": "v0.8 source/split/label/cost audit",
+      "type": "preparation_audit",
+      "source_version": null,
+      "link": "review/v08_preserved_audit.json",
+      "files": [
+        {
+          "path_absolute": "review/v08_preserved_audit.json",
+          "bytes": 33845,
+          "sha256_raw": "093e3c7f5030cc8c5ac99b08b260dcfb0c3b23bc83bc8a32104d31c0c3f288dd"
+        }
+      ],
+      "inspection_scope": "",
+      "limitations": ""
+    },
+    {
+      "id": "A05",
+      "title": "Control experiment registry and evidence",
+      "type": "preparation_audit",
+      "source_version": null,
+      "link": "review/experiment_evidence.json",
+      "files": [
+        {
+          "path_absolute": "review/experiment_evidence.json",
+          "bytes": 143720,
+          "sha256_raw": "e716665e3780ab8ebc7d579b5a2f657102a11fffbc67f5d9af4be26c248ebd03"
+        }
+      ],
+      "inspection_scope": "",
+      "limitations": ""
+    },
+    {
+      "id": "A06",
+      "title": "Methods implementation evidence: 97 claims / 49 files",
+      "type": "preparation_audit",
+      "source_version": null,
+      "link": "review/methods_evidence.json",
+      "files": [
+        {
+          "path_absolute": "review/methods_evidence.json",
+          "bytes": 150166,
+          "sha256_raw": "8e03d5191ed3456272b535221a849c5b0c87f8a6aaa4b845b25366214f859344"
+        }
+      ],
+      "inspection_scope": "",
+      "limitations": ""
+    },
+    {
+      "id": "A07",
+      "title": "Native technical/source/metric review",
+      "type": "preparation_audit",
+      "source_version": null,
+      "link": "review/native_related_work.md",
+      "files": [
+        {
+          "path_absolute": "review/native_related_work.md",
+          "bytes": 40451,
+          "sha256_raw": "cd8fb47545dc8332417ee943b796b0dd218813c1a5e6e35e23b2ef983798d11d"
+        }
+      ],
+      "inspection_scope": "",
+      "limitations": ""
+    },
+    {
+      "id": "A09",
+      "title": "Illustrative preserved raw cases",
+      "type": "preparation_audit",
+      "source_version": null,
+      "link": "review/representative_cases.json",
+      "files": [
+        {
+          "path_absolute": "review/representative_cases.json",
+          "bytes": 148428,
+          "sha256_raw": "cd90db42f0d14e5c0815acfc93d3c9c07f2650ca13eb06acea46efe65aaeca65"
+        }
+      ],
+      "inspection_scope": "",
+      "limitations": ""
+    },
+    {
+      "id": "A11",
+      "title": "Secondary remote control and actuator readback",
+      "type": "preparation_audit",
+      "source_version": null,
+      "link": "review/remote_raw_readback.json",
+      "files": [
+        {
+          "path_absolute": "review/remote_raw_readback.json",
+          "bytes": 18535,
+          "sha256_raw": "393ddf22402ca25e3cca5b9b7359c10fe18aa8768e3c46f20ce1ac64667553aa"
+        }
+      ],
+      "inspection_scope": "",
+      "limitations": ""
+    },
+    {
+      "id": "A08",
+      "title": "Inventory of 509 tracked source files",
+      "type": "preparation_audit",
+      "source_version": null,
+      "link": "evidence/source_inventory.json",
+      "files": [
+        {
+          "path_absolute": "evidence/source_inventory.json",
+          "bytes": 107648,
+          "sha256_raw": "c8c079aae4e89f8294faeb04e4f5c2cc2d6cda1c4769b6569258d974af234e6e"
+        }
+      ],
+      "inspection_scope": "",
+      "limitations": ""
+    },
+    {
+      "id": "C01",
+      "title": "Causal state bounds and geometry",
+      "type": "project_source_or_record",
+      "source_version": "v0.12.2 distribution; study-specific commits in the records",
+      "link": "https://github.com/ReviveCoding/workcell-r/blob/v0.12.2/src/workcell_r_v12/state_bounds.py",
+      "files": [
+        {
+          "path_absolute": "project_source/src/workcell_r_v12/state_bounds.py",
+          "bytes": 3677,
+          "sha256_raw": "502f24f917440b818d1d656b9dbfc13fd11023f48fe84ee6fa307877290d0f77"
+        },
+        {
+          "path_absolute": "project_source/src/workcell_r_v10/state_bounds.py",
+          "bytes": 12152,
+          "sha256_raw": "55c4185989babd063382a374975a8f6b9b5a56d6ab1a00a17a092918e0f82c34"
+        },
+        {
+          "path_absolute": "project_source/src/workcell_r_v12/geometry.py",
+          "bytes": 13666,
+          "sha256_raw": "c1b0a64d0ce7e6841477706af6e7d37d76ffe33c989dd6da62eb112ab495a383"
+        }
+      ],
+      "inspection_scope": "Detailed function/range/hash references in A06.",
+      "limitations": ""
+    },
+    {
+      "id": "C02",
+      "title": "Motion, continuous guard and permit contract",
+      "type": "project_source_or_record",
+      "source_version": "v0.12.2 distribution; study-specific commits in the records",
+      "link": "https://github.com/ReviveCoding/workcell-r/blob/v0.12.2/src/workcell_r_v12/supervisor.py",
+      "files": [
+        {
+          "path_absolute": "project_source/src/workcell_r_v12/supervisor.py",
+          "bytes": 11148,
+          "sha256_raw": "a14d91be6fe68038c415f0f8df912f9a2523a32bf52344ea70cac9424a5afc91"
+        },
+        {
+          "path_absolute": "project_source/src/workcell_r_v12/contracts.py",
+          "bytes": 3289,
+          "sha256_raw": "dba64dfeb0f9c3e6dbcae4c3182f831e881f1b0d086673437b828444bbc0ac72"
+        },
+        {
+          "path_absolute": "project_source/src/workcell_r_v08/physics.py",
+          "bytes": 11378,
+          "sha256_raw": "14506f85ccbe09ee16b721e901212a469a955627e2fa2a24c718bd006da0dd97"
+        },
+        {
+          "path_absolute": "project_source/src/workcell_r_v08/runtime.py",
+          "bytes": 12124,
+          "sha256_raw": "9bca11894733456edff45e12e49a4805faa04b6f173c023447d9254ba37245da"
+        }
+      ],
+      "inspection_scope": "A06 identifies inherited and current implementations separately.",
+      "limitations": ""
+    },
+    {
+      "id": "C03",
+      "title": "Planner and causal continuation",
+      "type": "project_source_or_record",
+      "source_version": "v0.12.2 distribution; study-specific commits in the records",
+      "link": "https://github.com/ReviveCoding/workcell-r/blob/v0.12.2/src/workcell_r_v12/planning.py",
+      "files": [
+        {
+          "path_absolute": "project_source/src/workcell_r_v12/planning.py",
+          "bytes": 12043,
+          "sha256_raw": "d8cb02a5ed32d427b5314252cebc13e4d9a44a78c766bc74247edefae07aed8c"
+        },
+        {
+          "path_absolute": "project_source/src/workcell_r_v12/controller.py",
+          "bytes": 41677,
+          "sha256_raw": "30fff77fc6fc2e67a6d417f1e84f44f3653efc244d7443ef34ccef38ba19f3d8"
+        },
+        {
+          "path_absolute": "project_source/src/workcell_r_v12/priority_control.py",
+          "bytes": 9802,
+          "sha256_raw": "e5646f2696499d6d5d248f8c244c6c335aec35619097ade17a435b0d9e11c555"
+        },
+        {
+          "path_absolute": "project_source/src/workcell_r_v12/continuation_control.py",
+          "bytes": 10842,
+          "sha256_raw": "a9b95d8ad3e2507e68a65496b4c44ec72a7fbd13f01e61ef08989ebfd69a4e1f"
+        }
+      ],
+      "inspection_scope": "",
+      "limitations": ""
+    },
+    {
+      "id": "C04",
+      "title": "Selection, query and research acceptance",
+      "type": "project_source_or_record",
+      "source_version": "v0.12.2 distribution; study-specific commits in the records",
+      "link": "https://github.com/ReviveCoding/workcell-r/blob/v0.12.2/src/workcell_r_v12/selection.py",
+      "files": [
+        {
+          "path_absolute": "project_source/src/workcell_r_v12/selection.py",
+          "bytes": 14317,
+          "sha256_raw": "92e66e557dabb148c318138a57bc3a35a55d87f4395683aaee9617eb72f00a3f"
+        },
+        {
+          "path_absolute": "project_source/src/workcell_r_v12/querying.py",
+          "bytes": 3299,
+          "sha256_raw": "f161e54ffbe1196a5b107da168bfe5d79cd3bef6250a83a4252aa5af03f8fad8"
+        },
+        {
+          "path_absolute": "project_source/src/workcell_r_v10/certification.py",
+          "bytes": 8064,
+          "sha256_raw": "e7070de469b9649cc74d9349594fc6ad00cde454af63cb0a988e9f70813aa3a7"
+        },
+        {
+          "path_absolute": "project_source/src/workcell_r_v09/certification_v09.py",
+          "bytes": 13718,
+          "sha256_raw": "f48e5d1aca394616781628f13e63334747d2d98f614a3f694df546c73d25bb98"
+        }
+      ],
+      "inspection_scope": "",
+      "limitations": ""
+    },
+    {
+      "id": "C05",
+      "title": "Specialty and actuator/geometry contracts",
+      "type": "project_source_or_record",
+      "source_version": "v0.12.2 distribution; study-specific commits in the records",
+      "link": "https://github.com/ReviveCoding/workcell-r/blob/v0.12.2/src/workcell_r_v12/specialty.py",
+      "files": [
+        {
+          "path_absolute": "project_source/src/workcell_r_v12/specialty.py",
+          "bytes": 25560,
+          "sha256_raw": "c79ffc1c0bd81c7fe5d8381a72035781b66ee43ef371d7ba3b4c5cff6b28265d"
+        },
+        {
+          "path_absolute": "project_source/src/workcell_r_v12/specialty_bridge.py",
+          "bytes": 20207,
+          "sha256_raw": "cf805ceae711330afa616c059d66bc095abeaf618b24a9bedf9b79ef194139b0"
+        },
+        {
+          "path_absolute": "project_source/src/workcell_r_v12/actuator_qualification.py",
+          "bytes": 16240,
+          "sha256_raw": "385fe8ac32103a57bcaf68993f661de38ddc03a9c6523116e192ae8142ba48fe"
+        }
+      ],
+      "inspection_scope": "",
+      "limitations": ""
+    },
+    {
+      "id": "C06",
+      "title": "Native pose and frame contracts",
+      "type": "project_source_or_record",
+      "source_version": "v0.12.2 distribution; study-specific commits in the records",
+      "link": "https://github.com/ReviveCoding/workcell-r/blob/v0.12.2/src/workcell_r_v12/real_slam/publication.py",
+      "files": [
+        {
+          "path_absolute": "project_source/src/workcell_r_v12/real_slam/publication.py",
+          "bytes": 2581,
+          "sha256_raw": "270bb53f78853a30e755cdba058908b87f8c781ef6f9eda5daad39d8758bb451"
+        },
+        {
+          "path_absolute": "project_source/src/workcell_r_v12/real_slam/registration.py",
+          "bytes": 10671,
+          "sha256_raw": "2cd423c125674fcbe496d5dd55a3f9906580e1026a49dbaf35507b4c73bffb38"
+        },
+        {
+          "path_absolute": "project_source/src/workcell_r_v10/real_slam/contracts.py",
+          "bytes": 12389,
+          "sha256_raw": "723774274256ba82fd866a68b986e4feae9f0a0aa21d4f63e529677a9ad4ec15"
+        },
+        {
+          "path_absolute": "project_source/src/workcell_r_v12/real_slam/native_study.py",
+          "bytes": 11934,
+          "sha256_raw": "af3fee1dfd9df4d454fb49ef499c810065c80165a315dc03f24fc2a74068aaab"
+        },
+        {
+          "path_absolute": "project_source/src/workcell_r_v12/real_slam/native_audit.py",
+          "bytes": 14500,
+          "sha256_raw": "278d8a4bd3d077f3bf43c379addfe8513c62a8bd9886de465a0e3f2c9e223563"
+        },
+        {
+          "path_absolute": "project_source/src/workcell_r_v09/real_slam/benchmark.py",
+          "bytes": 13684,
+          "sha256_raw": "921ffd995ac7d15b686ea45f9445cd01afc9cf2a969abf38fab1634e62e05523"
+        }
+      ],
+      "inspection_scope": "",
+      "limitations": ""
+    },
+    {
+      "id": "C07",
+      "title": "Compiled arithmetic and timing observers",
+      "type": "project_source_or_record",
+      "source_version": "v0.12.2 distribution; study-specific commits in the records",
+      "link": "https://github.com/ReviveCoding/workcell-r/blob/v0.12.2/experiments/continuation_kernels.py",
+      "files": [
+        {
+          "path_absolute": "project_source/experiments/continuation_kernels.py",
+          "bytes": 12665,
+          "sha256_raw": "103bb043f7b10414da5021a71d4ffcb769affcfd68adaf66abcba3f20d3f49ac"
+        },
+        {
+          "path_absolute": "project_source/experiments/priority_kernels.py",
+          "bytes": 3068,
+          "sha256_raw": "2cacda2f2409c292caaa0769ecd7d8089600ceda9b43ccf4d6bdd655b00dd78c"
+        },
+        {
+          "path_absolute": "project_source/experiments/run_continuation_timing.py",
+          "bytes": 14835,
+          "sha256_raw": "783bd1928fcc2c21df504b70a6179f6be8508a3e658b55f6940cb7ef3ea9ff62"
+        },
+        {
+          "path_absolute": "project_source/experiments/test_priority_timing.py",
+          "bytes": 6712,
+          "sha256_raw": "731b3f88dd1307d6cc9e2f819a53ebbdfabb757d1e452f69f28856f15c934948"
+        }
+      ],
+      "inspection_scope": "",
+      "limitations": ""
+    },
+    {
+      "id": "W01",
+      "title": "ORB-SLAM3: An Accurate Open-Source Library for Visual, Visual-Inertial and Multi-Map SLAM",
+      "type": "external_primary_source",
+      "authors": [
+        "Carlos Campos",
+        "Richard Elvira",
+        "Juan J. Gómez Rodríguez",
+        "José M. M. Montiel",
+        "Juan D. Tardós"
+      ],
+      "year": 2021,
+      "doi": "10.1109/TRO.2021.3075644",
+      "arxiv_id": "2007.11898",
+      "link": "https://arxiv.org/html/2007.11898v2",
+      "files": [],
+      "inspection_scope": "저자 arXiv 서지·초록·본문 개요 및 공식 프로젝트 서지.",
+      "limitations": [
+        "ORB-SLAM3의 추정기, IMU 통합, place recognition 또는 map merging을 Workcell-R 고유 알고리즘으로 주장.",
+        "원 논문의 정확도 배수나 benchmark 성능을 Workcell-R의 측정값으로 사용.",
+        "논문 인용만으로 local producer의 모든 map-writer 동시성 qualification 또는 물리 task-ready 성능을 확정."
+      ]
+    },
+    {
+      "id": "W02",
+      "title": "A Benchmark for the Evaluation of RGB-D SLAM Systems",
+      "type": "external_primary_source",
+      "authors": [
+        "Jürgen Sturm",
+        "Nikolas Engelhard",
+        "Felix Endres",
+        "Wolfram Burgard",
+        "Daniel Cremers"
+      ],
+      "year": 2012,
+      "doi": null,
+      "arxiv_id": null,
+      "link": "https://cvg.cit.tum.de/_media/spezial/bib/sturm12iros.pdf",
+      "files": [],
+      "inspection_scope": "저자 기관의 공식 PDF 검색 추출문, 기관 서지, 별도 공식 benchmark/tools 본문.",
+      "limitations": [
+        "두 장면 결과를 TUM 전체 benchmark 또는 공식 leaderboard 성능으로 표현.",
+        "TUM 원 논문의 dataset 전체 수·특성을 Workcell-R에서 모두 평가한 범위로 사용.",
+        "2012 PDF의 CC BY 3.0 표기와 현재 공식 dataset 페이지의 CC BY 4.0 표기를 같은 시점의 문구로 병합."
+      ]
+    },
+    {
+      "id": "W03",
+      "title": "A predictive safety filter for learning-based control of constrained nonlinear dynamical systems",
+      "type": "external_primary_source",
+      "authors": [
+        "Kim Peter Wabersich",
+        "Melanie N. Zeilinger"
+      ],
+      "year": 2021,
+      "doi": "10.1016/j.automatica.2021.109597",
+      "arxiv_id": "1812.05506",
+      "link": "https://arxiv.org/html/1812.05506v4",
+      "files": [],
+      "inspection_scope": "저자 arXiv 서지·초록·본문 개요와 출판사 서지를 확인. arXiv의 Kim P.와 출판사의 Kim Peter는 같은 저자 표기.",
+      "limitations": [
+        "Workcell-R의 finite candidate/catalog guard가 논문의 nonlinear MPC optimization과 증명을 그대로 구현했다고 주장.",
+        "원 논문의 model 및 uncertainty 가정 없이 해당 확률 안전 보장을 Workcell-R에 이전.",
+        "논문의 simulated pendulum/quadrotor 성과를 Workcell-R의 하드웨어 실험 또는 제어 성능으로 사용."
+      ]
+    },
+    {
+      "id": "W04",
+      "title": "Hybrid Cyberphysical System Verification with Simplex Using Discrete Abstractions",
+      "type": "external_primary_source",
+      "authors": [
+        "Stanley Bak",
+        "Ashley Greer",
+        "Sayan Mitra"
+      ],
+      "year": 2010,
+      "doi": "10.1109/RTAS.2010.27",
+      "arxiv_id": null,
+      "link": "https://mitras.ece.illinois.edu/research/2010/rtas_2010_simplex.pdf",
+      "files": [],
+      "inspection_scope": "저자 기관 PDF의 실제 제목·저자·초록·소개와 공식 DOI/기관 서지를 확인. 검색 결과 파일 메타데이터의 다른 제목 대신 PDF와 출판 제목을 사용.",
+      "limitations": [
+        "Workcell-R가 이 논문의 verified hybrid abstraction 또는 VHDL 사례를 구현했다고 주장.",
+        "Local 단위 시험 통과를 해당 논문 수준의 전체 hybrid-system formal proof로 표현.",
+        "Fallback 구조 자체를 Workcell-R의 최초 발명으로 주장."
+      ]
+    },
+    {
+      "id": "W05",
+      "title": "Safe Interval Path Planning with Kinodynamic Constraints",
+      "type": "external_primary_source",
+      "authors": [
+        "Zain Alabedeen Ali",
+        "Konstantin Yakovlev"
+      ],
+      "year": 2023,
+      "doi": "10.1609/aaai.v37i10.26453",
+      "arxiv_id": "2302.00776",
+      "link": "https://arxiv.org/abs/2302.00776",
+      "files": [],
+      "inspection_scope": "공식 AAAI 검색 결과의 서지·초록과 저자 arXiv 초록/metadata를 교차 확인. AAAI 직접 open은 access denied.",
+      "limitations": [
+        "Workcell-R의 유리한 출발 구간을 certified safe interval graph로 표현.",
+        "SIPP의 완전성·최적성을 Workcell-R의 제한된 후보 검색에 이전.",
+        "논문의 A* 대비 속도 개선을 Workcell-R의 measured runtime으로 사용."
+      ]
+    },
+    {
+      "id": "W06",
+      "title": "Robust Satisfaction of Temporal Logic over Real-Valued Signals",
+      "type": "external_primary_source",
+      "authors": [
+        "Alexandre Donzé",
+        "Oded Maler"
+      ],
+      "year": 2010,
+      "doi": "10.1007/978-3-642-15297-9_9",
+      "arxiv_id": null,
+      "link": "https://www-verimag.imag.fr/~maler/Papers/sensiform.pdf",
+      "files": [],
+      "inspection_scope": "저자 기관 PDF 본문, Springer 서지, 저자 기관 publication entry.",
+      "limitations": [
+        "시간 논리 robustness 또는 quantitative margin 자체가 Workcell-R에서 처음 제안되었다고 주장.",
+        "이 논문 인용만으로 Workcell-R가 모든 STL semantics, sensitivity 계산 또는 증명을 재현했다고 주장.",
+        "Local guard fixture 결과를 이 논문의 benchmark나 수치 재현으로 표시."
+      ]
+    },
+    {
+      "id": "W07",
+      "title": "Conformal quantitative predictive monitoring of stochastic systems with conditional validity",
+      "type": "external_primary_source",
+      "authors": [
+        "Francesca Cairoli",
+        "Tom Kuipers",
+        "Luca Bortolussi",
+        "Nicola Paoletti"
+      ],
+      "year": 2025,
+      "doi": "10.1016/j.nahs.2025.101606",
+      "arxiv_id": null,
+      "link": "https://kclpure.kcl.ac.uk/ws/files/339661157/1-s2.0-S1751570X25000329-main.pdf",
+      "files": [],
+      "inspection_scope": "기관 보관 최종 PDF의 저자 이름, 날짜, 초록 및 localized quasi-conditional coverage 본문을 확인.",
+      "limitations": [
+        "미래 robustness와 conformal interval의 결합 자체를 Workcell-R의 최초 기여라고 주장.",
+        "Localized quasi-conditional 보장을 아무 가정 없는 모든 개별 상태의 exact conditional coverage로 요약.",
+        "논문의 확률 보장, benchmark 수치 또는 runtime 성능이 Workcell-R에서도 재현되었다고 주장."
+      ]
+    },
+    {
+      "id": "W09",
+      "title": "Learning of physical health timestep using the LSTM network for remaining useful life estimation",
+      "type": "external_primary_source",
+      "authors": [
+        "Jinwoo Bae",
+        "Zhimin Xi"
+      ],
+      "year": 2022,
+      "doi": "10.1016/j.ress.2022.108717",
+      "arxiv_id": null,
+      "link": "https://www.researchwithrutgers.org/en/publications/learning-of-physical-health-timestep-using-the-lstm-network-for-r/",
+      "files": [],
+      "inspection_scope": "저자 소속 기관의 서지·초록과 출판사 서지 확인. 논문 전체의 세부 실험표를 재검증한 범위는 아님.",
+      "limitations": [
+        "Workcell-R의 surrogate를 원래 PHT LSTM 구현 또는 원 논문의 재현이라고 표현.",
+        "Workcell-R의 synthetic braking regression 수치를 RUL 성능으로 표기.",
+        "논문의 배터리/엔진 실험을 Workcell-R의 실측 hardware evidence로 합산."
+      ]
+    },
+    {
+      "id": "W10",
+      "title": "Probability-Based Bounding Box with Confident Object Localization for Autonomous Navigation",
+      "type": "external_primary_source",
+      "authors": [
+        "Jinwoo Bae",
+        "Zhimin Xi"
+      ],
+      "year": 2024,
+      "doi": "10.1115/DETC2024-143485",
+      "arxiv_id": null,
+      "link": "https://www.researchwithrutgers.org/en/publications/probability-based-bounding-box-with-confident-object-localization/",
+      "files": [],
+      "inspection_scope": "저자 소속 기관의 서지·초록·conference metadata 확인. 논문 전체의 세부 실험표를 재검증한 범위는 아님.",
+      "limitations": [
+        "실제 NMS 후보 복원이나 원 ProbBBox detector를 Workcell-R에서 구현·재현했다고 주장.",
+        "Local 3D support/coverage 결과를 논문의 BDD object detection 성능으로 표시.",
+        "통계 confidence나 learned quantile만으로 물리 occupancy 전체 포함 또는 안전성 보장을 주장."
+      ]
+    },
+    {
+      "id": "W11",
+      "title": "RGB-D SLAM Dataset and Benchmark",
+      "type": "external_primary_source",
+      "authors": [
+        "Computer Vision Group, Technical University of Munich"
+      ],
+      "year": null,
+      "doi": null,
+      "arxiv_id": null,
+      "link": "https://cvg.cit.tum.de/data/datasets/rgbd-dataset",
+      "files": [],
+      "inspection_scope": "TUM 데이터의 공식 출처, 현재 이용 조건 및 citation 안내.",
+      "limitations": [
+        "현재 페이지 표기를 확인한 날짜 없이 불변 조건이라고 단정.",
+        "현재 CC BY4.0와 2012 CC BY3.0을 같은 시점의 동일 문구로 처리.",
+        "TUM 데이터의 모든 장면을 Workcell-R가 검증했다고 주장."
+      ]
+    },
+    {
+      "id": "W12",
+      "title": "ORB-SLAM3 official repository and README",
+      "type": "external_primary_source",
+      "authors": [
+        "UZ-SLAMLab"
+      ],
+      "year": null,
+      "doi": null,
+      "arxiv_id": null,
+      "link": "https://github.com/UZ-SLAMLab/ORB_SLAM3",
+      "files": [],
+      "inspection_scope": "실제 upstream code의 명칭, 저자 attribution, GPLv3 및 논문 citation 안내.",
+      "limitations": [
+        "현재 master README를 실험 당시 정확한 source revision 증거로 대체.",
+        "ORB-SLAM3 저작권을 Workcell-R 소유로 표시.",
+        "GPLv3라는 한 문장으로 모든 전이 의존성의 license 검토를 완료했다고 주장."
+      ]
+    },
+    {
+      "id": "W13",
+      "title": "License",
+      "type": "external_primary_source",
+      "authors": [
+        "OpenCV project"
+      ],
+      "year": null,
+      "doi": null,
+      "arxiv_id": null,
+      "link": "https://opencv.org/license/",
+      "files": [],
+      "inspection_scope": "실제 native dependency OpenCV4.13.0의 version별 license.",
+      "limitations": [
+        "ORB의 이전 dependency 목록에 근거해 OpenCV4.13을 BSD로 표기.",
+        "OpenCV의 license로 전체 Workcell-R 또는 모든 bundled codec의 license를 대체."
+      ]
+    },
+    {
+      "id": "W08",
+      "title": "A Gentle Introduction to Conformal Prediction and Distribution-Free Uncertainty Quantification",
+      "authors": [
+        "Anastasios N. Angelopoulos",
+        "Stephen Bates"
+      ],
+      "year": 2021,
+      "type": "external_primary_source",
+      "source_version": "arXiv v6, 2022-12-07",
+      "link": "https://arxiv.org/abs/2107.07511",
+      "arxiv_id": "2107.07511",
+      "files": [],
+      "inspection_scope": "Author paper abstract/metadata and local rank implementation; general background.",
+      "limitations": "No claim of arbitrary conditional or physical safety guarantee."
+    }
+  ],
+  "original_archives": [
+    {
+      "name": "Workcell_R_Initial_Experiments_2026-11-24.zip",
+      "bytes": 34509739,
+      "sha256_raw": "30251f1430d73f49d30545531bb481bdcb1441640928a76dc9792e9bba6523c9",
+      "local_path": "evidence/library/Workcell_R_Initial_Experiments_2026-11-24.zip",
+      "availability": "Preserved in the external research archive; identified by the recorded filename and digest.",
+      "included_in_preparation_package": false
+    },
+    {
+      "name": "Workcell_R_v07_Experiments_2026-11-24.zip",
+      "bytes": 149196345,
+      "sha256_raw": "66c4e2760f5bce08b9176421eb14fde876dc9077ad0322dd44c39fbb38c8d569",
+      "local_path": "evidence/library/Workcell_R_v07_Experiments_2026-11-24.zip",
+      "availability": "Preserved in the external research archive; identified by the recorded filename and digest.",
+      "included_in_preparation_package": false
+    },
+    {
+      "name": "Workcell_R_v08_Experiments_2026-11-25.zip",
+      "bytes": 218845060,
+      "sha256_raw": "3ab6bfb4c2754c1536b00ffc3cca43f1ee6356b98f6688b92c32bacf770382fb",
+      "local_path": "evidence/library/Workcell_R_v08_Experiments_2026-11-25.zip",
+      "availability": "Preserved in the external research archive; identified by the recorded filename and digest.",
+      "included_in_preparation_package": false
+    },
+    {
+      "name": "Workcell_R_v10_Code_Results.zip",
+      "bytes": 68330998,
+      "sha256_raw": "f0c4514c3391f3d2d526f1ff8bbea3f59dedb49063c14201372018c777c53ef5",
+      "local_path": "evidence/library/Workcell_R_v10_Code_Results.zip",
+      "availability": "Preserved in the external research archive; identified by the recorded filename and digest.",
+      "included_in_preparation_package": false
+    },
+    {
+      "name": "Workcell_R_v11_Code_Results.zip",
+      "bytes": 127054934,
+      "sha256_raw": "c181935709860f99adb2dfc8a6aa1714c5b0cfe5ac28ea7c562dcdc4f98aa6af",
+      "local_path": "evidence/library/Workcell_R_v11_Code_Results.zip",
+      "availability": "Preserved in the external research archive; identified by the recorded filename and digest.",
+      "included_in_preparation_package": false
+    }
+  ],
+  "unavailable": [
+    "Full contents of two originally supplied conversation URLs",
+    "Complete original v0.1-v0.5 records",
+    "Original v0.9 full split/source audit in this turn"
+  ],
+  "hash_note": "sha256_raw is a byte digest. Canonical JSON, LF-normalized source, behavior, and prediction-state digests are labeled separately in underlying audit files."
+}

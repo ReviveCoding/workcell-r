@@ -13,6 +13,16 @@ protocols, frozen benchmark results, numerical kernels, and verification
 receipts. Physical assumptions, task outcomes, and computation measurements
 are reported separately.
 
+## Technical reports
+
+The [report index](docs/reports/README.md) provides the English comprehensive technical report and resume brief, with their supporting references and publication checksums.
+
+- [Comprehensive Technical Report](docs/reports/Workcell_R_Comprehensive_Technical_Report_EN.pdf): 82 pages covering the problem, methods, implementation, experiments, results, and reproducibility.
+- [Resume Brief](docs/reports/Workcell_R_Resume_Brief_EN.pdf): 8 pages of verified contributions, resume bullet options, keywords, and applied technical skills.
+- [Editable and supporting files](docs/reports/README.md): Markdown, Word, figures, evidence indexes, and release downloads.
+
+Both reports use the preserved evidence cutoff of November 30, 2026 and the v0.12.2 scientific source baseline.
+
 ## Current evidence
 
 | Study | Recorded result | Scope |
@@ -144,3 +154,4 @@ For a new experiment, freeze its source and protocol, use disjoint samples and
 a fresh output directory, then audit the saved results. Start with
 [CONTRIBUTING.md](CONTRIBUTING.md), the [results index](docs/RESULTS_INDEX.md),
 and the [research plan](docs/NEXT_RESEARCH_PLAN.md).
+

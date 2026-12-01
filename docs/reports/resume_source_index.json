@@ -1,0 +1,3130 @@
+{
+  "title": "Workcell-R Resume Brief Source Index",
+  "evidence_cutoff": "2026-11-30",
+  "comprehensive_report": {
+    "url": "https://github.com/ReviveCoding/workcell-r/releases/download/v0.12.2/Workcell_R_Comprehensive_Technical_Report_EN.pdf",
+    "edition": "1.0 English",
+    "original_sha256_markdown": "956af334f4be8d91330440ef84045ec5c2f1b3ad1ade3487a488df7ad4989c65",
+    "publication_sha256_markdown": "a997df7b8f79332df7d98601adaa8467b650d7b6525ea6584fde53a053e46fd9"
+  },
+  "evidence_package_url": "https://github.com/ReviveCoding/workcell-r/releases/download/v0.12.2/Workcell_R_Reports_EN.zip",
+  "baseline_release": "v0.12.2",
+  "released_source_commit": "92991b9f044c79bc12691cf5df63274d834cdb90",
+  "reference_groups": [
+    {
+      "id": "S1",
+      "used_by": "B1, C8, C9",
+      "text": "Comprehensive Technical Report, Sections 9.2.3-9.2.4 and Appendix A, Q14, Q16, and Q18; preserved v0.10 and v0.11 test rows and paired summaries.",
+      "paths": [
+        "review/preserved_rows_audit.json",
+        "review/historical_supplement.json"
+      ]
+    },
+    {
+      "id": "S2",
+      "used_by": "B2, C5, C6",
+      "text": "Comprehensive Technical Report, Sections 9.5.2-9.5.6 and Table 9.5-1; repaired native replay matrix, regression record, raw-run audits, and map-specific trajectory evaluation.",
+      "paths": [
+        "docs/NATIVE_CONTINUATION_20261130.md",
+        "docs/NATIVE_CONTINUATION_RESULTS_20261130.json"
+      ]
+    },
+    {
+      "id": "S3",
+      "used_by": "C1",
+      "text": "Comprehensive Technical Report, Sections 7.3 and 9.6.1-9.6.3, Table 9.6-1; held-out serial-kernel timing and paired output comparison.",
+      "paths": [
+        "experiments/receipts/continuation-timing-v2.json",
+        "experiments/continuation_kernels.py"
+      ]
+    },
+    {
+      "id": "S4",
+      "used_by": "C2, C3, C4",
+      "text": "Comprehensive Technical Report, Section 9.6.5 and Table 9.6-2; separate snapshot-preparation, rejection-reuse, and software-deadline studies.",
+      "paths": [
+        "review/secondary_timing_readback.json"
+      ]
+    },
+    {
+      "id": "S5",
+      "used_by": "C7; methods and control skills",
+      "text": "Comprehensive Technical Report, Chapters 5-7; causal state construction, geometric lower bounds, complete fallback evaluation, and PermitLease contracts.",
+      "paths": [
+        "src/workcell_r_v12/state_bounds.py",
+        "src/workcell_r_v12/geometry.py",
+        "src/workcell_r_v12/supervisor.py",
+        "src/workcell_r_v12/contracts.py"
+      ]
+    },
+    {
+      "id": "S6",
+      "used_by": "C10, C11, C13",
+      "text": "Comprehensive Technical Report, Sections 9.1.2-9.1.3 and Appendix A, Q06-Q08; original calibration and spatial-policy results plus summary-field recomputation.",
+      "paths": [
+        "review/early_evidence_recount.json",
+        "review/recount_early_evidence.py"
+      ]
+    },
+    {
+      "id": "S7",
+      "used_by": "C12",
+      "text": "Comprehensive Technical Report, Section 9.4.1 and Appendix A, Q19-Q20; device-disjoint synthetic actuator fixture and causal history regressors.",
+      "paths": [
+        "experiments/receipts/actuator-qualification-hardening-v1.json",
+        "experiments/actuator_qualification_fixture.py"
+      ]
+    },
+    {
+      "id": "S8",
+      "used_by": "C14, C15; software delivery skills",
+      "text": "Comprehensive Technical Report, Sections 11.2-11.5; release CI, portable archive, and restoration records.",
+      "paths": [
+        "evidence/readback_published_release_receipt.json",
+        "evidence/readback_portability_validation.json",
+        "evidence/readback_portable_archive_receipt.json"
+      ]
+    },
+    {
+      "id": "S9",
+      "used_by": "D, E",
+      "text": "Comprehensive Technical Report, Chapters 4-8 and 11; implementation and experiment evidence for the languages, libraries, models, statistics, data handling, and infrastructure listed in the skills sections.",
+      "paths": [
+        "review/methods_evidence.json",
+        "review/experiment_evidence.json"
+      ]
+    }
+  ],
+  "original_record_hashes": [
+    {
+      "source_id": "S1",
+      "container": "comprehensive_report_package",
+      "path": "review/preserved_rows_audit.json",
+      "sha256": "df20683050db973b2038ae75dd3ec15f8d2b6f5aec032a2e1a25eaaaf9d00153"
+    },
+    {
+      "source_id": "S1",
+      "container": "comprehensive_report_package",
+      "path": "review/historical_supplement.json",
+      "sha256": "c6cd9362c81849b7f70a5c784a79b456e3f0fd8111e3917764c394024c1e0bb2"
+    },
+    {
+      "source_id": "S2",
+      "container": "project_source",
+      "path": "docs/NATIVE_CONTINUATION_20261130.md",
+      "sha256": "c0f947520c4658734883953162b3419373c0153003f96036f277aa484a879d5e"
+    },
+    {
+      "source_id": "S2",
+      "container": "project_source",
+      "path": "docs/NATIVE_CONTINUATION_RESULTS_20261130.json",
+      "sha256": "d1f76c45e6b79ff6d0de75c32b86f8b2587f7f7673b2842d06c50f69acf56e05"
+    },
+    {
+      "source_id": "S3",
+      "container": "project_source",
+      "path": "experiments/receipts/continuation-timing-v2.json",
+      "sha256": "147fe3fc8e83c170b974feafb980356935b6d03cccedc9f3e6937fbf716c6206"
+    },
+    {
+      "source_id": "S3",
+      "container": "project_source",
+      "path": "experiments/continuation_kernels.py",
+      "sha256": "103bb043f7b10414da5021a71d4ffcb769affcfd68adaf66abcba3f20d3f49ac"
+    },
+    {
+      "source_id": "S4",
+      "container": "comprehensive_report_package",
+      "path": "review/secondary_timing_readback.json",
+      "sha256": "d9a4f0e517e623a81da4e5d6832325d294209427928fe1ee41fda7c81e9924c6"
+    },
+    {
+      "source_id": "S5",
+      "container": "project_source",
+      "path": "src/workcell_r_v12/state_bounds.py",
+      "sha256": "502f24f917440b818d1d656b9dbfc13fd11023f48fe84ee6fa307877290d0f77"
+    },
+    {
+      "source_id": "S5",
+      "container": "project_source",
+      "path": "src/workcell_r_v12/geometry.py",
+      "sha256": "c1b0a64d0ce7e6841477706af6e7d37d76ffe33c989dd6da62eb112ab495a383"
+    },
+    {
+      "source_id": "S5",
+      "container": "project_source",
+      "path": "src/workcell_r_v12/supervisor.py",
+      "sha256": "a14d91be6fe68038c415f0f8df912f9a2523a32bf52344ea70cac9424a5afc91"
+    },
+    {
+      "source_id": "S5",
+      "container": "project_source",
+      "path": "src/workcell_r_v12/contracts.py",
+      "sha256": "dba64dfeb0f9c3e6dbcae4c3182f831e881f1b0d086673437b828444bbc0ac72"
+    },
+    {
+      "source_id": "S6",
+      "container": "comprehensive_report_package",
+      "path": "review/early_evidence_recount.json",
+      "sha256": "98ea6f47f0d3d1e90567f52aacba2d2f7a016e7aa55478bbca15949d97ef54d5"
+    },
+    {
+      "source_id": "S6",
+      "container": "comprehensive_report_package",
+      "path": "review/recount_early_evidence.py",
+      "sha256": "2851a7e239f8214b51959c2028c4e8138dcc1b6c5c56b78d1f995b4564ef2541"
+    },
+    {
+      "source_id": "S7",
+      "container": "project_source",
+      "path": "experiments/receipts/actuator-qualification-hardening-v1.json",
+      "sha256": "bca82e93e11924149f4d90c909df2a83e879234ae04b3e90d7fe385ce36e24c1"
+    },
+    {
+      "source_id": "S7",
+      "container": "project_source",
+      "path": "experiments/actuator_qualification_fixture.py",
+      "sha256": "72f63b6fcd62b4d4efe86ebcb16aedff7548b3a73b44d2b52488392c4501da8d"
+    },
+    {
+      "source_id": "S8",
+      "container": "comprehensive_report_package",
+      "path": "evidence/readback_published_release_receipt.json",
+      "sha256": "969a2d0e1ef7ca8c924c3a477e15079a6a1f31e8c2fe0722cdc6241283df36dc"
+    },
+    {
+      "source_id": "S8",
+      "container": "comprehensive_report_package",
+      "path": "evidence/readback_portability_validation.json",
+      "sha256": "6f599ff599cf9b3844ececd33a78533c5606dd1aada408ae5f61f961db77fc3b"
+    },
+    {
+      "source_id": "S8",
+      "container": "comprehensive_report_package",
+      "path": "evidence/readback_portable_archive_receipt.json",
+      "sha256": "97ee6f44913d7b18559e666d2dce6936de935d6f2d0143906695c5d72ad699aa"
+    },
+    {
+      "source_id": "S9",
+      "container": "comprehensive_report_package",
+      "path": "review/methods_evidence.json",
+      "sha256": "8e03d5191ed3456272b535221a849c5b0c87f8a6aaa4b845b25366214f859344"
+    },
+    {
+      "source_id": "S9",
+      "container": "comprehensive_report_package",
+      "path": "review/experiment_evidence.json",
+      "sha256": "e716665e3780ab8ebc7d579b5a2f657102a11fffbc67f5d9af4be26c248ebd03"
+    }
+  ],
+  "skills": [
+    {
+      "id": "S01",
+      "category": "Programming Languages and Libraries",
+      "name": "Python",
+      "application": "Implemented simulation, causal state estimation, motion planning, execution supervision, experiment analysis, and environment-restoration command-line tools.",
+      "evidence_sources": [
+        {
+          "path": "project_source/src/workcell_r_v10/state_bounds.py",
+          "line_start": 153,
+          "line_end": 218,
+          "symbol": "build_state",
+          "methods_evidence_id": "M011"
+        },
+        {
+          "path": "project_source/src/workcell_r_v12/supervisor.py",
+          "line_start": 101,
+          "line_end": 158,
+          "symbol": "evaluate_with_guard",
+          "methods_evidence_id": "M030"
+        },
+        {
+          "path": "project_source/src/workcell_r_v12/selection.py",
+          "line_start": 70,
+          "line_end": 134,
+          "symbol": "PairedSelectors.estimates; PairedSelectors.predict",
+          "methods_evidence_id": "M049"
+        },
+        {
+          "path": "project_source/scripts/restore_portable_workspace.py",
+          "line_start": 392,
+          "line_end": 527,
+          "symbol": "restore"
+        }
+      ],
+      "report_sections": [
+        {
+          "path": "report_preparation/sections/07_implementation.md",
+          "line_start": 3,
+          "line_end": 19,
+          "section": "7.1"
+        }
+      ]
+    },
+    {
+      "id": "S02",
+      "category": "Programming Languages and Libraries",
+      "name": "C++",
+      "application": "Implemented native queue and pose-publication helpers and preserved capture identity across tracker resets and frame replacement.",
+      "evidence_sources": [
+        {
+          "path": "project_source/src/workcell_r_v12/real_slam/patch_atomic_publication.py",
+          "line_start": 38,
+          "line_end": 123,
+          "symbol": "patched_sources",
+          "methods_evidence_id": "M072"
+        },
+        {
+          "path": "project_source/src/workcell_r_v12/real_slam/native/WorkcellPublication.h",
+          "line_start": 1,
+          "line_end": 34,
+          "symbol": "WorkcellPublication; WorkcellIdentityMatches; WorkcellScopeExit",
+          "methods_evidence_id": "M095"
+        },
+        {
+          "path": "project_source/src/workcell_r_v12/real_slam/native/bounded_decode_queue.hpp",
+          "line_start": 1,
+          "line_end": 124
+        }
+      ],
+      "report_sections": [
+        {
+          "path": "report_preparation/sections/06_architecture.md",
+          "line_start": 62,
+          "line_end": 73,
+          "section": "6.5"
+        },
+        {
+          "path": "report_preparation/sections/07_implementation.md",
+          "line_start": 3,
+          "line_end": 19,
+          "section": "7.1"
+        }
+      ]
+    },
+    {
+      "id": "S03",
+      "category": "Programming Languages and Libraries",
+      "name": "Bash and PowerShell",
+      "application": "Created offline Linux restoration scripts, Windows bootstrap scripts, and workspace launchers with portable runtime paths.",
+      "evidence_sources": [
+        {
+          "path": "project_source/scripts/restore_native_workspace.sh",
+          "line_start": 1,
+          "line_end": 244
+        },
+        {
+          "path": "project_source/scripts/Restore-PortableWorkspace.ps1",
+          "line_start": 1,
+          "line_end": 27
+        },
+        {
+          "path": "project_source/scripts/restore_portable_workspace.py",
+          "line_start": 201,
+          "line_end": 251,
+          "symbol": "write_launcher"
+        }
+      ],
+      "report_sections": [
+        {
+          "path": "report_preparation/sections/07_implementation.md",
+          "line_start": 57,
+          "line_end": 74,
+          "section": "7.5"
+        }
+      ]
+    },
+    {
+      "id": "S04",
+      "category": "Programming Languages and Libraries",
+      "name": "NumPy and SciPy",
+      "application": "Used NumPy and SciPy for array-based state calculations, linear algebra, sampling, quantiles, root finding, statistical bounds, and numerical optimization.",
+      "evidence_sources": [
+        {
+          "path": "project_source/src/workcell_r_v08/physics.py",
+          "line_start": 194,
+          "line_end": 248,
+          "symbol": "_stationary_times; continuous_clearance",
+          "methods_evidence_id": "M005"
+        },
+        {
+          "path": "project_source/src/workcell_r_v12/geometry.py",
+          "line_start": 103,
+          "line_end": 131,
+          "symbol": "_dual_squared",
+          "methods_evidence_id": "M017"
+        },
+        {
+          "path": "project_source/src/workcell_r_v08/certification.py",
+          "line_start": 21,
+          "line_end": 43
+        },
+        {
+          "path": "project_source/src/workcell_r_v12/analyze.py",
+          "line_start": 138,
+          "line_end": 155,
+          "symbol": "bootstrap_pair"
+        }
+      ],
+      "report_sections": [
+        {
+          "path": "report_preparation/sections/07_implementation.md",
+          "line_start": 3,
+          "line_end": 19,
+          "section": "7.1"
+        }
+      ]
+    },
+    {
+      "id": "S05",
+      "category": "Programming Languages and Libraries",
+      "name": "pandas and joblib",
+      "application": "Loaded typed result tables, joined episode-level outcomes, and serialized fitted models with integrity hashes.",
+      "evidence_sources": [
+        {
+          "path": "project_source/src/workcell_r_v12/analyze.py",
+          "line_start": 43,
+          "line_end": 135
+        },
+        {
+          "path": "project_source/src/workcell_r_v12/study.py",
+          "line_start": 279,
+          "line_end": 303
+        }
+      ],
+      "report_sections": [
+        {
+          "path": "report_preparation/sections/07_implementation.md",
+          "line_start": 3,
+          "line_end": 19,
+          "section": "7.1"
+        },
+        {
+          "path": "report_preparation/sections/07_implementation.md",
+          "line_start": 75,
+          "line_end": 84,
+          "section": "7.6"
+        }
+      ]
+    },
+    {
+      "id": "S06",
+      "category": "Programming Languages and Libraries",
+      "name": "scikit-learn",
+      "application": "Built gradient-boosting, Gaussian-process, ridge-regression, feature-scaling, isotonic-calibration, and grouped cross-fitting pipelines.",
+      "evidence_sources": [
+        {
+          "path": "project_source/src/workcell_r_v10/selection.py",
+          "line_start": 192,
+          "line_end": 212,
+          "symbol": "fit_selectors",
+          "methods_evidence_id": "M048"
+        },
+        {
+          "path": "project_source/src/workcell_r_v08/risk_policy.py",
+          "line_start": 83,
+          "line_end": 138
+        },
+        {
+          "path": "project_source/src/workcell_r_v12/specialty.py",
+          "line_start": 371,
+          "line_end": 434
+        },
+        {
+          "path": "evidence/library/Workcell_R_v07_Experiments_2026-11-24.zip",
+          "line_start": 181,
+          "line_end": 201,
+          "symbol": "fit_models",
+          "archive_member": "workcell_r_v07/risk_models.py"
+        }
+      ],
+      "report_sections": [
+        {
+          "path": "report_preparation/sections/05_methods.md",
+          "line_start": 207,
+          "line_end": 233,
+          "section": "5.8"
+        },
+        {
+          "path": "report_preparation/sections/05_methods.md",
+          "line_start": 234,
+          "line_end": 263,
+          "section": "5.9"
+        },
+        {
+          "path": "report_preparation/sections/07_implementation.md",
+          "line_start": 3,
+          "line_end": 19,
+          "section": "7.1"
+        }
+      ]
+    },
+    {
+      "id": "S07",
+      "category": "Programming Languages and Libraries",
+      "name": "Numba and llvmlite",
+      "application": "Compiled project-defined geometric dual-update and forecast-utility kernels for serial CPU execution.",
+      "evidence_sources": [
+        {
+          "path": "project_source/experiments/continuation_kernels.py",
+          "line_start": 17,
+          "line_end": 113,
+          "symbol": "_dual_sweep; refine_distance_lower_fast",
+          "methods_evidence_id": "M074"
+        },
+        {
+          "path": "project_source/experiments/continuation_kernels.py",
+          "line_start": 140,
+          "line_end": 246,
+          "symbol": "_forecast_lower; monitor_utility; rank_schedules",
+          "methods_evidence_id": "M077"
+        },
+        {
+          "path": "project_source/experiments/continuation_kernels.py",
+          "line_start": 249,
+          "line_end": 255,
+          "symbol": "warmup",
+          "methods_evidence_id": "M078"
+        }
+      ],
+      "report_sections": [
+        {
+          "path": "report_preparation/sections/07_implementation.md",
+          "line_start": 28,
+          "line_end": 37,
+          "section": "7.3"
+        }
+      ]
+    },
+    {
+      "id": "S08",
+      "category": "Programming Languages and Libraries",
+      "name": "OpenCV and ORB-SLAM3 integration",
+      "application": "Used ORB features, depth, and PnP-RANSAC for reference visual odometry; integrated the external ORB-SLAM3 tracker.",
+      "evidence_sources": [
+        {
+          "path": "project_source/experiments/priority_rgbd.py",
+          "line_start": 20,
+          "line_end": 52,
+          "symbol": "track"
+        },
+        {
+          "path": "project_source/experiments/priority_rgbd.py",
+          "line_start": 72,
+          "line_end": 109,
+          "symbol": "main"
+        },
+        {
+          "path": "project_source/experiments/native_continuation_build.py",
+          "line_start": 1,
+          "line_end": 86
+        }
+      ],
+      "report_sections": [
+        {
+          "path": "report_preparation/sections/06_architecture.md",
+          "line_start": 62,
+          "line_end": 73,
+          "section": "6.5"
+        },
+        {
+          "path": "report_preparation/sections/07_implementation.md",
+          "line_start": 3,
+          "line_end": 19,
+          "section": "7.1"
+        },
+        {
+          "path": "report_preparation/sections/07_implementation.md",
+          "line_start": 57,
+          "line_end": 74,
+          "section": "7.5"
+        }
+      ]
+    },
+    {
+      "id": "S09",
+      "category": "Machine Learning and Algorithms",
+      "name": "Histogram gradient boosting",
+      "application": "Trained risk classifiers and regressors for action cost, task completion, observation value, and paired policy outcomes.",
+      "evidence_sources": [
+        {
+          "path": "project_source/src/workcell_r_v08/risk_policy.py",
+          "line_start": 83,
+          "line_end": 138
+        },
+        {
+          "path": "project_source/src/workcell_r_v08/risk_policy.py",
+          "line_start": 169,
+          "line_end": 189
+        },
+        {
+          "path": "project_source/src/workcell_r_v12/selection.py",
+          "line_start": 70,
+          "line_end": 134,
+          "symbol": "PairedSelectors.estimates; PairedSelectors.predict",
+          "methods_evidence_id": "M049"
+        },
+        {
+          "path": "project_source/src/workcell_r_v12/selection.py",
+          "line_start": 146,
+          "line_end": 212,
+          "symbol": "fit_paired_selectors; freeze_paired_selection",
+          "methods_evidence_id": "M050"
+        }
+      ],
+      "report_sections": [
+        {
+          "path": "report_preparation/sections/05_methods.md",
+          "line_start": 207,
+          "line_end": 233,
+          "section": "5.8"
+        }
+      ]
+    },
+    {
+      "id": "S10",
+      "category": "Machine Learning and Algorithms",
+      "name": "Gaussian process regression",
+      "application": "Modeled cost and completion with Matérn and white-noise kernels; used posterior uncertainty in ranking and residual normalization.",
+      "evidence_sources": [
+        {
+          "path": "project_source/src/workcell_r_v10/selection.py",
+          "line_start": 142,
+          "line_end": 179,
+          "symbol": "Selectors.predict; Selectors.policy_fingerprint",
+          "methods_evidence_id": "M047"
+        },
+        {
+          "path": "project_source/src/workcell_r_v10/selection.py",
+          "line_start": 192,
+          "line_end": 212,
+          "symbol": "fit_selectors",
+          "methods_evidence_id": "M048"
+        },
+        {
+          "path": "project_source/src/workcell_r_v10/selection.py",
+          "line_start": 295,
+          "line_end": 356,
+          "symbol": "calibrate_selected_cost; calibrated_upper; calibrate_cost_envelope",
+          "methods_evidence_id": "M052"
+        }
+      ],
+      "report_sections": [
+        {
+          "path": "report_preparation/sections/05_methods.md",
+          "line_start": 207,
+          "line_end": 233,
+          "section": "5.8"
+        }
+      ]
+    },
+    {
+      "id": "S11",
+      "category": "Machine Learning and Algorithms",
+      "name": "Ridge regression and causal time-series features",
+      "application": "Predicted actuator delay and mean deceleration from completed stops, exponentially weighted summaries, trends, and operating conditions.",
+      "evidence_sources": [
+        {
+          "path": "project_source/src/workcell_r_v12/specialty.py",
+          "line_start": 30,
+          "line_end": 70,
+          "symbol": "BrakeMeasurement",
+          "methods_evidence_id": "M056"
+        },
+        {
+          "path": "project_source/src/workcell_r_v12/specialty.py",
+          "line_start": 92,
+          "line_end": 128,
+          "symbol": "causal_health_features",
+          "methods_evidence_id": "M057"
+        },
+        {
+          "path": "project_source/src/workcell_r_v12/specialty.py",
+          "line_start": 169,
+          "line_end": 189,
+          "symbol": "HealthUtilitySurrogate",
+          "methods_evidence_id": "M058"
+        },
+        {
+          "path": "project_source/src/workcell_r_v12/specialty.py",
+          "line_start": 371,
+          "line_end": 434
+        }
+      ],
+      "report_sections": [
+        {
+          "path": "report_preparation/sections/05_methods.md",
+          "line_start": 234,
+          "line_end": 263,
+          "section": "5.9"
+        }
+      ]
+    },
+    {
+      "id": "S12",
+      "category": "Machine Learning and Algorithms",
+      "name": "Discrete-time survival analysis",
+      "application": "Constructed first-event and censoring labels, fitted hazard models, and used cumulative event probabilities to schedule monitoring.",
+      "evidence_sources": [
+        {
+          "path": "project_source/src/workcell_r_v08/risk_policy.py",
+          "line_start": 200,
+          "line_end": 315
+        },
+        {
+          "path": "project_source/src/workcell_r_v08/experiment.py",
+          "line_start": 256,
+          "line_end": 315
+        }
+      ],
+      "report_sections": [
+        {
+          "path": "report_preparation/sections/05_methods.md",
+          "line_start": 3,
+          "line_end": 25,
+          "section": "5.1"
+        },
+        {
+          "path": "report_preparation/sections/07_implementation.md",
+          "line_start": 3,
+          "line_end": 19,
+          "section": "7.1"
+        }
+      ]
+    },
+    {
+      "id": "S13",
+      "category": "Machine Learning and Algorithms",
+      "name": "Episode-grouped cross-fitting",
+      "application": "Generated auxiliary predictions with three-fold cross-fitting while keeping all observations from each episode in the same fold.",
+      "evidence_sources": [
+        {
+          "path": "evidence/library/Workcell_R_v07_Experiments_2026-11-24.zip",
+          "line_start": 181,
+          "line_end": 201,
+          "symbol": "fit_models",
+          "archive_member": "workcell_r_v07/risk_models.py"
+        },
+        {
+          "path": "evidence/library/Workcell_R_v07_Improvement_Report_KO.md",
+          "line_start": 38,
+          "line_end": 42
+        }
+      ],
+      "report_sections": [
+        {
+          "path": "report_preparation/sections/05_methods.md",
+          "line_start": 3,
+          "line_end": 25,
+          "section": "5.1"
+        },
+        {
+          "path": "report_preparation/sections/07_implementation.md",
+          "line_start": 3,
+          "line_end": 19,
+          "section": "7.1"
+        }
+      ]
+    },
+    {
+      "id": "S14",
+      "category": "Machine Learning and Algorithms",
+      "name": "Cost-sensitive policy selection and value of information",
+      "application": "Learned policy and observation values and selected actions using expected gain, acquisition latency, freshness, and deadlines.",
+      "evidence_sources": [
+        {
+          "path": "project_source/src/workcell_r_v12/selection.py",
+          "line_start": 70,
+          "line_end": 134,
+          "symbol": "PairedSelectors.estimates; PairedSelectors.predict",
+          "methods_evidence_id": "M049"
+        },
+        {
+          "path": "project_source/src/workcell_r_v12/selection.py",
+          "line_start": 146,
+          "line_end": 212,
+          "symbol": "fit_paired_selectors; freeze_paired_selection",
+          "methods_evidence_id": "M050"
+        },
+        {
+          "path": "project_source/src/workcell_r_v12/querying.py",
+          "line_start": 7,
+          "line_end": 57,
+          "symbol": "QueryOffer; query_decision",
+          "methods_evidence_id": "M055"
+        },
+        {
+          "path": "project_source/src/workcell_r_v12/query_study.py",
+          "line_start": 21,
+          "line_end": 73,
+          "symbol": "run"
+        }
+      ],
+      "report_sections": [
+        {
+          "path": "report_preparation/sections/05_methods.md",
+          "line_start": 207,
+          "line_end": 233,
+          "section": "5.8"
+        }
+      ]
+    },
+    {
+      "id": "S15",
+      "category": "Data Processing and Data Quality",
+      "name": "Data contracts and measurement validation",
+      "application": "Validated dimensions, finite values, units, chronology, capture identities, physical bounds, and raw-record digests.",
+      "evidence_sources": [
+        {
+          "path": "project_source/src/workcell_r_v08/physics.py",
+          "line_start": 18,
+          "line_end": 78,
+          "symbol": "PiecewiseTrajectory",
+          "methods_evidence_id": "M002"
+        },
+        {
+          "path": "project_source/src/workcell_r_v08/runtime.py",
+          "line_start": 20,
+          "line_end": 38,
+          "symbol": "Observation",
+          "methods_evidence_id": "M009"
+        },
+        {
+          "path": "project_source/src/workcell_r_v12/actuator_qualification.py",
+          "line_start": 89,
+          "line_end": 173,
+          "symbol": "ActuatorMeasurement.validate; validate_measurements",
+          "methods_evidence_id": "M064"
+        },
+        {
+          "path": "project_source/experiments/continuation_physical_timing.py",
+          "line_start": 12,
+          "line_end": 66,
+          "symbol": "inspect_measurements",
+          "methods_evidence_id": "M081"
+        }
+      ],
+      "report_sections": [
+        {
+          "path": "report_preparation/sections/06_architecture.md",
+          "line_start": 14,
+          "line_end": 29,
+          "section": "6.2"
+        },
+        {
+          "path": "report_preparation/sections/07_implementation.md",
+          "line_start": 38,
+          "line_end": 56,
+          "section": "7.4"
+        },
+        {
+          "path": "report_preparation/sections/07_implementation.md",
+          "line_start": 75,
+          "line_end": 84,
+          "section": "7.6"
+        }
+      ]
+    },
+    {
+      "id": "S16",
+      "category": "Data Processing and Data Quality",
+      "name": "Causal snapshots and sensor provenance",
+      "application": "Used only arrived observations, retained original capture age after reinterpretation, and tracked map epochs and pose-validity status.",
+      "evidence_sources": [
+        {
+          "path": "project_source/src/workcell_r_v10/state_bounds.py",
+          "line_start": 153,
+          "line_end": 218,
+          "symbol": "build_state",
+          "methods_evidence_id": "M011"
+        },
+        {
+          "path": "project_source/src/workcell_r_v12/priority_control.py",
+          "line_start": 67,
+          "line_end": 84,
+          "symbol": "Transport; context",
+          "methods_evidence_id": "M023"
+        },
+        {
+          "path": "project_source/src/workcell_r_v12/global_viability_episode.py",
+          "line_start": 18,
+          "line_end": 31,
+          "symbol": "causal_snapshot",
+          "methods_evidence_id": "M024"
+        },
+        {
+          "path": "project_source/src/workcell_r_v10/real_slam/contracts.py",
+          "line_start": 83,
+          "line_end": 159,
+          "symbol": "TaskFrameGate",
+          "methods_evidence_id": "M069"
+        },
+        {
+          "path": "project_source/src/workcell_r_v12/real_slam/patch_atomic_publication.py",
+          "line_start": 38,
+          "line_end": 123,
+          "symbol": "patched_sources",
+          "methods_evidence_id": "M072"
+        },
+        {
+          "path": "project_source/src/workcell_r_v08/pose_replay.py",
+          "line_start": 85,
+          "line_end": 134
+        }
+      ],
+      "report_sections": [
+        {
+          "path": "report_preparation/sections/05_methods.md",
+          "line_start": 53,
+          "line_end": 89,
+          "section": "5.3"
+        },
+        {
+          "path": "report_preparation/sections/06_architecture.md",
+          "line_start": 3,
+          "line_end": 13,
+          "section": "6.1"
+        },
+        {
+          "path": "report_preparation/sections/06_architecture.md",
+          "line_start": 62,
+          "line_end": 73,
+          "section": "6.5"
+        }
+      ]
+    },
+    {
+      "id": "S17",
+      "category": "Data Processing and Data Quality",
+      "name": "Grouped data splitting and leakage prevention",
+      "application": "Separated fitting, selection, calibration, and test episodes; held out actuator devices and sessions using reproducible random seeds.",
+      "evidence_sources": [
+        {
+          "path": "project_source/src/workcell_r_v12/selection.py",
+          "line_start": 146,
+          "line_end": 212,
+          "symbol": "fit_paired_selectors; freeze_paired_selection",
+          "methods_evidence_id": "M050"
+        },
+        {
+          "path": "project_source/src/workcell_r_v12/selection.py",
+          "line_start": 215,
+          "line_end": 263,
+          "symbol": "calibrate_paired_cost; paired_coverage_report",
+          "methods_evidence_id": "M051"
+        },
+        {
+          "path": "project_source/src/workcell_r_v12/specialty.py",
+          "line_start": 131,
+          "line_end": 146,
+          "symbol": "validate_session_splits"
+        },
+        {
+          "path": "project_source/src/workcell_r_v12/study.py",
+          "line_start": 92,
+          "line_end": 120
+        }
+      ],
+      "report_sections": [
+        {
+          "path": "report_preparation/sections/05_methods.md",
+          "line_start": 207,
+          "line_end": 233,
+          "section": "5.8"
+        },
+        {
+          "path": "report_preparation/sections/05_methods.md",
+          "line_start": 234,
+          "line_end": 263,
+          "section": "5.9"
+        }
+      ]
+    },
+    {
+      "id": "S18",
+      "category": "Data Processing and Data Quality",
+      "name": "Typed joins, label audits, and denominator validation",
+      "application": "Preserved integer identifiers, validated paired joins, and recomputed costs, coverage populations, and episode, policy, and repetition counts.",
+      "evidence_sources": [
+        {
+          "path": "project_source/src/workcell_r_v12/analyze.py",
+          "line_start": 43,
+          "line_end": 135
+        },
+        {
+          "path": "project_source/src/workcell_r_v12/analyze.py",
+          "line_start": 187,
+          "line_end": 251,
+          "symbol": "main_analysis"
+        },
+        {
+          "path": "project_source/src/workcell_r_v12/analyze.py",
+          "line_start": 254,
+          "line_end": 307,
+          "symbol": "coverage_analysis"
+        }
+      ],
+      "report_sections": [
+        {
+          "path": "report_preparation/sections/05_methods.md",
+          "line_start": 207,
+          "line_end": 233,
+          "section": "5.8"
+        },
+        {
+          "path": "report_preparation/sections/07_implementation.md",
+          "line_start": 75,
+          "line_end": 84,
+          "section": "7.6"
+        }
+      ]
+    },
+    {
+      "id": "S19",
+      "category": "Data Processing and Data Quality",
+      "name": "Data provenance and SHA-256 integrity",
+      "application": "Hashed source, fitted models, raw inputs, result artifacts, and archive members and retained exact evidence inventories.",
+      "evidence_sources": [
+        {
+          "path": "project_source/src/workcell_r_v10/selection.py",
+          "line_start": 28,
+          "line_end": 91,
+          "symbol": "_prediction_state; _canonical_digest",
+          "methods_evidence_id": "M053"
+        },
+        {
+          "path": "project_source/scripts/checkpoint_evidence.py",
+          "line_start": 63,
+          "line_end": 129,
+          "symbol": "create"
+        },
+        {
+          "path": "project_source/scripts/restore_portable_workspace.py",
+          "line_start": 91,
+          "line_end": 138,
+          "symbol": "verify_kit"
+        }
+      ],
+      "report_sections": [
+        {
+          "path": "report_preparation/sections/06_architecture.md",
+          "line_start": 14,
+          "line_end": 29,
+          "section": "6.2"
+        },
+        {
+          "path": "report_preparation/sections/07_implementation.md",
+          "line_start": 57,
+          "line_end": 74,
+          "section": "7.5"
+        },
+        {
+          "path": "report_preparation/sections/07_implementation.md",
+          "line_start": 75,
+          "line_end": 84,
+          "section": "7.6"
+        }
+      ]
+    },
+    {
+      "id": "S20",
+      "category": "Evaluation and Experimental Design",
+      "name": "Paired experiments, ablations, and stress testing",
+      "application": "Compared algorithms and system variants on shared episodes or matched replay conditions, including controlled shifts and injected disturbances.",
+      "evidence_sources": [
+        {
+          "path": "project_source/src/workcell_r_v12/analyze.py",
+          "line_start": 121,
+          "line_end": 174
+        },
+        {
+          "path": "project_source/experiments/run_continuation_timing.py",
+          "line_start": 119,
+          "line_end": 184
+        },
+        {
+          "path": "project_source/docs/NATIVE_CONTINUATION_20261130.md",
+          "line_start": 23,
+          "line_end": 37
+        },
+        {
+          "path": "project_source/src/workcell_r_v08/environment.py",
+          "line_start": 264,
+          "line_end": 359,
+          "symbol": "generate_episode"
+        }
+      ],
+      "report_sections": [
+        {
+          "path": "report_preparation/sections/05_methods.md",
+          "line_start": 207,
+          "line_end": 233,
+          "section": "5.8"
+        },
+        {
+          "path": "report_preparation/sections/07_implementation.md",
+          "line_start": 75,
+          "line_end": 84,
+          "section": "7.6"
+        }
+      ]
+    },
+    {
+      "id": "S21",
+      "category": "Evaluation and Experimental Design",
+      "name": "Frozen protocols and held-out evaluation",
+      "application": "Locked seeds, source revisions, fitted models, candidates, evaluation criteria, and test populations before result analysis.",
+      "evidence_sources": [
+        {
+          "path": "project_source/src/workcell_r_v12/study.py",
+          "line_start": 239,
+          "line_end": 258,
+          "symbol": "freeze"
+        },
+        {
+          "path": "project_source/experiments/registrations/continuation-timing-v2.json",
+          "line_start": 1,
+          "line_end": 453
+        },
+        {
+          "path": "project_source/experiments/run_continuation_timing.py",
+          "line_start": 1,
+          "line_end": 90
+        }
+      ],
+      "report_sections": [
+        {
+          "path": "report_preparation/sections/07_implementation.md",
+          "line_start": 57,
+          "line_end": 74,
+          "section": "7.5"
+        }
+      ]
+    },
+    {
+      "id": "S22",
+      "category": "Evaluation and Experimental Design",
+      "name": "Independent trajectory and task evaluation",
+      "application": "Scored continuous clearance and checked executed trajectories, uninterrupted dwell, task deadlines, and stationary return to the home position.",
+      "evidence_sources": [
+        {
+          "path": "project_source/src/workcell_r_v08/physics.py",
+          "line_start": 194,
+          "line_end": 248,
+          "symbol": "_stationary_times; continuous_clearance",
+          "methods_evidence_id": "M005"
+        },
+        {
+          "path": "project_source/experiments/run_continuation_control.py",
+          "line_start": 123,
+          "line_end": 155,
+          "symbol": "one",
+          "methods_evidence_id": "M096"
+        },
+        {
+          "path": "project_source/experiments/verify_continuation_control.py",
+          "line_start": 58,
+          "line_end": 100,
+          "symbol": "validate",
+          "methods_evidence_id": "M097"
+        }
+      ],
+      "report_sections": [
+        {
+          "path": "report_preparation/sections/05_methods.md",
+          "line_start": 26,
+          "line_end": 52,
+          "section": "5.2"
+        },
+        {
+          "path": "report_preparation/sections/05_methods.md",
+          "line_start": 160,
+          "line_end": 184,
+          "section": "5.6"
+        },
+        {
+          "path": "report_preparation/sections/06_architecture.md",
+          "line_start": 52,
+          "line_end": 61,
+          "section": "6.4"
+        },
+        {
+          "path": "report_preparation/sections/07_implementation.md",
+          "line_start": 75,
+          "line_end": 84,
+          "section": "7.6"
+        }
+      ]
+    },
+    {
+      "id": "S23",
+      "category": "Evaluation and Experimental Design",
+      "name": "SLAM accuracy, freshness, and recovery benchmarking",
+      "application": "Measured absolute trajectory error, relative pose error, map-specific alignment, publication age, fresh-valid availability, input retention, and recovery time.",
+      "evidence_sources": [
+        {
+          "path": "project_source/src/workcell_r_v09/real_slam/benchmark.py",
+          "line_start": 95,
+          "line_end": 160
+        },
+        {
+          "path": "project_source/src/workcell_r_v12/real_slam/native_audit.py",
+          "line_start": 33,
+          "line_end": 51,
+          "symbol": "score_by_map"
+        },
+        {
+          "path": "project_source/src/workcell_r_v12/real_slam/native_audit.py",
+          "line_start": 53,
+          "line_end": 134,
+          "symbol": "audit_run"
+        },
+        {
+          "path": "project_source/src/workcell_r_v12/real_slam/evaluate_native.py",
+          "line_start": 25,
+          "line_end": 53,
+          "symbol": "temporal_metrics"
+        }
+      ],
+      "report_sections": [
+        {
+          "path": "report_preparation/sections/06_architecture.md",
+          "line_start": 62,
+          "line_end": 73,
+          "section": "6.5"
+        },
+        {
+          "path": "report_preparation/sections/07_implementation.md",
+          "line_start": 3,
+          "line_end": 19,
+          "section": "7.1"
+        }
+      ]
+    },
+    {
+      "id": "S24",
+      "category": "Evaluation and Experimental Design",
+      "name": "Latency distributions and output-equivalence benchmarking",
+      "application": "Measured p50, p95, p99, and maximum latency; separated compilation from steady state and compared paired decision and trajectory outputs.",
+      "evidence_sources": [
+        {
+          "path": "project_source/experiments/run_continuation_timing.py",
+          "line_start": 96,
+          "line_end": 151
+        },
+        {
+          "path": "project_source/experiments/CONTINUATION_TIMING.md",
+          "line_start": 105,
+          "line_end": 145
+        },
+        {
+          "path": "project_source/experiments/receipts/continuation-timing-v2.json",
+          "line_start": 385,
+          "line_end": 435
+        }
+      ],
+      "report_sections": [
+        {
+          "path": "report_preparation/sections/07_implementation.md",
+          "line_start": 28,
+          "line_end": 37,
+          "section": "7.3"
+        },
+        {
+          "path": "report_preparation/sections/07_implementation.md",
+          "line_start": 38,
+          "line_end": 56,
+          "section": "7.4"
+        }
+      ]
+    },
+    {
+      "id": "S25",
+      "category": "Statistics, Calibration and Optimization",
+      "name": "Isotonic probability calibration",
+      "application": "Fitted isotonic risk calibrators on disjoint data and evaluated probability accuracy using Brier scores and calibration summaries.",
+      "evidence_sources": [
+        {
+          "path": "project_source/src/workcell_r_v08/risk_policy.py",
+          "line_start": 109,
+          "line_end": 148
+        },
+        {
+          "path": "evidence/library/Workcell_R_v07_Experiments_2026-11-24.zip",
+          "line_start": 235,
+          "line_end": 244,
+          "symbol": "fit_calibration",
+          "archive_member": "workcell_r_v07/risk_models.py"
+        }
+      ],
+      "report_sections": [
+        {
+          "path": "report_preparation/sections/05_methods.md",
+          "line_start": 207,
+          "line_end": 233,
+          "section": "5.8"
+        },
+        {
+          "path": "report_preparation/sections/07_implementation.md",
+          "line_start": 3,
+          "line_end": 19,
+          "section": "7.1"
+        }
+      ]
+    },
+    {
+      "id": "S26",
+      "category": "Statistics, Calibration and Optimization",
+      "name": "Quantile regression and conformalized quantile regression",
+      "application": "Estimated lower and upper margins, resolved quantile crossing, and applied finite-sample corrections to one-sided and two-sided bounds.",
+      "evidence_sources": [
+        {
+          "path": "evidence/library/Workcell_R_v07_Experiments_2026-11-24.zip",
+          "line_start": 181,
+          "line_end": 201,
+          "symbol": "fit_models",
+          "archive_member": "workcell_r_v07/risk_models.py"
+        },
+        {
+          "path": "evidence/library/Workcell_R_v07_Experiments_2026-11-24.zip",
+          "line_start": 204,
+          "line_end": 209,
+          "symbol": "finite_sample_quantile",
+          "archive_member": "workcell_r_v07/risk_models.py"
+        },
+        {
+          "path": "evidence/library/Workcell_R_v07_Experiments_2026-11-24.zip",
+          "line_start": 235,
+          "line_end": 244,
+          "symbol": "fit_calibration",
+          "archive_member": "workcell_r_v07/risk_models.py"
+        },
+        {
+          "path": "evidence/library/Workcell_R_v07_Improvement_Report_KO.md",
+          "line_start": 97,
+          "line_end": 114
+        }
+      ],
+      "report_sections": [
+        {
+          "path": "report_preparation/sections/05_methods.md",
+          "line_start": 3,
+          "line_end": 25,
+          "section": "5.1"
+        },
+        {
+          "path": "report_preparation/sections/05_methods.md",
+          "line_start": 207,
+          "line_end": 233,
+          "section": "5.8"
+        },
+        {
+          "path": "report_preparation/sections/07_implementation.md",
+          "line_start": 3,
+          "line_end": 19,
+          "section": "7.1"
+        }
+      ]
+    },
+    {
+      "id": "S27",
+      "category": "Statistics, Calibration and Optimization",
+      "name": "Source-balanced calibration and split conformal bounds",
+      "application": "Compared fixed-label-budget source balancing and implemented selected-cost residual bounds, Gaussian-process residual normalization, and joint policy envelopes.",
+      "evidence_sources": [
+        {
+          "path": "evidence/library/Workcell_R_v07_Experiments_2026-11-24.zip",
+          "line_start": 179,
+          "line_end": 267,
+          "symbol": "run_one",
+          "archive_member": "workcell_r_v07/risk_validation.py"
+        },
+        {
+          "path": "project_source/src/workcell_r_v12/selection.py",
+          "line_start": 215,
+          "line_end": 263,
+          "symbol": "calibrate_paired_cost; paired_coverage_report",
+          "methods_evidence_id": "M051"
+        },
+        {
+          "path": "project_source/src/workcell_r_v10/selection.py",
+          "line_start": 295,
+          "line_end": 356,
+          "symbol": "calibrate_selected_cost; calibrated_upper; calibrate_cost_envelope",
+          "methods_evidence_id": "M052"
+        },
+        {
+          "path": "project_source/src/workcell_r_v10/selection.py",
+          "line_start": 28,
+          "line_end": 91,
+          "symbol": "_prediction_state; _canonical_digest",
+          "methods_evidence_id": "M053"
+        }
+      ],
+      "report_sections": [
+        {
+          "path": "report_preparation/sections/05_methods.md",
+          "line_start": 207,
+          "line_end": 233,
+          "section": "5.8"
+        }
+      ]
+    },
+    {
+      "id": "S28",
+      "category": "Statistics, Calibration and Optimization",
+      "name": "Paired and hierarchical bootstrap",
+      "application": "Resampled paired episode outcomes and model runs, with run and domain strata retained in fixed-fit analyses.",
+      "evidence_sources": [
+        {
+          "path": "project_source/src/workcell_r_v12/analyze.py",
+          "line_start": 138,
+          "line_end": 155,
+          "symbol": "bootstrap_pair"
+        },
+        {
+          "path": "project_source/src/workcell_r_v08/experiment.py",
+          "line_start": 350,
+          "line_end": 378
+        }
+      ],
+      "report_sections": [
+        {
+          "path": "report_preparation/sections/05_methods.md",
+          "line_start": 207,
+          "line_end": 233,
+          "section": "5.8"
+        },
+        {
+          "path": "report_preparation/sections/07_implementation.md",
+          "line_start": 75,
+          "line_end": 84,
+          "section": "7.6"
+        }
+      ]
+    },
+    {
+      "id": "S29",
+      "category": "Statistics, Calibration and Optimization",
+      "name": "Exact binomial bounds and multiple-testing control",
+      "application": "Applied Clopper-Pearson bounds, binomial tests, intersection-union tests, and Bonferroni allocation to predefined evaluation families.",
+      "evidence_sources": [
+        {
+          "path": "project_source/src/workcell_r_v08/certification.py",
+          "line_start": 33,
+          "line_end": 102
+        },
+        {
+          "path": "project_source/src/workcell_r_v09/certification_v09.py",
+          "line_start": 123,
+          "line_end": 243,
+          "symbol": "certify_iut_family"
+        },
+        {
+          "path": "project_source/src/workcell_r_v10/certification.py",
+          "line_start": 86,
+          "line_end": 133,
+          "symbol": "certify_constrained_family"
+        }
+      ],
+      "report_sections": [
+        {
+          "path": "report_preparation/sections/05_methods.md",
+          "line_start": 207,
+          "line_end": 233,
+          "section": "5.8"
+        }
+      ]
+    },
+    {
+      "id": "S30",
+      "category": "Statistics, Calibration and Optimization",
+      "name": "Paired noninferiority, superiority, and empirical Bernstein bounds",
+      "application": "Evaluated paired completion and bounded task costs using predefined support ranges and finite-sample uncertainty bounds.",
+      "evidence_sources": [
+        {
+          "path": "project_source/src/workcell_r_v10/certification.py",
+          "line_start": 47,
+          "line_end": 83,
+          "symbol": "paired_noninferiority_test"
+        },
+        {
+          "path": "project_source/src/workcell_r_v09/certification_v09.py",
+          "line_start": 54,
+          "line_end": 70,
+          "symbol": "paired_completion_test"
+        },
+        {
+          "path": "project_source/src/workcell_r_v09/certification_v09.py",
+          "line_start": 73,
+          "line_end": 120
+        }
+      ],
+      "report_sections": [
+        {
+          "path": "report_preparation/sections/05_methods.md",
+          "line_start": 207,
+          "line_end": 233,
+          "section": "5.8"
+        }
+      ]
+    },
+    {
+      "id": "S31",
+      "category": "Statistics, Calibration and Optimization",
+      "name": "Convex optimization and Lagrangian duality",
+      "application": "Implemented distance lower bounds for intersections of balls and slabs using nonnegative dual multipliers and coordinate updates.",
+      "evidence_sources": [
+        {
+          "path": "project_source/src/workcell_r_v12/geometry.py",
+          "line_start": 103,
+          "line_end": 131,
+          "symbol": "_dual_squared",
+          "methods_evidence_id": "M017"
+        },
+        {
+          "path": "project_source/src/workcell_r_v12/geometry.py",
+          "line_start": 134,
+          "line_end": 204,
+          "symbol": "refine_distance_lower",
+          "methods_evidence_id": "M019"
+        }
+      ],
+      "report_sections": [
+        {
+          "path": "report_preparation/sections/05_methods.md",
+          "line_start": 111,
+          "line_end": 159,
+          "section": "5.5"
+        },
+        {
+          "path": "report_preparation/sections/07_implementation.md",
+          "line_start": 3,
+          "line_end": 19,
+          "section": "7.1"
+        }
+      ]
+    },
+    {
+      "id": "S32",
+      "category": "Statistics, Calibration and Optimization",
+      "name": "Numerical feasibility analysis and differential validation",
+      "application": "Validated geometric bounds using feasible witnesses, thin-set cases, analytic reference solutions, and independent numerical optimization.",
+      "evidence_sources": [
+        {
+          "path": "project_source/src/workcell_r_v12/geometry.py",
+          "line_start": 43,
+          "line_end": 100,
+          "symbol": "feasible_witness; proved_empty_support",
+          "methods_evidence_id": "M018"
+        },
+        {
+          "path": "project_source/src/workcell_r_v12/geometry.py",
+          "line_start": 134,
+          "line_end": 204,
+          "symbol": "refine_distance_lower",
+          "methods_evidence_id": "M019"
+        },
+        {
+          "path": "project_source/src/workcell_r_v12/state_bounds.py",
+          "line_start": 13,
+          "line_end": 51,
+          "symbol": "TightenedStateBounds; tighten_state",
+          "methods_evidence_id": "M020"
+        },
+        {
+          "path": "project_source/src/workcell_r_v12/tests/test_geometry_v11.py",
+          "line_start": 14,
+          "line_end": 97,
+          "symbol": "test methods",
+          "methods_evidence_id": "M086"
+        }
+      ],
+      "report_sections": [
+        {
+          "path": "report_preparation/sections/05_methods.md",
+          "line_start": 111,
+          "line_end": 159,
+          "section": "5.5"
+        },
+        {
+          "path": "report_preparation/sections/07_implementation.md",
+          "line_start": 75,
+          "line_end": 84,
+          "section": "7.6"
+        }
+      ]
+    },
+    {
+      "id": "S33",
+      "category": "Statistics, Calibration and Optimization",
+      "name": "Sparse nonlinear least squares and rigid registration",
+      "application": "Implemented SE(2) pose-graph residuals and analytic Jacobians and used SE(3) Kabsch/SVD alignment with separate fitting and validation landmarks.",
+      "evidence_sources": [
+        {
+          "path": "evidence/library/Workcell_R_v07_Experiments_2026-11-24.zip",
+          "line_start": 75,
+          "line_end": 127,
+          "symbol": "PoseGraph",
+          "archive_member": "workcell_r_pilot/slam_backend_pilot.py"
+        },
+        {
+          "path": "evidence/library/Workcell_R_v07_Experiments_2026-11-24.zip",
+          "line_start": 130,
+          "line_end": 145,
+          "symbol": "check_jacobian",
+          "archive_member": "workcell_r_pilot/slam_backend_pilot.py"
+        },
+        {
+          "path": "evidence/library/Workcell_R_v07_Experiments_2026-11-24.zip",
+          "line_start": 148,
+          "line_end": 186,
+          "symbol": "solve_graph",
+          "archive_member": "workcell_r_pilot/slam_backend_pilot.py"
+        },
+        {
+          "path": "project_source/src/workcell_r_v12/real_slam/registration.py",
+          "line_start": 91,
+          "line_end": 209,
+          "symbol": "RegisteredTaskFrameGate; bind_registered",
+          "methods_evidence_id": "M071"
+        }
+      ],
+      "report_sections": [
+        {
+          "path": "report_preparation/sections/05_methods.md",
+          "line_start": 3,
+          "line_end": 25,
+          "section": "5.1"
+        },
+        {
+          "path": "report_preparation/sections/06_architecture.md",
+          "line_start": 62,
+          "line_end": 73,
+          "section": "6.5"
+        },
+        {
+          "path": "report_preparation/sections/07_implementation.md",
+          "line_start": 3,
+          "line_end": 19,
+          "section": "7.1"
+        }
+      ]
+    },
+    {
+      "id": "S34",
+      "category": "Systems and Performance Engineering",
+      "name": "Profiling and immutable snapshot caching",
+      "application": "Prepared contiguous read-only arrays and bounded state-query caches to reuse observation, velocity, and geometric calculations.",
+      "evidence_sources": [
+        {
+          "path": "project_source/src/workcell_r_v10/state_bounds.py",
+          "line_start": 221,
+          "line_end": 238,
+          "symbol": "StateBuilder",
+          "methods_evidence_id": "M015"
+        },
+        {
+          "path": "project_source/experiments/priority_kernels.py",
+          "line_start": 7,
+          "line_end": 63,
+          "symbol": "Prepared",
+          "methods_evidence_id": "M075"
+        },
+        {
+          "path": "project_source/experiments/continuation_kernels.py",
+          "line_start": 116,
+          "line_end": 137,
+          "symbol": "PreparedNative; prepared_joint",
+          "methods_evidence_id": "M076"
+        },
+        {
+          "path": "project_source/experiments/CONTINUATION_TIMING.md",
+          "line_start": 187,
+          "line_end": 191
+        },
+        {
+          "path": "project_source/experiments/receipts/continuation-timing-v2.json",
+          "line_start": 475,
+          "line_end": 484
+        }
+      ],
+      "report_sections": [
+        {
+          "path": "report_preparation/sections/07_implementation.md",
+          "line_start": 20,
+          "line_end": 27,
+          "section": "7.2"
+        },
+        {
+          "path": "report_preparation/sections/07_implementation.md",
+          "line_start": 28,
+          "line_end": 37,
+          "section": "7.3"
+        }
+      ]
+    },
+    {
+      "id": "S35",
+      "category": "Systems and Performance Engineering",
+      "name": "Serial CPU kernel optimization",
+      "application": "Accelerated repeated geometric and forecast arithmetic with fast-math disabled and verified decision, path, fallback, and margin equivalence.",
+      "evidence_sources": [
+        {
+          "path": "project_source/experiments/continuation_kernels.py",
+          "line_start": 17,
+          "line_end": 113,
+          "symbol": "_dual_sweep; refine_distance_lower_fast",
+          "methods_evidence_id": "M074"
+        },
+        {
+          "path": "project_source/experiments/continuation_kernels.py",
+          "line_start": 140,
+          "line_end": 246,
+          "symbol": "_forecast_lower; monitor_utility; rank_schedules",
+          "methods_evidence_id": "M077"
+        },
+        {
+          "path": "project_source/experiments/continuation_kernels.py",
+          "line_start": 249,
+          "line_end": 255,
+          "symbol": "warmup",
+          "methods_evidence_id": "M078"
+        },
+        {
+          "path": "project_source/experiments/receipts/continuation-timing-v2.json",
+          "line_start": 385,
+          "line_end": 435
+        }
+      ],
+      "report_sections": [
+        {
+          "path": "report_preparation/sections/07_implementation.md",
+          "line_start": 28,
+          "line_end": 37,
+          "section": "7.3"
+        }
+      ]
+    },
+    {
+      "id": "S36",
+      "category": "Systems and Performance Engineering",
+      "name": "Multiprocessing and deadline watchdogs",
+      "application": "Implemented independent-process arm/cancel signaling with monotonic deadlines and measured software fallback-signal emission timing.",
+      "evidence_sources": [
+        {
+          "path": "project_source/experiments/test_priority_timing.py",
+          "line_start": 28,
+          "line_end": 70,
+          "symbol": "watchdog; observed_deadlines",
+          "methods_evidence_id": "M080"
+        },
+        {
+          "path": "project_source/experiments/CONTINUATION_TIMING.md",
+          "line_start": 136,
+          "line_end": 145
+        }
+      ],
+      "report_sections": [
+        {
+          "path": "report_preparation/sections/07_implementation.md",
+          "line_start": 38,
+          "line_end": 56,
+          "section": "7.4"
+        }
+      ]
+    },
+    {
+      "id": "S37",
+      "category": "Systems and Performance Engineering",
+      "name": "Producer-consumer queues and concurrency control",
+      "application": "Used bounded queues, mutexes, condition variables, and lock-protected publication snapshots for asynchronous RGB-D processing.",
+      "evidence_sources": [
+        {
+          "path": "project_source/src/workcell_r_v12/real_slam/native/bounded_decode_queue.hpp",
+          "line_start": 1,
+          "line_end": 124
+        },
+        {
+          "path": "project_source/src/workcell_r_v12/real_slam/patch_atomic_publication.py",
+          "line_start": 38,
+          "line_end": 123,
+          "symbol": "patched_sources",
+          "methods_evidence_id": "M072"
+        },
+        {
+          "path": "project_source/src/workcell_r_v12/real_slam/queueing.py",
+          "line_start": 12,
+          "line_end": 69,
+          "symbol": "QueueConfig; choose_index; simulate_service_trace",
+          "methods_evidence_id": "M073"
+        },
+        {
+          "path": "project_source/src/workcell_r_v12/real_slam/native/WorkcellPublication.h",
+          "line_start": 1,
+          "line_end": 34,
+          "symbol": "WorkcellPublication; WorkcellIdentityMatches; WorkcellScopeExit",
+          "methods_evidence_id": "M095"
+        }
+      ],
+      "report_sections": [
+        {
+          "path": "report_preparation/sections/06_architecture.md",
+          "line_start": 62,
+          "line_end": 73,
+          "section": "6.5"
+        },
+        {
+          "path": "report_preparation/sections/07_implementation.md",
+          "line_start": 3,
+          "line_end": 19,
+          "section": "7.1"
+        }
+      ]
+    },
+    {
+      "id": "S38",
+      "category": "Systems and Performance Engineering",
+      "name": "Event-time and software-clock modeling",
+      "application": "Tracked capture, observation availability, reinterpretation, computation, replay service, and modeled actuator-response times as distinct quantities.",
+      "evidence_sources": [
+        {
+          "path": "project_source/src/workcell_r_v08/runtime.py",
+          "line_start": 20,
+          "line_end": 38,
+          "symbol": "Observation",
+          "methods_evidence_id": "M009"
+        },
+        {
+          "path": "project_source/src/workcell_r_v12/controller.py",
+          "line_start": 415,
+          "line_end": 445,
+          "symbol": "evaluate_episode.record",
+          "methods_evidence_id": "M037"
+        },
+        {
+          "path": "project_source/src/workcell_r_v12/runtime_study.py",
+          "line_start": 30,
+          "line_end": 116,
+          "symbol": "runtime_evaluate; run",
+          "methods_evidence_id": "M079"
+        },
+        {
+          "path": "project_source/experiments/test_priority_timing.py",
+          "line_start": 28,
+          "line_end": 70,
+          "symbol": "watchdog; observed_deadlines",
+          "methods_evidence_id": "M080"
+        },
+        {
+          "path": "project_source/experiments/continuation_physical_timing.py",
+          "line_start": 12,
+          "line_end": 66,
+          "symbol": "inspect_measurements",
+          "methods_evidence_id": "M081"
+        },
+        {
+          "path": "project_source/src/workcell_r_v08/pose_replay.py",
+          "line_start": 1,
+          "line_end": 10
+        }
+      ],
+      "report_sections": [
+        {
+          "path": "report_preparation/sections/06_architecture.md",
+          "line_start": 30,
+          "line_end": 51,
+          "section": "6.3"
+        },
+        {
+          "path": "report_preparation/sections/07_implementation.md",
+          "line_start": 38,
+          "line_end": 56,
+          "section": "7.4"
+        }
+      ]
+    },
+    {
+      "id": "S39",
+      "category": "Software Engineering, Testing and Reliability",
+      "name": "pytest and unittest",
+      "application": "Developed regression and invariant tests for numerical bounds, causal contracts, complete task trajectories, native audits, and restoration defenses.",
+      "evidence_sources": [
+        {
+          "path": "project_source/src/workcell_r_v12/tests/test_geometry_v11.py",
+          "line_start": 14,
+          "line_end": 97,
+          "symbol": "test methods",
+          "methods_evidence_id": "M086"
+        },
+        {
+          "path": "project_source/src/workcell_r_v12/tests/test_v12_contracts.py",
+          "line_start": 26,
+          "line_end": 119,
+          "symbol": "test functions",
+          "methods_evidence_id": "M087"
+        },
+        {
+          "path": "project_source/src/workcell_r_v12/tests/test_specialty_bridge.py",
+          "line_start": 31,
+          "line_end": 130,
+          "symbol": "test methods",
+          "methods_evidence_id": "M088"
+        },
+        {
+          "path": "project_source/src/workcell_r_v12/tests/test_continuation_control.py",
+          "line_start": 32,
+          "line_end": 99,
+          "symbol": "test functions",
+          "methods_evidence_id": "M089"
+        },
+        {
+          "path": "project_source/src/workcell_r_v12/tests/test_continuation_kernels.py",
+          "line_start": 28,
+          "line_end": 166,
+          "symbol": "test functions",
+          "methods_evidence_id": "M090"
+        },
+        {
+          "path": "project_source/tests/test_restore_portable_workspace.py",
+          "line_start": 1,
+          "line_end": 300
+        }
+      ],
+      "report_sections": [
+        {
+          "path": "report_preparation/sections/07_implementation.md",
+          "line_start": 75,
+          "line_end": 84,
+          "section": "7.6"
+        }
+      ]
+    },
+    {
+      "id": "S40",
+      "category": "Software Engineering, Testing and Reliability",
+      "name": "Differential testing and crash regression",
+      "application": "Compared reference and compiled implementations on identical inputs and verified the native map-reset publication repair with replay evidence.",
+      "evidence_sources": [
+        {
+          "path": "project_source/experiments/run_continuation_timing.py",
+          "line_start": 119,
+          "line_end": 151
+        },
+        {
+          "path": "project_source/src/workcell_r_v12/tests/test_native_continuation.py",
+          "line_start": 1,
+          "line_end": 91
+        },
+        {
+          "path": "project_source/src/workcell_r_v12/real_slam/native/queue_selftest.cc",
+          "line_start": 1,
+          "line_end": 57
+        },
+        {
+          "path": "project_source/src/workcell_r_v12/real_slam/native/WorkcellPublication.h",
+          "line_start": 1,
+          "line_end": 34,
+          "symbol": "WorkcellPublication; WorkcellIdentityMatches; WorkcellScopeExit",
+          "methods_evidence_id": "M095"
+        }
+      ],
+      "report_sections": [
+        {
+          "path": "report_preparation/sections/07_implementation.md",
+          "line_start": 28,
+          "line_end": 37,
+          "section": "7.3"
+        },
+        {
+          "path": "report_preparation/sections/07_implementation.md",
+          "line_start": 75,
+          "line_end": 84,
+          "section": "7.6"
+        }
+      ]
+    },
+    {
+      "id": "S41",
+      "category": "Software Engineering, Testing and Reliability",
+      "name": "Baseline integrity and isolated validation",
+      "application": "Checked baseline hashes and evaluation records and ran validation in isolated workspace copies with source and Git-state verification.",
+      "evidence_sources": [
+        {
+          "path": "project_source/workcell.py",
+          "line_start": 41,
+          "line_end": 74
+        },
+        {
+          "path": "project_source/scripts/validate_continuation.py",
+          "line_start": 26,
+          "line_end": 110,
+          "symbol": "main"
+        }
+      ],
+      "report_sections": [
+        {
+          "path": "report_preparation/sections/07_implementation.md",
+          "line_start": 57,
+          "line_end": 74,
+          "section": "7.5"
+        },
+        {
+          "path": "report_preparation/sections/07_implementation.md",
+          "line_start": 75,
+          "line_end": 84,
+          "section": "7.6"
+        }
+      ]
+    },
+    {
+      "id": "S42",
+      "category": "Software Engineering, Testing and Reliability",
+      "name": "Archive safety and integrity validation",
+      "application": "Validated extraction paths, links, destination separation, long-path handling, exact hashed membership, and corruption detection.",
+      "evidence_sources": [
+        {
+          "path": "project_source/scripts/restore_portable_workspace.py",
+          "line_start": 53,
+          "line_end": 157
+        },
+        {
+          "path": "project_source/scripts/restore_evidence_checkpoint.py",
+          "line_start": 20,
+          "line_end": 32,
+          "symbol": "target"
+        },
+        {
+          "path": "project_source/scripts/restore_native_workspace.sh",
+          "line_start": 1,
+          "line_end": 244
+        },
+        {
+          "path": "project_source/tests/test_restore_portable_workspace.py",
+          "line_start": 1,
+          "line_end": 300
+        }
+      ],
+      "report_sections": [
+        {
+          "path": "report_preparation/sections/07_implementation.md",
+          "line_start": 57,
+          "line_end": 74,
+          "section": "7.5"
+        },
+        {
+          "path": "report_preparation/sections/07_implementation.md",
+          "line_start": 75,
+          "line_end": 84,
+          "section": "7.6"
+        }
+      ]
+    },
+    {
+      "id": "S43",
+      "category": "Tools, Infrastructure and Environments",
+      "name": "Git, worktrees, and bundle restoration",
+      "application": "Maintained isolated worktrees and frozen revisions and restored repository references and auxiliary worktree histories from Git bundles.",
+      "evidence_sources": [
+        {
+          "path": "project_source/scripts/restore_portable_workspace.py",
+          "line_start": 193,
+          "line_end": 252
+        },
+        {
+          "path": "project_source/scripts/restore_portable_workspace.py",
+          "line_start": 305,
+          "line_end": 367
+        },
+        {
+          "path": "project_source/tests/test_restore_portable_workspace.py",
+          "line_start": 257,
+          "line_end": 300,
+          "symbol": "test_bundle_auxiliary_heads_preserve_detached_orphan_commit"
+        }
+      ],
+      "report_sections": [
+        {
+          "path": "report_preparation/sections/07_implementation.md",
+          "line_start": 57,
+          "line_end": 74,
+          "section": "7.5"
+        }
+      ]
+    },
+    {
+      "id": "S44",
+      "category": "Tools, Infrastructure and Environments",
+      "name": "GitHub Actions and release engineering",
+      "application": "Configured Windows and Ubuntu CI, verified release commits and tags, and published checksum-verified packages and validation artifacts.",
+      "evidence_sources": [
+        {
+          "path": "project_source/.github/workflows/ci.yml",
+          "line_start": 1,
+          "line_end": 139
+        },
+        {
+          "path": "evidence/readback_published_release_receipt.json",
+          "line_start": 1,
+          "line_end": 84
+        },
+        {
+          "path": "evidence/readback_portability_validation.json",
+          "line_start": 1,
+          "line_end": 628
+        }
+      ],
+      "report_sections": [
+        {
+          "path": "report_preparation/sections/07_implementation.md",
+          "line_start": 57,
+          "line_end": 74,
+          "section": "7.5"
+        },
+        {
+          "path": "report_preparation/sections/07_implementation.md",
+          "line_start": 75,
+          "line_end": 84,
+          "section": "7.6"
+        }
+      ]
+    },
+    {
+      "id": "S45",
+      "category": "Tools, Infrastructure and Environments",
+      "name": "Python packaging and offline dependencies",
+      "application": "Used setuptools, pip, virtual environments, pinned requirements, dependency wheels, and hashed offline locks to rebuild execution environments.",
+      "evidence_sources": [
+        {
+          "path": "project_source/pyproject.toml",
+          "line_start": 1,
+          "line_end": 31
+        },
+        {
+          "path": "project_source/requirements.txt",
+          "line_start": 1,
+          "line_end": 6
+        },
+        {
+          "path": "project_source/requirements-kernels.txt",
+          "line_start": 1,
+          "line_end": 2
+        },
+        {
+          "path": "project_source/scripts/restore_portable_workspace.py",
+          "line_start": 370,
+          "line_end": 528
+        }
+      ],
+      "report_sections": [
+        {
+          "path": "report_preparation/sections/07_implementation.md",
+          "line_start": 57,
+          "line_end": 74,
+          "section": "7.5"
+        }
+      ]
+    },
+    {
+      "id": "S46",
+      "category": "Tools, Infrastructure and Environments",
+      "name": "CMake, GNU toolchains, Linux, and WSL",
+      "application": "Built the native tracker and wrapper and reconstructed Linux execution environments using local packages and runtime libraries.",
+      "evidence_sources": [
+        {
+          "path": "project_source/experiments/native_continuation_build.py",
+          "line_start": 1,
+          "line_end": 86
+        },
+        {
+          "path": "project_source/scripts/restore_native_workspace.sh",
+          "line_start": 1,
+          "line_end": 244
+        }
+      ],
+      "report_sections": [
+        {
+          "path": "report_preparation/sections/07_implementation.md",
+          "line_start": 3,
+          "line_end": 19,
+          "section": "7.1"
+        },
+        {
+          "path": "report_preparation/sections/07_implementation.md",
+          "line_start": 57,
+          "line_end": 74,
+          "section": "7.5"
+        }
+      ]
+    },
+    {
+      "id": "S47",
+      "category": "Tools, Infrastructure and Environments",
+      "name": "Cross-platform research packaging",
+      "application": "Bundled Python and Git runtimes, preserved source and raw evidence in ZIP/tar archives, and verified restoration at a new workspace path.",
+      "evidence_sources": [
+        {
+          "path": "project_source/scripts/restore_portable_workspace.py",
+          "line_start": 170,
+          "line_end": 190,
+          "symbol": "copy_runtime"
+        },
+        {
+          "path": "project_source/scripts/checkpoint_evidence.py",
+          "line_start": 63,
+          "line_end": 129,
+          "symbol": "create"
+        },
+        {
+          "path": "project_source/scripts/restore_evidence_checkpoint.py",
+          "line_start": 34,
+          "line_end": 86,
+          "symbol": "main"
+        },
+        {
+          "path": "evidence/readback_portability_validation.json",
+          "line_start": 1,
+          "line_end": 628
+        }
+      ],
+      "report_sections": [
+        {
+          "path": "report_preparation/sections/07_implementation.md",
+          "line_start": 57,
+          "line_end": 74,
+          "section": "7.5"
+        },
+        {
+          "path": "report_preparation/sections/07_implementation.md",
+          "line_start": 75,
+          "line_end": 84,
+          "section": "7.6"
+        }
+      ]
+    },
+    {
+      "id": "S48",
+      "category": "Robotics and Motion Control",
+      "name": "Set-membership estimation and reachability analysis",
+      "application": "Constructed position and velocity supports from delayed observations and motion bounds, including shared-map error cancellation and directional constraints.",
+      "evidence_sources": [
+        {
+          "path": "project_source/src/workcell_r_v10/state_bounds.py",
+          "line_start": 16,
+          "line_end": 77,
+          "symbol": "synthetic_packet; relative_error_radius",
+          "methods_evidence_id": "M010"
+        },
+        {
+          "path": "project_source/src/workcell_r_v10/state_bounds.py",
+          "line_start": 153,
+          "line_end": 218,
+          "symbol": "build_state",
+          "methods_evidence_id": "M011"
+        },
+        {
+          "path": "project_source/src/workcell_r_v10/state_bounds.py",
+          "line_start": 105,
+          "line_end": 124,
+          "symbol": "StateBounds.centers_radii",
+          "methods_evidence_id": "M012"
+        },
+        {
+          "path": "project_source/src/workcell_r_v12/state_bounds.py",
+          "line_start": 54,
+          "line_end": 70,
+          "symbol": "obstacle_speed_upper",
+          "methods_evidence_id": "M016"
+        },
+        {
+          "path": "project_source/src/workcell_r_v12/state_bounds.py",
+          "line_start": 13,
+          "line_end": 51,
+          "symbol": "TightenedStateBounds; tighten_state",
+          "methods_evidence_id": "M020"
+        },
+        {
+          "path": "project_source/src/workcell_r_v12/priority_control.py",
+          "line_start": 42,
+          "line_end": 65,
+          "symbol": "coupled",
+          "methods_evidence_id": "M021"
+        },
+        {
+          "path": "project_source/src/workcell_r_v12/priority_control.py",
+          "line_start": 14,
+          "line_end": 40,
+          "symbol": "DIRECTIONS; Projected.distance_lower",
+          "methods_evidence_id": "M022"
+        }
+      ],
+      "report_sections": [
+        {
+          "path": "report_preparation/sections/05_methods.md",
+          "line_start": 53,
+          "line_end": 89,
+          "section": "5.3"
+        },
+        {
+          "path": "report_preparation/sections/05_methods.md",
+          "line_start": 90,
+          "line_end": 110,
+          "section": "5.4"
+        }
+      ]
+    },
+    {
+      "id": "S49",
+      "category": "Robotics and Motion Control",
+      "name": "Continuous-time collision checking",
+      "application": "Bounded clearance over time intervals using midpoint distance, robot and obstacle speed bounds, and adaptive subdivision.",
+      "evidence_sources": [
+        {
+          "path": "project_source/src/workcell_r_v12/controller.py",
+          "line_start": 128,
+          "line_end": 168,
+          "symbol": "_bounds_on_cells; continuous_bound",
+          "methods_evidence_id": "M025"
+        },
+        {
+          "path": "project_source/src/workcell_r_v12/controller.py",
+          "line_start": 171,
+          "line_end": 217,
+          "symbol": "guard_candidate; guard_retreat_at",
+          "methods_evidence_id": "M026"
+        }
+      ],
+      "report_sections": [
+        {
+          "path": "report_preparation/sections/05_methods.md",
+          "line_start": 160,
+          "line_end": 184,
+          "section": "5.6"
+        }
+      ]
+    },
+    {
+      "id": "S50",
+      "category": "Robotics and Motion Control",
+      "name": "Kinodynamic trajectory generation",
+      "application": "Generated triangular and trapezoidal motion profiles with bounded acceleration, continuous state, braking, task dwell, and stopped return.",
+      "evidence_sources": [
+        {
+          "path": "project_source/src/workcell_r_v08/physics.py",
+          "line_start": 18,
+          "line_end": 78,
+          "symbol": "PiecewiseTrajectory",
+          "methods_evidence_id": "M002"
+        },
+        {
+          "path": "project_source/src/workcell_r_v08/physics.py",
+          "line_start": 104,
+          "line_end": 137,
+          "symbol": "_rest_move; motion_duration; nominal_robot",
+          "methods_evidence_id": "M003"
+        },
+        {
+          "path": "project_source/src/workcell_r_v08/physics.py",
+          "line_start": 140,
+          "line_end": 191,
+          "symbol": "_upward_to_home; retreat_robot",
+          "methods_evidence_id": "M004"
+        },
+        {
+          "path": "project_source/src/workcell_r_v12/planning.py",
+          "line_start": 17,
+          "line_end": 50,
+          "symbol": "phase_nominal_robot; profiles_for; duration_for",
+          "methods_evidence_id": "M032"
+        }
+      ],
+      "report_sections": [
+        {
+          "path": "report_preparation/sections/05_methods.md",
+          "line_start": 26,
+          "line_end": 52,
+          "section": "5.2"
+        },
+        {
+          "path": "report_preparation/sections/05_methods.md",
+          "line_start": 185,
+          "line_end": 206,
+          "section": "5.7"
+        }
+      ]
+    },
+    {
+      "id": "S51",
+      "category": "Robotics and Motion Control",
+      "name": "Runtime assurance with complete backup trajectories",
+      "application": "Checked candidate motion and complete retreat-to-home trajectories under every declared actuator-response model before granting execution authorization.",
+      "evidence_sources": [
+        {
+          "path": "project_source/configs/frozen_v12_global_g2.json",
+          "line_start": 1,
+          "line_end": 20,
+          "symbol": "document",
+          "methods_evidence_id": "M006"
+        },
+        {
+          "path": "project_source/src/workcell_r_v12/controller.py",
+          "line_start": 171,
+          "line_end": 217,
+          "symbol": "guard_candidate; guard_retreat_at",
+          "methods_evidence_id": "M026"
+        },
+        {
+          "path": "project_source/src/workcell_r_v12/supervisor.py",
+          "line_start": 101,
+          "line_end": 158,
+          "symbol": "evaluate_with_guard",
+          "methods_evidence_id": "M030"
+        },
+        {
+          "path": "project_source/src/workcell_r_v12/controller.py",
+          "line_start": 576,
+          "line_end": 619,
+          "symbol": "evaluate_episode",
+          "methods_evidence_id": "M038"
+        }
+      ],
+      "report_sections": [
+        {
+          "path": "report_preparation/sections/05_methods.md",
+          "line_start": 160,
+          "line_end": 184,
+          "section": "5.6"
+        },
+        {
+          "path": "report_preparation/sections/06_architecture.md",
+          "line_start": 30,
+          "line_end": 51,
+          "section": "6.3"
+        }
+      ]
+    },
+    {
+      "id": "S52",
+      "category": "Robotics and Motion Control",
+      "name": "PermitLease execution authorization",
+      "application": "Bound expiring execution permits to the motion plan, physical envelope, map, frame, and clock epochs, time interval, and actuator evidence; revalidated before release.",
+      "evidence_sources": [
+        {
+          "path": "project_source/src/workcell_r_v12/contracts.py",
+          "line_start": 39,
+          "line_end": 69,
+          "symbol": "EvidenceContext; PermitLease",
+          "methods_evidence_id": "M027"
+        },
+        {
+          "path": "project_source/src/workcell_r_v12/contracts.py",
+          "line_start": 13,
+          "line_end": 36,
+          "symbol": "PhysicalEnvelope",
+          "methods_evidence_id": "M028"
+        },
+        {
+          "path": "project_source/src/workcell_r_v12/supervisor.py",
+          "line_start": 49,
+          "line_end": 84,
+          "symbol": "permit_is_current; _decision_for_plan",
+          "methods_evidence_id": "M029"
+        },
+        {
+          "path": "project_source/src/workcell_r_v12/supervisor.py",
+          "line_start": 101,
+          "line_end": 158,
+          "symbol": "evaluate_with_guard",
+          "methods_evidence_id": "M030"
+        }
+      ],
+      "report_sections": [
+        {
+          "path": "report_preparation/sections/06_architecture.md",
+          "line_start": 14,
+          "line_end": 29,
+          "section": "6.2"
+        },
+        {
+          "path": "report_preparation/sections/06_architecture.md",
+          "line_start": 30,
+          "line_end": 51,
+          "section": "6.3"
+        }
+      ]
+    },
+    {
+      "id": "S53",
+      "category": "Robotics and Motion Control",
+      "name": "Causal replanning and finite-candidate feasibility analysis",
+      "application": "Ranked causal forecast candidates, preserved executed motion during brake/hold/resume replanning, and analyzed task feasibility within candidate families.",
+      "evidence_sources": [
+        {
+          "path": "project_source/src/workcell_r_v12/planning.py",
+          "line_start": 53,
+          "line_end": 147,
+          "symbol": "mean_margin; _backup_samples; monitor_utility",
+          "methods_evidence_id": "M033"
+        },
+        {
+          "path": "project_source/src/workcell_r_v12/planning.py",
+          "line_start": 150,
+          "line_end": 216,
+          "symbol": "_window_times; rank_schedules",
+          "methods_evidence_id": "M034"
+        },
+        {
+          "path": "project_source/src/workcell_r_v12/planning.py",
+          "line_start": 219,
+          "line_end": 230,
+          "symbol": "opportunity_score; retry_improved",
+          "methods_evidence_id": "M035"
+        },
+        {
+          "path": "project_source/src/workcell_r_v12/continuation_control.py",
+          "line_start": 24,
+          "line_end": 85,
+          "symbol": "move_to_rest; complete_plan",
+          "methods_evidence_id": "M041"
+        },
+        {
+          "path": "project_source/src/workcell_r_v12/continuation_control.py",
+          "line_start": 88,
+          "line_end": 93,
+          "symbol": "utility",
+          "methods_evidence_id": "M042"
+        },
+        {
+          "path": "project_source/src/workcell_r_v12/continuation_control.py",
+          "line_start": 100,
+          "line_end": 222,
+          "symbol": "run_controller",
+          "methods_evidence_id": "M043"
+        },
+        {
+          "path": "project_source/src/workcell_r_v12/candidate_library.py",
+          "line_start": 5,
+          "line_end": 18,
+          "symbol": "DEFAULT_PROFILES; enumerate_candidates",
+          "methods_evidence_id": "M044"
+        },
+        {
+          "path": "project_source/src/workcell_r_v12/global_viability.py",
+          "line_start": 52,
+          "line_end": 108,
+          "symbol": "Support; crossing_cut",
+          "methods_evidence_id": "M045"
+        },
+        {
+          "path": "project_source/src/workcell_r_v12/global_viability.py",
+          "line_start": 127,
+          "line_end": 160,
+          "symbol": "edge_status",
+          "methods_evidence_id": "M046"
+        },
+        {
+          "path": "project_source/experiments/analyze_continuation_obstruction.py",
+          "line_start": 1,
+          "line_end": 175
+        },
+        {
+          "path": "project_source/experiments/verify_continuation_obstruction.py",
+          "line_start": 1,
+          "line_end": 183
+        }
+      ],
+      "report_sections": [
+        {
+          "path": "report_preparation/sections/05_methods.md",
+          "line_start": 185,
+          "line_end": 206,
+          "section": "5.7"
+        },
+        {
+          "path": "report_preparation/sections/06_architecture.md",
+          "line_start": 52,
+          "line_end": 61,
+          "section": "6.4"
+        }
+      ]
+    },
+    {
+      "id": "S54",
+      "category": "Robotics and Motion Control",
+      "name": "Support-function geometry and actuator-response contracts",
+      "application": "Implemented Minkowski-sum occupancy bounds, causal health forecasts, and checks against declared actuator-response envelopes.",
+      "evidence_sources": [
+        {
+          "path": "project_source/src/workcell_r_v12/specialty.py",
+          "line_start": 192,
+          "line_end": 221,
+          "symbol": "calibrate_joint_directional_residuals",
+          "methods_evidence_id": "M059"
+        },
+        {
+          "path": "project_source/src/workcell_r_v12/specialty.py",
+          "line_start": 245,
+          "line_end": 313,
+          "symbol": "DirectionalOccupancy",
+          "methods_evidence_id": "M060"
+        },
+        {
+          "path": "project_source/src/workcell_r_v12/specialty.py",
+          "line_start": 316,
+          "line_end": 368,
+          "symbol": "resolve_directional_occupancy",
+          "methods_evidence_id": "M061"
+        },
+        {
+          "path": "project_source/src/workcell_r_v12/specialty_bridge.py",
+          "line_start": 118,
+          "line_end": 167,
+          "symbol": "attach_directional_center",
+          "methods_evidence_id": "M062"
+        },
+        {
+          "path": "project_source/src/workcell_r_v12/specialty_bridge.py",
+          "line_start": 185,
+          "line_end": 243,
+          "symbol": "guard_one_candidate; plan_one_decision",
+          "methods_evidence_id": "M063"
+        },
+        {
+          "path": "project_source/src/workcell_r_v12/actuator_qualification.py",
+          "line_start": 89,
+          "line_end": 173,
+          "symbol": "ActuatorMeasurement.validate; validate_measurements",
+          "methods_evidence_id": "M064"
+        },
+        {
+          "path": "project_source/src/workcell_r_v12/actuator_qualification.py",
+          "line_start": 197,
+          "line_end": 361,
+          "symbol": "QualificationProvenance; PhysicalActuatorAttestation; ActuatorEvidence; TrustRegistry; resolve",
+          "methods_evidence_id": "M065"
+        },
+        {
+          "path": "project_source/src/workcell_r_v12/actuator_qualification.py",
+          "line_start": 364,
+          "line_end": 384,
+          "symbol": "covers_continuous_retreat",
+          "methods_evidence_id": "M066"
+        }
+      ],
+      "report_sections": [
+        {
+          "path": "report_preparation/sections/05_methods.md",
+          "line_start": 234,
+          "line_end": 263,
+          "section": "5.9"
+        },
+        {
+          "path": "report_preparation/sections/06_architecture.md",
+          "line_start": 14,
+          "line_end": 29,
+          "section": "6.2"
+        }
+      ]
+    },
+    {
+      "id": "S55",
+      "category": "Robotics and Motion Control",
+      "name": "RGB-D visual odometry and task-frame registration",
+      "application": "Connected estimated pose streams to observation-time and map-epoch checks and implemented rigid registration into task coordinates.",
+      "evidence_sources": [
+        {
+          "path": "project_source/src/workcell_r_v08/pose_replay.py",
+          "line_start": 1,
+          "line_end": 10
+        },
+        {
+          "path": "project_source/experiments/priority_rgbd.py",
+          "line_start": 20,
+          "line_end": 52,
+          "symbol": "track"
+        },
+        {
+          "path": "project_source/src/workcell_r_v10/contracts.py",
+          "line_start": 163,
+          "line_end": 190,
+          "symbol": "TaskFrameTransform",
+          "methods_evidence_id": "M068"
+        },
+        {
+          "path": "project_source/src/workcell_r_v10/real_slam/contracts.py",
+          "line_start": 83,
+          "line_end": 159,
+          "symbol": "TaskFrameGate",
+          "methods_evidence_id": "M069"
+        },
+        {
+          "path": "project_source/src/workcell_r_v12/real_slam/registration.py",
+          "line_start": 91,
+          "line_end": 209,
+          "symbol": "RegisteredTaskFrameGate; bind_registered",
+          "methods_evidence_id": "M071"
+        },
+        {
+          "path": "project_source/src/workcell_r_v12/real_slam/patch_atomic_publication.py",
+          "line_start": 38,
+          "line_end": 123,
+          "symbol": "patched_sources",
+          "methods_evidence_id": "M072"
+        }
+      ],
+      "report_sections": [
+        {
+          "path": "report_preparation/sections/06_architecture.md",
+          "line_start": 62,
+          "line_end": 73,
+          "section": "6.5"
+        }
+      ]
+    }
+  ],
+  "skill_source_registry": [
+    {
+      "path": "project_source/.github/workflows/ci.yml",
+      "sha256": "08e37f86d013ed490a3ed48ef2ee7b12a3f2c1adcfb0fb5d3713c14d897113b4",
+      "lines": 139
+    },
+    {
+      "path": "project_source/configs/frozen_v12_global_g2.json",
+      "sha256": "0947946eed88e7b5dc3bfbe4edadf5498100d3af0a8f28f3c74f54c4bed4a23b",
+      "lines": 20
+    },
+    {
+      "path": "project_source/docs/NATIVE_CONTINUATION_20261130.md",
+      "sha256": "c0f947520c4658734883953162b3419373c0153003f96036f277aa484a879d5e",
+      "lines": 117
+    },
+    {
+      "path": "project_source/experiments/CONTINUATION_TIMING.md",
+      "sha256": "4d22370b33afaa6c4350fce1c7d200a85537f25620659131dd720dc575030fff",
+      "lines": 191
+    },
+    {
+      "path": "project_source/experiments/analyze_continuation_obstruction.py",
+      "sha256": "479e8131d8bd6fbae126a74902dc4ee073f20fe8fba0569376e893c80d72eb29",
+      "lines": 175
+    },
+    {
+      "path": "project_source/experiments/continuation_kernels.py",
+      "sha256": "103bb043f7b10414da5021a71d4ffcb769affcfd68adaf66abcba3f20d3f49ac",
+      "lines": 255
+    },
+    {
+      "path": "project_source/experiments/continuation_physical_timing.py",
+      "sha256": "24dca181af68247bd06afd2f5bd8400e1c67f2f3a2a028479bdc57aeb8cf4566",
+      "lines": 66
+    },
+    {
+      "path": "project_source/experiments/native_continuation_build.py",
+      "sha256": "0e4f0c62448df39ec679b1912b5632a1054b75d0a38145526858a81fd309072b",
+      "lines": 86
+    },
+    {
+      "path": "project_source/experiments/priority_kernels.py",
+      "sha256": "2cacda2f2409c292caaa0769ecd7d8089600ceda9b43ccf4d6bdd655b00dd78c",
+      "lines": 63
+    },
+    {
+      "path": "project_source/experiments/priority_rgbd.py",
+      "sha256": "678f3a693907ed96497fe2c3c0ed769c3388e003bb8ff0141c7c63e3c2e46b53",
+      "lines": 113
+    },
+    {
+      "path": "project_source/experiments/receipts/continuation-timing-v2.json",
+      "sha256": "147fe3fc8e83c170b974feafb980356935b6d03cccedc9f3e6937fbf716c6206",
+      "lines": 485
+    },
+    {
+      "path": "project_source/experiments/registrations/continuation-timing-v2.json",
+      "sha256": "aade3b36d20faafb522f6527f1b7d68f068a6bdb654860c3625c9c57f7b98e32",
+      "lines": 453
+    },
+    {
+      "path": "project_source/experiments/run_continuation_control.py",
+      "sha256": "cdf4585a9972786c09660acc7cc305bf866538750d7ceca465734db47554ff13",
+      "lines": 265
+    },
+    {
+      "path": "project_source/experiments/run_continuation_timing.py",
+      "sha256": "783bd1928fcc2c21df504b70a6179f6be8508a3e658b55f6940cb7ef3ea9ff62",
+      "lines": 280
+    },
+    {
+      "path": "project_source/experiments/test_priority_timing.py",
+      "sha256": "731b3f88dd1307d6cc9e2f819a53ebbdfabb757d1e452f69f28856f15c934948",
+      "lines": 126
+    },
+    {
+      "path": "project_source/experiments/verify_continuation_control.py",
+      "sha256": "f6064e5ba8ceadac62daf2c1d146914994a62b5a59c921eb496960b59c53a630",
+      "lines": 124
+    },
+    {
+      "path": "project_source/experiments/verify_continuation_obstruction.py",
+      "sha256": "6773b4257c51bb5337081a790df6018a538cce4ae8cc76e0655b8a5e9bf39a57",
+      "lines": 183
+    },
+    {
+      "path": "project_source/pyproject.toml",
+      "sha256": "d53ff8442b3a3677a37121eab2639b572941b521ac8b5eb3b071a6a0442a3b91",
+      "lines": 31
+    },
+    {
+      "path": "project_source/requirements-kernels.txt",
+      "sha256": "cea2a3b4af680d67b9f81b11809d5924c414abf0f3d3ec46bc93a7e0da069cc0",
+      "lines": 2
+    },
+    {
+      "path": "project_source/requirements.txt",
+      "sha256": "79eb8767388225e6ba8434c431a945aae217f7e4797ca453b811d949f301a819",
+      "lines": 6
+    },
+    {
+      "path": "project_source/scripts/Restore-PortableWorkspace.ps1",
+      "sha256": "ae223c999769cd5fc9d08819cb69468571ca7cc36210f1ae5728a1191d9272db",
+      "lines": 27
+    },
+    {
+      "path": "project_source/scripts/checkpoint_evidence.py",
+      "sha256": "bea6b7221e9d56fa827b0027ef8feeecc0e0a2fc9bb9c5064337814a86cd3e2f",
+      "lines": 141
+    },
+    {
+      "path": "project_source/scripts/restore_evidence_checkpoint.py",
+      "sha256": "ee375651325ec5c450e89318149bcb3b3805f9e539cfb1a11ec55bff7f70e771",
+      "lines": 89
+    },
+    {
+      "path": "project_source/scripts/restore_native_workspace.sh",
+      "sha256": "ba0452f04ee3136880c22bcfb860d089fb70cbd965cc07e69472a829ca481da5",
+      "lines": 244
+    },
+    {
+      "path": "project_source/scripts/restore_portable_workspace.py",
+      "sha256": "6400a4b46b60c83469d787912ceb0c3c9041a8343751b57c0b8cc26a7dbbc315",
+      "lines": 561
+    },
+    {
+      "path": "project_source/scripts/validate_continuation.py",
+      "sha256": "3b04cb490be1a46fcdbbe2057fb9e07f10a1a5558c1079d51e05067885ea66c1",
+      "lines": 113
+    },
+    {
+      "path": "project_source/src/workcell_r_v08/certification.py",
+      "sha256": "eef81a97c1d2f397d64e5db34f9b3a8f7554e4fb9755650a98d4b43be301eb9d",
+      "lines": 141
+    },
+    {
+      "path": "project_source/src/workcell_r_v08/environment.py",
+      "sha256": "651cd8858b97457ecc0656ae14a1123d20075c1e3f075d445790cf77c92d83ee",
+      "lines": 364
+    },
+    {
+      "path": "project_source/src/workcell_r_v08/experiment.py",
+      "sha256": "0add14458bf818ab0e909f5ffd19ccafabdfd74db6b1756cd9ec36f1081252e1",
+      "lines": 399
+    },
+    {
+      "path": "project_source/src/workcell_r_v08/physics.py",
+      "sha256": "14506f85ccbe09ee16b721e901212a469a955627e2fa2a24c718bd006da0dd97",
+      "lines": 248
+    },
+    {
+      "path": "project_source/src/workcell_r_v08/pose_replay.py",
+      "sha256": "9057fb91d7f34d6cce214ad7d934c11a5697d5fcd6466e7b54a376c2db52de62",
+      "lines": 286
+    },
+    {
+      "path": "project_source/src/workcell_r_v08/risk_policy.py",
+      "sha256": "d07183c12da6c739be949b6dcdf735bd32bf8d72ac143be8a4288a1ee1836fe2",
+      "lines": 321
+    },
+    {
+      "path": "project_source/src/workcell_r_v08/runtime.py",
+      "sha256": "9bca11894733456edff45e12e49a4805faa04b6f173c023447d9254ba37245da",
+      "lines": 226
+    },
+    {
+      "path": "project_source/src/workcell_r_v09/certification_v09.py",
+      "sha256": "f48e5d1aca394616781628f13e63334747d2d98f614a3f694df546c73d25bb98",
+      "lines": 243
+    },
+    {
+      "path": "project_source/src/workcell_r_v09/real_slam/benchmark.py",
+      "sha256": "921ffd995ac7d15b686ea45f9445cd01afc9cf2a969abf38fab1634e62e05523",
+      "lines": 214
+    },
+    {
+      "path": "project_source/src/workcell_r_v10/certification.py",
+      "sha256": "e7070de469b9649cc74d9349594fc6ad00cde454af63cb0a988e9f70813aa3a7",
+      "lines": 144
+    },
+    {
+      "path": "project_source/src/workcell_r_v10/contracts.py",
+      "sha256": "b48b4387c397f9af97ec1c6de446f35eead954e4857414a6f9858433a0fdd17e",
+      "lines": 237
+    },
+    {
+      "path": "project_source/src/workcell_r_v10/contracts_demo.py",
+      "sha256": "bdcc59d161b408d933f20060ab944a2a38325899ca97be4326bcc4c656eab76f",
+      "lines": 104
+    },
+    {
+      "path": "project_source/src/workcell_r_v10/real_slam/contracts.py",
+      "sha256": "723774274256ba82fd866a68b986e4feae9f0a0aa21d4f63e529677a9ad4ec15",
+      "lines": 212
+    },
+    {
+      "path": "project_source/src/workcell_r_v10/selection.py",
+      "sha256": "9c7d7465afd2b3d9582639ebb02b687cd8ae08986d70356b093255368a78cc36",
+      "lines": 394
+    },
+    {
+      "path": "project_source/src/workcell_r_v10/state_bounds.py",
+      "sha256": "55c4185989babd063382a374975a8f6b9b5a56d6ab1a00a17a092918e0f82c34",
+      "lines": 268
+    },
+    {
+      "path": "project_source/src/workcell_r_v10/study.py",
+      "sha256": "f998ab6223e919865a61834f01f670b36b26f78a4eb03ba69986cc3893f48b1f",
+      "lines": 430
+    },
+    {
+      "path": "project_source/src/workcell_r_v12/actuator_qualification.py",
+      "sha256": "385fe8ac32103a57bcaf68993f661de38ddc03a9c6523116e192ae8142ba48fe",
+      "lines": 384
+    },
+    {
+      "path": "project_source/src/workcell_r_v12/analyze.py",
+      "sha256": "591d2e32b94d7acfcf12078b8c673c3c2d3bfba4b4ed214ae3efa2f0200a3fa4",
+      "lines": 571
+    },
+    {
+      "path": "project_source/src/workcell_r_v12/candidate_library.py",
+      "sha256": "ba88befe44f98a56ef0525d9e29c38604e6c47b6cc472aa232659e8fe8703fc9",
+      "lines": 18
+    },
+    {
+      "path": "project_source/src/workcell_r_v12/continuation_control.py",
+      "sha256": "a9b95d8ad3e2507e68a65496b4c44ec72a7fbd13f01e61ef08989ebfd69a4e1f",
+      "lines": 222
+    },
+    {
+      "path": "project_source/src/workcell_r_v12/contracts.py",
+      "sha256": "dba64dfeb0f9c3e6dbcae4c3182f831e881f1b0d086673437b828444bbc0ac72",
+      "lines": 89
+    },
+    {
+      "path": "project_source/src/workcell_r_v12/controller.py",
+      "sha256": "30fff77fc6fc2e67a6d417f1e84f44f3653efc244d7443ef34ccef38ba19f3d8",
+      "lines": 669
+    },
+    {
+      "path": "project_source/src/workcell_r_v12/geometry.py",
+      "sha256": "c1b0a64d0ce7e6841477706af6e7d37d76ffe33c989dd6da62eb112ab495a383",
+      "lines": 271
+    },
+    {
+      "path": "project_source/src/workcell_r_v12/global_viability.py",
+      "sha256": "e945657857344aa69828719bbfac359638bdc04c297903237ca2a733f7423fbd",
+      "lines": 255
+    },
+    {
+      "path": "project_source/src/workcell_r_v12/global_viability_episode.py",
+      "sha256": "697f9184c7e18bd1feb44cd8b73109211358a4281c030a542fbae82a0c1a1700",
+      "lines": 195
+    },
+    {
+      "path": "project_source/src/workcell_r_v12/planning.py",
+      "sha256": "d8cb02a5ed32d427b5314252cebc13e4d9a44a78c766bc74247edefae07aed8c",
+      "lines": 230
+    },
+    {
+      "path": "project_source/src/workcell_r_v12/priority_control.py",
+      "sha256": "e5646f2696499d6d5d248f8c244c6c335aec35619097ade17a435b0d9e11c555",
+      "lines": 198
+    },
+    {
+      "path": "project_source/src/workcell_r_v12/query_study.py",
+      "sha256": "932f5250916b2a99673f9e1d9e28e3e981169e357653159e9d129c1f1dfa8a53",
+      "lines": 78
+    },
+    {
+      "path": "project_source/src/workcell_r_v12/querying.py",
+      "sha256": "f161e54ffbe1196a5b107da168bfe5d79cd3bef6250a83a4252aa5af03f8fad8",
+      "lines": 57
+    },
+    {
+      "path": "project_source/src/workcell_r_v12/real_slam/evaluate_native.py",
+      "sha256": "1cff7eae2efc98fc6d6a18d044e5ed314308c018a0a68ae20b09732261833f53",
+      "lines": 91
+    },
+    {
+      "path": "project_source/src/workcell_r_v12/real_slam/native/WorkcellPublication.h",
+      "sha256": "dd6aba726e8f643c3a882fc7506dd005d439782480bb628391bb9cc57bf3e378",
+      "lines": 34
+    },
+    {
+      "path": "project_source/src/workcell_r_v12/real_slam/native/bounded_decode_queue.hpp",
+      "sha256": "088412e0ca0839ac97dee0a2d274ffdba9096710a54b9958ba2f12d8d97f0b8a",
+      "lines": 124
+    },
+    {
+      "path": "project_source/src/workcell_r_v12/real_slam/native/queue_selftest.cc",
+      "sha256": "4ecabe43c653dd36df28cb4b203acecf1658c6cbed972f3eba84e38a1ee2be41",
+      "lines": 57
+    },
+    {
+      "path": "project_source/src/workcell_r_v12/real_slam/native_audit.py",
+      "sha256": "278d8a4bd3d077f3bf43c379addfe8513c62a8bd9886de465a0e3f2c9e223563",
+      "lines": 187
+    },
+    {
+      "path": "project_source/src/workcell_r_v12/real_slam/patch_atomic_publication.py",
+      "sha256": "6717163cf93b9f5f54eeca41d3400d2cc66c7a5176f9d1bccedbe50c9ae02bba",
+      "lines": 154
+    },
+    {
+      "path": "project_source/src/workcell_r_v12/real_slam/publication.py",
+      "sha256": "270bb53f78853a30e755cdba058908b87f8c781ef6f9eda5daad39d8758bb451",
+      "lines": 45
+    },
+    {
+      "path": "project_source/src/workcell_r_v12/real_slam/queueing.py",
+      "sha256": "a64717d68b1fac3bc8726bf7bc92b28c85316c9ef76122b9d173fc56695bbfbc",
+      "lines": 160
+    },
+    {
+      "path": "project_source/src/workcell_r_v12/real_slam/registration.py",
+      "sha256": "2cd423c125674fcbe496d5dd55a3f9906580e1026a49dbaf35507b4c73bffb38",
+      "lines": 209
+    },
+    {
+      "path": "project_source/src/workcell_r_v12/runtime_study.py",
+      "sha256": "28df39558bf331f046531c0c73bc93dc21a20855207e91dcb343b181b28ff961",
+      "lines": 123
+    },
+    {
+      "path": "project_source/src/workcell_r_v12/selection.py",
+      "sha256": "92e66e557dabb148c318138a57bc3a35a55d87f4395683aaee9617eb72f00a3f",
+      "lines": 263
+    },
+    {
+      "path": "project_source/src/workcell_r_v12/specialty.py",
+      "sha256": "c79ffc1c0bd81c7fe5d8381a72035781b66ee43ef371d7ba3b4c5cff6b28265d",
+      "lines": 460
+    },
+    {
+      "path": "project_source/src/workcell_r_v12/specialty_bridge.py",
+      "sha256": "cf805ceae711330afa616c059d66bc095abeaf618b24a9bedf9b79ef194139b0",
+      "lines": 335
+    },
+    {
+      "path": "project_source/src/workcell_r_v12/state_bounds.py",
+      "sha256": "502f24f917440b818d1d656b9dbfc13fd11023f48fe84ee6fa307877290d0f77",
+      "lines": 70
+    },
+    {
+      "path": "project_source/src/workcell_r_v12/study.py",
+      "sha256": "0819700116bb1b02ae49dd2710efacd49943f717639045b8100fc04323ea8a71",
+      "lines": 348
+    },
+    {
+      "path": "project_source/src/workcell_r_v12/supervisor.py",
+      "sha256": "a14d91be6fe68038c415f0f8df912f9a2523a32bf52344ea70cac9424a5afc91",
+      "lines": 175
+    },
+    {
+      "path": "project_source/src/workcell_r_v12/tests/test_continuation_control.py",
+      "sha256": "5361e8427ee2490462726cc4e7f9d568ed1cc73b01e29674b6b4c2d5e9ab576d",
+      "lines": 101
+    },
+    {
+      "path": "project_source/src/workcell_r_v12/tests/test_continuation_kernels.py",
+      "sha256": "a68ef2824726e9412a4c4abc5c356f3eabc452173c061e054771af37abbf9b29",
+      "lines": 169
+    },
+    {
+      "path": "project_source/src/workcell_r_v12/tests/test_geometry_v11.py",
+      "sha256": "2d0bb0d5573b430236733e47fd5ad7b1f92886e2376f388833a1080f2fdd2e5a",
+      "lines": 97
+    },
+    {
+      "path": "project_source/src/workcell_r_v12/tests/test_native_continuation.py",
+      "sha256": "c7e41c063f20052707dce8f39e3d6db1dbdedc4d0301d8a90413548ae2e0d104",
+      "lines": 91
+    },
+    {
+      "path": "project_source/src/workcell_r_v12/tests/test_specialty_bridge.py",
+      "sha256": "2b9f48f34f4be091a438182e8bb3857aeb2d45a3555baf1a32f71bc7214e9837",
+      "lines": 133
+    },
+    {
+      "path": "project_source/src/workcell_r_v12/tests/test_v12_contracts.py",
+      "sha256": "ed98a95f30a1580882cd96bc9037d2c0401706ec3d77cb7e9aac131184f0f9da",
+      "lines": 119
+    },
+    {
+      "path": "project_source/tests/test_restore_portable_workspace.py",
+      "sha256": "c0d57c8eb1c925de83bb54534d2b8dc53d971c92a1e03793096e8a9af502f4bd",
+      "lines": 300
+    },
+    {
+      "path": "project_source/workcell.py",
+      "sha256": "f644d11855b53ac5e0678ae50cc8027911bfda1da1c31d5bb81ba2ef34703629",
+      "lines": 293
+    },
+    {
+      "path": "evidence/library/Workcell_R_v07_Experiments_2026-11-24.zip",
+      "member_sha256": "7c4780e69e6f1323e6b3804c2bf1228b81a1aff173642c969295b64e760dbc2d",
+      "lines": 401,
+      "archive_member": "workcell_r_pilot/slam_backend_pilot.py"
+    },
+    {
+      "path": "evidence/library/Workcell_R_v07_Experiments_2026-11-24.zip",
+      "member_sha256": "c6ca9763d097c0586c5cb35e356352d6220310d559329c9bf76771f7f7202b97",
+      "lines": 245,
+      "archive_member": "workcell_r_v07/risk_models.py"
+    },
+    {
+      "path": "evidence/library/Workcell_R_v07_Experiments_2026-11-24.zip",
+      "member_sha256": "4966f64d161ed72e59cf198b2be8e07b53792825c7ced8c1eb467f443b8970c7",
+      "lines": 390,
+      "archive_member": "workcell_r_v07/risk_validation.py"
+    },
+    {
+      "path": "evidence/library/Workcell_R_v07_Improvement_Report_KO.md",
+      "sha256": "6ccab9955fe59abe6882c184e8af47f6f87cdd5a44c6cebaf7879d95d4eb93b5",
+      "lines": 343
+    },
+    {
+      "path": "evidence/readback_portability_validation.json",
+      "sha256": "6f599ff599cf9b3844ececd33a78533c5606dd1aada408ae5f61f961db77fc3b",
+      "lines": 628
+    },
+    {
+      "path": "evidence/readback_published_release_receipt.json",
+      "sha256": "969a2d0e1ef7ca8c924c3a477e15079a6a1f31e8c2fe0722cdc6241283df36dc",
+      "lines": 84
+    },
+    {
+      "path": "report_preparation/sections/05_methods.md",
+      "sha256": "ee6581b949dcb420eb53749ade0a55270f718e7b18fa1558de655ae4d4c57488",
+      "lines": 263
+    },
+    {
+      "path": "report_preparation/sections/06_architecture.md",
+      "sha256": "f76ee3d5ffce96b5bdc44e970429b1dd50e12a796c4fa875bce28282a9871719",
+      "lines": 73
+    },
+    {
+      "path": "report_preparation/sections/07_implementation.md",
+      "sha256": "41f6fb579bd210126f8e30fe9e4da0d0cf18991851a4206c5bc6bd82894289e3",
+      "lines": 84
+    }
+  ]
+}

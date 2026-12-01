@@ -1,0 +1,21 @@
+{
+  "source_path": "E:\\Project11\\Workcell_R\\portable\\portable_archive_receipt.json",
+  "access": "read-only remote file read",
+  "note": "Parsed JSON readback. This local serialization is not a byte-for-byte copy of the original file.",
+  "record": {
+    "schema": "workcell-portable-archive-verification-v1",
+    "status": "PASS",
+    "created_utc": "2026-11-30T20:49:18Z",
+    "source_commit": "92991b9f044c79bc12691cf5df63274d834cdb90",
+    "kit_files": 24736,
+    "kit_bytes": 6453796665,
+    "archive_members_verified": 24737,
+    "archive": "E:\\Project11\\Workcell_R\\portable\\Workcell_R_20261130_portable.zip",
+    "archive_bytes": 5890473923,
+    "archive_sha256": "c40d1e95e7e39d51bd8610a64bc5a96fd27d060dbfffe555b6f3fc5165a76072",
+    "manifest_sha256": "21827d44136a870cec4c52a72ef634ba907291389225443cfaadd77ba402f8d6",
+    "all_source_and_archive_member_hashes_match": true,
+    "kit_inventory_and_metadata_unchanged": true,
+    "elapsed_seconds": 619.4920766353607
+  }
+}

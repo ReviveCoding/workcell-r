@@ -1,0 +1,5278 @@
+{
+  "schema": "recorded-cases-v1",
+  "selection": "Illustrative existing rows; not representative frequencies or newly simulated trajectories.",
+  "cases": [
+    {
+      "study": "v10",
+      "comparison": [
+        "legacy_speed_fixed",
+        "speed_adaptive"
+      ],
+      "kind": "representative_gain_rows",
+      "parent": "1451083218520255294",
+      "rows": [
+        {
+          "outcome": "safe_abort",
+          "started": "True",
+          "failed": "False",
+          "aborted": "True",
+          "minimum_margin": "1.9235291355104984",
+          "first_violation": "",
+          "first_warning": "1.0590363346282776",
+          "abort_at": "1.0790363346282776",
+          "applied_at": "1.1190363346282777",
+          "returned_home_at": "1.9190363346282775",
+          "task_end": "3.48146250306034",
+          "actual_start": "0.1190363346282776",
+          "guard_checks": "9",
+          "observations_used": "9",
+          "monitor_checks": "8",
+          "trigger_reason": "clearance_bound",
+          "planned_speed": "0.8",
+          "attempts": "1",
+          "retries": "0",
+          "home_wait_s": "0.0",
+          "deadline": "5.0",
+          "compute_seconds_sum": "0.0073779479971562",
+          "reserved_compute_seconds": "0.18",
+          "compute_watchdogs": "0",
+          "measured_over_budget_events": "0",
+          "evaluation_end": "5.0",
+          "post_horizon_constant_velocity_extension": "False",
+          "actual_actuator_in_catalog": "True",
+          "first_abort_at": "",
+          "first_abort_applied_at": "",
+          "first_abort_reason": "",
+          "retry_search_entries": "0",
+          "actual_reapproaches": "0",
+          "last_search_reason": "",
+          "run": "2203",
+          "stage": "test_joint_shift",
+          "parent": "1451083218520255294",
+          "domain": "joint_shift",
+          "case": "0",
+          "policy": "legacy_speed_fixed",
+          "completed": "False",
+          "loss": "1.154",
+          "terminal_loss": "1.1",
+          "observation_loss": "0.045",
+          "guard_loss": "0.009",
+          "selected_configuration": "legacy_speed_fixed",
+          "obstacle_path_sha256": "b8bd430bb0025cb2665ed0a285bdacfe809629b2ddba0c2cb14537ad8a26d957",
+          "selector_seconds": "0.0",
+          "selector_watchdog_triggered": "False",
+          "compute_p95_s": "0.001272286600215",
+          "compute_max_s": "0.0014642010009993"
+        },
+        {
+          "outcome": "completed",
+          "started": "True",
+          "failed": "False",
+          "aborted": "False",
+          "minimum_margin": "1.922739100916988",
+          "first_violation": "",
+          "first_warning": "",
+          "abort_at": "",
+          "applied_at": "",
+          "returned_home_at": "",
+          "task_end": "3.48146250306034",
+          "actual_start": "0.1190363346282776",
+          "guard_checks": "29",
+          "observations_used": "29",
+          "monitor_checks": "28",
+          "trigger_reason": "",
+          "planned_speed": "0.8",
+          "attempts": "1",
+          "retries": "0",
+          "home_wait_s": "0.0",
+          "deadline": "5.0",
+          "compute_seconds_sum": "0.0223001829981512",
+          "reserved_compute_seconds": "0.58",
+          "compute_watchdogs": "0",
+          "measured_over_budget_events": "0",
+          "evaluation_end": "5.0",
+          "post_horizon_constant_velocity_extension": "False",
+          "actual_actuator_in_catalog": "True",
+          "first_abort_at": "",
+          "first_abort_applied_at": "",
+          "first_abort_reason": "",
+          "retry_search_entries": "0",
+          "actual_reapproaches": "0",
+          "last_search_reason": "start_approved",
+          "run": "2203",
+          "stage": "test_joint_shift",
+          "parent": "1451083218520255294",
+          "domain": "joint_shift",
+          "case": "0",
+          "policy": "speed_adaptive",
+          "completed": "True",
+          "loss": "0.174",
+          "terminal_loss": "0.0",
+          "observation_loss": "0.145",
+          "guard_loss": "0.029",
+          "selected_configuration": "speed_adaptive",
+          "obstacle_path_sha256": "b8bd430bb0025cb2665ed0a285bdacfe809629b2ddba0c2cb14537ad8a26d957",
+          "selector_seconds": "0.0",
+          "selector_watchdog_triggered": "False",
+          "compute_p95_s": "0.0011581076003494",
+          "compute_max_s": "0.0014241469998523"
+        }
+      ],
+      "retained_traces": [
+        {
+          "member": "workcell_r_v10/results/locked_v10/run_2203/test_joint_shift_traces.jsonl.gz",
+          "parent": "1451083218520255294",
+          "policy": "legacy_speed_fixed",
+          "row": {
+            "outcome": "safe_abort",
+            "started": "True",
+            "failed": "False",
+            "aborted": "True",
+            "minimum_margin": "1.9235291355104984",
+            "first_violation": "",
+            "first_warning": "1.0590363346282776",
+            "abort_at": "1.0790363346282776",
+            "applied_at": "1.1190363346282777",
+            "returned_home_at": "1.9190363346282775",
+            "task_end": "3.48146250306034",
+            "actual_start": "0.1190363346282776",
+            "guard_checks": "9",
+            "observations_used": "9",
+            "monitor_checks": "8",
+            "trigger_reason": "clearance_bound",
+            "planned_speed": "0.8",
+            "attempts": "1",
+            "retries": "0",
+            "home_wait_s": "0.0",
+            "deadline": "5.0",
+            "compute_seconds_sum": "0.0073779479971562",
+            "reserved_compute_seconds": "0.18",
+            "compute_watchdogs": "0",
+            "measured_over_budget_events": "0",
+            "evaluation_end": "5.0",
+            "post_horizon_constant_velocity_extension": "False",
+            "actual_actuator_in_catalog": "True",
+            "first_abort_at": "",
+            "first_abort_applied_at": "",
+            "first_abort_reason": "",
+            "retry_search_entries": "0",
+            "actual_reapproaches": "0",
+            "last_search_reason": "",
+            "run": "2203",
+            "stage": "test_joint_shift",
+            "parent": "1451083218520255294",
+            "domain": "joint_shift",
+            "case": "0",
+            "policy": "legacy_speed_fixed",
+            "completed": "False",
+            "loss": "1.154",
+            "terminal_loss": "1.1",
+            "observation_loss": "0.045",
+            "guard_loss": "0.009",
+            "selected_configuration": "legacy_speed_fixed",
+            "obstacle_path_sha256": "b8bd430bb0025cb2665ed0a285bdacfe809629b2ddba0c2cb14537ad8a26d957",
+            "selector_seconds": "0.0",
+            "selector_watchdog_triggered": "False",
+            "compute_p95_s": "0.001272286600215",
+            "compute_max_s": "0.0014642010009993"
+          },
+          "config": {
+            "radius": 0.4,
+            "obstacle_speed_bound": 2.5,
+            "obstacle_acceleration_bound": 8.0,
+            "obstacle_z_bound": 0.08,
+            "home_z": 0.9,
+            "nominal_amax": 8.0,
+            "backup_speed": 1.6,
+            "actuator_models": [
+              [
+                0.04,
+                8.0
+              ]
+            ],
+            "actual_control_delay_s": 0.04,
+            "actual_retreat_amax": 8.0,
+            "horizon": 5.0,
+            "task_deadline": 5.0,
+            "interval_s": 0.1,
+            "planning_budget_s": 0.02,
+            "coarse_step_s": 0.025,
+            "fine_step_s": 0.005,
+            "required_margin": 0.005,
+            "max_refinement_rounds": 3,
+            "max_history": 10,
+            "wait_step_s": 0.1,
+            "candidate_speeds": [
+              0.8,
+              0.6
+            ],
+            "retry_limit": 1,
+            "forecast_margin": 0.05,
+            "forecast_monitor_margin": 0.005,
+            "forecast_probes": [
+              "descent_mid",
+              "work_arrival",
+              "dwell_mid",
+              "dwell_end"
+            ],
+            "shared_map": true,
+            "record_state": false,
+            "enforce_compute_budget": false
+          },
+          "attempt_records": [],
+          "rejection_events": [
+            {
+              "stage": "monitor",
+              "at": 1.0590363346282776,
+              "released_at": 1.0790363346282776,
+              "allowed": false,
+              "reason": "clearance_bound",
+              "lower_margin": 0.001631969492987717
+            }
+          ],
+          "robot_knots": [
+            0.0,
+            0.11903633462827765,
+            0.21903633462827765,
+            1.1190363346282777,
+            1.2190363346282778,
+            1.4190363346282777,
+            1.7190363346282778,
+            1.9190363346282777,
+            5.0
+          ],
+          "robot_positions": [
+            [
+              0.0,
+              0.0,
+              0.9
+            ],
+            [
+              0.0,
+              0.0,
+              0.9
+            ],
+            [
+              0.0,
+              0.0,
+              0.86
+            ],
+            [
+              0.0,
+              0.0,
+              0.1399999999999999
+            ],
+            [
+              0.0,
+              0.0,
+              0.0999999999999999
+            ],
+            [
+              0.0,
+              0.0,
+              0.2599999999999999
+            ],
+            [
+              0.0,
+              0.0,
+              0.74
+            ],
+            [
+              0.0,
+              0.0,
+              0.9
+            ],
+            [
+              0.0,
+              0.0,
+              0.9
+            ]
+          ],
+          "robot_velocities": [
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              -0.8
+            ],
+            [
+              0.0,
+              0.0,
+              -0.8
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.6
+            ],
+            [
+              0.0,
+              0.0,
+              1.6
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "robot_accelerations": [
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              -8.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              8.0
+            ],
+            [
+              0.0,
+              0.0,
+              8.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              -8.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ]
+          ]
+        }
+      ],
+      "source": "evidence/library/Workcell_R_v10_Code_Results.zip::workcell_r_v10/results/locked_v10/test_outcomes.csv",
+      "drawing_limit": "Recorded robot trajectories only. Obstacle future truth is not stored in these trace records."
+    },
+    {
+      "study": "v10",
+      "comparison": [
+        "legacy_joint_fixed",
+        "legacy_joint_adaptive"
+      ],
+      "kind": "representative_gain_rows",
+      "parent": "1451083218520255294",
+      "rows": [
+        {
+          "outcome": "safe_abort",
+          "started": "True",
+          "failed": "False",
+          "aborted": "True",
+          "minimum_margin": "1.9235291355104984",
+          "first_violation": "",
+          "first_warning": "1.0590363346282776",
+          "abort_at": "1.0790363346282776",
+          "applied_at": "1.1190363346282777",
+          "returned_home_at": "1.9190363346282775",
+          "task_end": "3.48146250306034",
+          "actual_start": "0.1190363346282776",
+          "guard_checks": "9",
+          "observations_used": "23",
+          "monitor_checks": "8",
+          "trigger_reason": "clearance_bound",
+          "planned_speed": "0.8",
+          "attempts": "1",
+          "retries": "0",
+          "home_wait_s": "0.0",
+          "deadline": "5.0",
+          "compute_seconds_sum": "0.0091308229984861",
+          "reserved_compute_seconds": "0.18",
+          "compute_watchdogs": "0",
+          "measured_over_budget_events": "0",
+          "evaluation_end": "5.0",
+          "post_horizon_constant_velocity_extension": "False",
+          "actual_actuator_in_catalog": "True",
+          "first_abort_at": "",
+          "first_abort_applied_at": "",
+          "first_abort_reason": "",
+          "retry_search_entries": "0",
+          "actual_reapproaches": "0",
+          "last_search_reason": "",
+          "run": "2203",
+          "stage": "test_joint_shift",
+          "parent": "1451083218520255294",
+          "domain": "joint_shift",
+          "case": "0",
+          "policy": "legacy_joint_fixed",
+          "completed": "False",
+          "loss": "1.224",
+          "terminal_loss": "1.1",
+          "observation_loss": "0.115",
+          "guard_loss": "0.009",
+          "selected_configuration": "legacy_joint_fixed",
+          "obstacle_path_sha256": "b8bd430bb0025cb2665ed0a285bdacfe809629b2ddba0c2cb14537ad8a26d957",
+          "selector_seconds": "0.0",
+          "selector_watchdog_triggered": "False",
+          "compute_p95_s": "0.0012577674002386",
+          "compute_max_s": "0.0012797870003851"
+        },
+        {
+          "outcome": "completed",
+          "started": "True",
+          "failed": "False",
+          "aborted": "False",
+          "minimum_margin": "1.922739100916988",
+          "first_violation": "",
+          "first_warning": "",
+          "abort_at": "",
+          "applied_at": "",
+          "returned_home_at": "",
+          "task_end": "3.48146250306034",
+          "actual_start": "0.1190363346282776",
+          "guard_checks": "29",
+          "observations_used": "71",
+          "monitor_checks": "28",
+          "trigger_reason": "",
+          "planned_speed": "0.8",
+          "attempts": "1",
+          "retries": "0",
+          "home_wait_s": "0.0",
+          "deadline": "5.0",
+          "compute_seconds_sum": "0.0311866760002885",
+          "reserved_compute_seconds": "0.58",
+          "compute_watchdogs": "0",
+          "measured_over_budget_events": "0",
+          "evaluation_end": "5.0",
+          "post_horizon_constant_velocity_extension": "False",
+          "actual_actuator_in_catalog": "True",
+          "first_abort_at": "",
+          "first_abort_applied_at": "",
+          "first_abort_reason": "",
+          "retry_search_entries": "0",
+          "actual_reapproaches": "0",
+          "last_search_reason": "",
+          "run": "2203",
+          "stage": "test_joint_shift",
+          "parent": "1451083218520255294",
+          "domain": "joint_shift",
+          "case": "0",
+          "policy": "legacy_joint_adaptive",
+          "completed": "True",
+          "loss": "0.384",
+          "terminal_loss": "0.0",
+          "observation_loss": "0.355",
+          "guard_loss": "0.029",
+          "selected_configuration": "legacy_joint_adaptive",
+          "obstacle_path_sha256": "b8bd430bb0025cb2665ed0a285bdacfe809629b2ddba0c2cb14537ad8a26d957",
+          "selector_seconds": "0.0",
+          "selector_watchdog_triggered": "False",
+          "compute_p95_s": "0.0014325142001325",
+          "compute_max_s": "0.0015456729997822"
+        }
+      ],
+      "retained_traces": [
+        {
+          "member": "workcell_r_v10/results/locked_v10/run_2203/test_joint_shift_traces.jsonl.gz",
+          "parent": "1451083218520255294",
+          "policy": "legacy_joint_fixed",
+          "row": {
+            "outcome": "safe_abort",
+            "started": "True",
+            "failed": "False",
+            "aborted": "True",
+            "minimum_margin": "1.9235291355104984",
+            "first_violation": "",
+            "first_warning": "1.0590363346282776",
+            "abort_at": "1.0790363346282776",
+            "applied_at": "1.1190363346282777",
+            "returned_home_at": "1.9190363346282775",
+            "task_end": "3.48146250306034",
+            "actual_start": "0.1190363346282776",
+            "guard_checks": "9",
+            "observations_used": "23",
+            "monitor_checks": "8",
+            "trigger_reason": "clearance_bound",
+            "planned_speed": "0.8",
+            "attempts": "1",
+            "retries": "0",
+            "home_wait_s": "0.0",
+            "deadline": "5.0",
+            "compute_seconds_sum": "0.0091308229984861",
+            "reserved_compute_seconds": "0.18",
+            "compute_watchdogs": "0",
+            "measured_over_budget_events": "0",
+            "evaluation_end": "5.0",
+            "post_horizon_constant_velocity_extension": "False",
+            "actual_actuator_in_catalog": "True",
+            "first_abort_at": "",
+            "first_abort_applied_at": "",
+            "first_abort_reason": "",
+            "retry_search_entries": "0",
+            "actual_reapproaches": "0",
+            "last_search_reason": "",
+            "run": "2203",
+            "stage": "test_joint_shift",
+            "parent": "1451083218520255294",
+            "domain": "joint_shift",
+            "case": "0",
+            "policy": "legacy_joint_fixed",
+            "completed": "False",
+            "loss": "1.224",
+            "terminal_loss": "1.1",
+            "observation_loss": "0.115",
+            "guard_loss": "0.009",
+            "selected_configuration": "legacy_joint_fixed",
+            "obstacle_path_sha256": "b8bd430bb0025cb2665ed0a285bdacfe809629b2ddba0c2cb14537ad8a26d957",
+            "selector_seconds": "0.0",
+            "selector_watchdog_triggered": "False",
+            "compute_p95_s": "0.0012577674002386",
+            "compute_max_s": "0.0012797870003851"
+          },
+          "config": {
+            "radius": 0.4,
+            "obstacle_speed_bound": 2.5,
+            "obstacle_acceleration_bound": 8.0,
+            "obstacle_z_bound": 0.08,
+            "home_z": 0.9,
+            "nominal_amax": 8.0,
+            "backup_speed": 1.6,
+            "actuator_models": [
+              [
+                0.04,
+                8.0
+              ]
+            ],
+            "actual_control_delay_s": 0.04,
+            "actual_retreat_amax": 8.0,
+            "horizon": 5.0,
+            "task_deadline": 5.0,
+            "interval_s": 0.1,
+            "planning_budget_s": 0.02,
+            "coarse_step_s": 0.025,
+            "fine_step_s": 0.005,
+            "required_margin": 0.005,
+            "max_refinement_rounds": 3,
+            "max_history": 10,
+            "wait_step_s": 0.1,
+            "candidate_speeds": [
+              0.8,
+              0.6
+            ],
+            "retry_limit": 1,
+            "forecast_margin": 0.05,
+            "forecast_monitor_margin": 0.005,
+            "forecast_probes": [
+              "descent_mid",
+              "work_arrival",
+              "dwell_mid",
+              "dwell_end"
+            ],
+            "shared_map": true,
+            "record_state": false,
+            "enforce_compute_budget": false
+          },
+          "attempt_records": [],
+          "rejection_events": [
+            {
+              "stage": "monitor",
+              "at": 1.0590363346282776,
+              "released_at": 1.0790363346282776,
+              "allowed": false,
+              "reason": "clearance_bound",
+              "lower_margin": 0.001631969492987717
+            }
+          ],
+          "robot_knots": [
+            0.0,
+            0.11903633462827765,
+            0.21903633462827765,
+            1.1190363346282777,
+            1.2190363346282778,
+            1.4190363346282777,
+            1.7190363346282778,
+            1.9190363346282777,
+            5.0
+          ],
+          "robot_positions": [
+            [
+              0.0,
+              0.0,
+              0.9
+            ],
+            [
+              0.0,
+              0.0,
+              0.9
+            ],
+            [
+              0.0,
+              0.0,
+              0.86
+            ],
+            [
+              0.0,
+              0.0,
+              0.1399999999999999
+            ],
+            [
+              0.0,
+              0.0,
+              0.0999999999999999
+            ],
+            [
+              0.0,
+              0.0,
+              0.2599999999999999
+            ],
+            [
+              0.0,
+              0.0,
+              0.74
+            ],
+            [
+              0.0,
+              0.0,
+              0.9
+            ],
+            [
+              0.0,
+              0.0,
+              0.9
+            ]
+          ],
+          "robot_velocities": [
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              -0.8
+            ],
+            [
+              0.0,
+              0.0,
+              -0.8
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.6
+            ],
+            [
+              0.0,
+              0.0,
+              1.6
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "robot_accelerations": [
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              -8.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              8.0
+            ],
+            [
+              0.0,
+              0.0,
+              8.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              -8.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ]
+          ]
+        }
+      ],
+      "source": "evidence/library/Workcell_R_v10_Code_Results.zip::workcell_r_v10/results/locked_v10/test_outcomes.csv",
+      "drawing_limit": "Recorded robot trajectories only. Obstacle future truth is not stored in these trace records."
+    },
+    {
+      "study": "v11",
+      "comparison": [
+        "legacy_wait_retry",
+        "integrated"
+      ],
+      "kind": "representative_gain_rows",
+      "parent": "16080765969642149",
+      "rows": [
+        {
+          "outcome": "safe_abort",
+          "started": "True",
+          "failed": "False",
+          "aborted": "True",
+          "minimum_margin": "1.7624010887862442",
+          "first_violation": "",
+          "first_warning": "1.1353396325962817",
+          "abort_at": "2.9753396325962824",
+          "applied_at": "3.0153396325962825",
+          "returned_home_at": "3.815339632596283",
+          "task_end": "4.764894036999149",
+          "actual_start": "0.1953396325962813",
+          "guard_checks": "18",
+          "observations_used": "54",
+          "monitor_checks": "16",
+          "trigger_reason": "clearance_bound",
+          "planned_speed": "0.8",
+          "attempts": "2",
+          "retries": "1",
+          "home_wait_s": "0.0",
+          "deadline": "5.0",
+          "compute_seconds_sum": "0.0304381010028009",
+          "reserved_compute_seconds": "0.36",
+          "compute_watchdogs": "0",
+          "measured_over_budget_events": "0",
+          "evaluation_end": "5.0",
+          "post_horizon_constant_velocity_extension": "False",
+          "actual_actuator_in_catalog": "True",
+          "first_abort_at": "",
+          "first_abort_applied_at": "",
+          "first_abort_reason": "",
+          "retry_search_entries": "1",
+          "actual_reapproaches": "1",
+          "last_search_reason": "",
+          "run": "3203",
+          "stage": "test_nominal",
+          "parent": "16080765969642149",
+          "domain": "nominal",
+          "case": "0",
+          "policy": "legacy_wait_retry",
+          "completed": "False",
+          "loss": "1.388",
+          "terminal_loss": "1.1",
+          "observation_loss": "0.27",
+          "guard_loss": "0.018",
+          "selected_configuration": "legacy_wait_retry",
+          "obstacle_path_sha256": "2998e42db0cffde40a4bd24f7ef552850a351f6ea431d0857ed8cfc2533a15c5",
+          "selector_seconds": "0.0",
+          "selector_watchdog_triggered": "False",
+          "compute_p95_s": "0.0054674108498147",
+          "compute_max_s": "0.0080988230001821",
+          "departure_plan_revisions": "0",
+          "conditional_retry_candidate_rejections": "0",
+          "departure_plan_retentions": "0",
+          "profile_state_s": "",
+          "profile_schedule_s": "",
+          "profile_guard_s": "",
+          "compute_p99_s": "0.0075725405701086",
+          "selector_override": ""
+        },
+        {
+          "outcome": "completed",
+          "started": "True",
+          "failed": "False",
+          "aborted": "True",
+          "minimum_margin": "1.7619808164958228",
+          "first_violation": "",
+          "first_warning": "1.1353396325962817",
+          "abort_at": "1.1553396325962817",
+          "applied_at": "1.1953396325962815",
+          "returned_home_at": "1.9953396325962816",
+          "task_end": "4.6848940369991485",
+          "actual_start": "0.1953396325962813",
+          "guard_checks": "32",
+          "observations_used": "88",
+          "monitor_checks": "29",
+          "trigger_reason": "no_feasible_start",
+          "planned_speed": "0.8",
+          "attempts": "2",
+          "retries": "1",
+          "home_wait_s": "0.12",
+          "deadline": "5.0",
+          "compute_seconds_sum": "0.0742570639940822",
+          "reserved_compute_seconds": "0.64",
+          "compute_watchdogs": "0",
+          "measured_over_budget_events": "0",
+          "evaluation_end": "5.0",
+          "post_horizon_constant_velocity_extension": "False",
+          "actual_actuator_in_catalog": "True",
+          "first_abort_at": "1.1553396325962817",
+          "first_abort_applied_at": "1.1953396325962815",
+          "first_abort_reason": "clearance_bound",
+          "retry_search_entries": "1",
+          "actual_reapproaches": "1",
+          "last_search_reason": "start_approved",
+          "run": "3203",
+          "stage": "test_nominal",
+          "parent": "16080765969642149",
+          "domain": "nominal",
+          "case": "0",
+          "policy": "integrated",
+          "completed": "True",
+          "loss": "0.472",
+          "terminal_loss": "0.0",
+          "observation_loss": "0.44",
+          "guard_loss": "0.032",
+          "selected_configuration": "integrated",
+          "obstacle_path_sha256": "2998e42db0cffde40a4bd24f7ef552850a351f6ea431d0857ed8cfc2533a15c5",
+          "selector_seconds": "0.0",
+          "selector_watchdog_triggered": "False",
+          "compute_p95_s": "0.0077691249997769",
+          "compute_max_s": "0.0089654570001584",
+          "departure_plan_revisions": "0",
+          "conditional_retry_candidate_rejections": "9",
+          "departure_plan_retentions": "0",
+          "profile_state_s": "0.0136647229992377",
+          "profile_schedule_s": "0.0178897010009677",
+          "profile_guard_s": "0.04194004999772",
+          "compute_p99_s": "0.0089179336901725",
+          "selector_override": ""
+        }
+      ],
+      "retained_traces": [
+        {
+          "member": "workcell_r_v11/results/locked_v11/run_3203/test_nominal_traces.jsonl.gz",
+          "parent": "16080765969642149",
+          "policy": "integrated",
+          "row": {
+            "outcome": "completed",
+            "started": "True",
+            "failed": "False",
+            "aborted": "True",
+            "minimum_margin": "1.7619808164958228",
+            "first_violation": "",
+            "first_warning": "1.1353396325962817",
+            "abort_at": "1.1553396325962817",
+            "applied_at": "1.1953396325962815",
+            "returned_home_at": "1.9953396325962816",
+            "task_end": "4.6848940369991485",
+            "actual_start": "0.1953396325962813",
+            "guard_checks": "32",
+            "observations_used": "88",
+            "monitor_checks": "29",
+            "trigger_reason": "no_feasible_start",
+            "planned_speed": "0.8",
+            "attempts": "2",
+            "retries": "1",
+            "home_wait_s": "0.12",
+            "deadline": "5.0",
+            "compute_seconds_sum": "0.0742570639940822",
+            "reserved_compute_seconds": "0.64",
+            "compute_watchdogs": "0",
+            "measured_over_budget_events": "0",
+            "evaluation_end": "5.0",
+            "post_horizon_constant_velocity_extension": "False",
+            "actual_actuator_in_catalog": "True",
+            "first_abort_at": "1.1553396325962817",
+            "first_abort_applied_at": "1.1953396325962815",
+            "first_abort_reason": "clearance_bound",
+            "retry_search_entries": "1",
+            "actual_reapproaches": "1",
+            "last_search_reason": "start_approved",
+            "run": "3203",
+            "stage": "test_nominal",
+            "parent": "16080765969642149",
+            "domain": "nominal",
+            "case": "0",
+            "policy": "integrated",
+            "completed": "True",
+            "loss": "0.472",
+            "terminal_loss": "0.0",
+            "observation_loss": "0.44",
+            "guard_loss": "0.032",
+            "selected_configuration": "integrated",
+            "obstacle_path_sha256": "2998e42db0cffde40a4bd24f7ef552850a351f6ea431d0857ed8cfc2533a15c5",
+            "selector_seconds": "0.0",
+            "selector_watchdog_triggered": "False",
+            "compute_p95_s": "0.0077691249997769",
+            "compute_max_s": "0.0089654570001584",
+            "departure_plan_revisions": "0",
+            "conditional_retry_candidate_rejections": "9",
+            "departure_plan_retentions": "0",
+            "profile_state_s": "0.0136647229992377",
+            "profile_schedule_s": "0.0178897010009677",
+            "profile_guard_s": "0.04194004999772",
+            "compute_p99_s": "0.0089179336901725",
+            "selector_override": ""
+          },
+          "config": {
+            "radius": 0.4,
+            "obstacle_speed_bound": 2.5,
+            "obstacle_acceleration_bound": 8.0,
+            "obstacle_z_bound": 0.08,
+            "home_z": 0.9,
+            "nominal_amax": 8.0,
+            "backup_speed": 1.6,
+            "actuator_models": [
+              [
+                0.04,
+                8.0
+              ]
+            ],
+            "actual_control_delay_s": 0.04,
+            "actual_retreat_amax": 8.0,
+            "horizon": 5.0,
+            "task_deadline": 5.0,
+            "interval_s": 0.1,
+            "planning_budget_s": 0.02,
+            "coarse_step_s": 0.025,
+            "fine_step_s": 0.005,
+            "required_margin": 0.005,
+            "max_refinement_rounds": 3,
+            "max_history": 10,
+            "wait_step_s": 0.1,
+            "candidate_speeds": [
+              0.8,
+              0.6
+            ],
+            "retry_limit": 1,
+            "forecast_margin": 0.05,
+            "forecast_monitor_margin": 0.005,
+            "forecast_probes": [
+              "descent_mid",
+              "work_arrival",
+              "dwell_mid",
+              "dwell_end"
+            ],
+            "shared_map": true,
+            "record_state": false,
+            "enforce_compute_budget": false,
+            "enable_cache": true,
+            "max_capture_age_s": 0.2,
+            "require_motion_consistency": true,
+            "schedule_wait_offsets": [
+              0.0,
+              0.12,
+              0.36,
+              0.6
+            ],
+            "schedule_clearance_penalty": 4.0,
+            "schedule_completion_time_weight": 0.05,
+            "enable_monitor_utility": true,
+            "enable_departure_windows": true,
+            "retain_departure_plan": true,
+            "conditional_retry": true,
+            "phase_speed_profiles": [
+              [
+                0.8,
+                1.0
+              ],
+              [
+                0.6,
+                1.0
+              ]
+            ],
+            "geometry_tightening": true,
+            "monitor_deficit_weight": 4.0,
+            "departure_grid_s": 0.1,
+            "plan_switch_improvement": 0.03,
+            "retry_min_margin_improvement": 0.015,
+            "max_schedule_candidates": 12,
+            "early_reject_catalog": true
+          },
+          "attempt_records": [
+            {
+              "attempt_index": 1,
+              "started_at": 0.19533963259628132,
+              "planned_end_at": 2.744894036999148,
+              "speed": 0.8,
+              "end_reason": "clearance_bound",
+              "return_speed": 1.0,
+              "opportunity_score_at_start": 0.09244115543164916,
+              "abort_command_at": 1.1553396325962815,
+              "abort_applied_at": 1.1953396325962815,
+              "returned_home_at": 1.9953396325962816
+            },
+            {
+              "attempt_index": 2,
+              "started_at": 2.1353396325962817,
+              "planned_end_at": 4.6848940369991485,
+              "speed": 0.8,
+              "end_reason": "completed",
+              "return_speed": 1.0,
+              "opportunity_score_at_start": 0.2585577325878258,
+              "abort_command_at": null,
+              "abort_applied_at": null,
+              "returned_home_at": null
+            }
+          ],
+          "rejection_events": [
+            {
+              "stage": "monitor",
+              "at": 1.1353396325962815,
+              "released_at": 1.1553396325962815,
+              "allowed": false,
+              "reason": "clearance_bound",
+              "lower_margin": 0.00042256082316038945
+            },
+            {
+              "stage": "home_wait",
+              "at": 1.9953396325962816,
+              "released_at": 2.0153396325962816,
+              "allowed": false,
+              "reason": "no_feasible_start",
+              "lower_margin": null
+            }
+          ],
+          "robot_knots": [
+            0.0,
+            0.19533963259628132,
+            0.2953396325962813,
+            1.1953396325962815,
+            1.2953396325962816,
+            1.4953396325962816,
+            1.7953396325962816,
+            1.9953396325962816,
+            2.1353396325962817,
+            2.2353396325962818,
+            3.2603396325962817,
+            3.3603396325962818,
+            3.6598940369991486,
+            3.7848940369991486,
+            4.5598940369991485,
+            4.6848940369991485,
+            5.0
+          ],
+          "robot_positions": [
+            [
+              0.0,
+              0.0,
+              0.9
+            ],
+            [
+              0.0,
+              0.0,
+              0.9
+            ],
+            [
+              0.0,
+              0.0,
+              0.86
+            ],
+            [
+              0.0,
+              0.0,
+              0.1399999999999998
+            ],
+            [
+              0.0,
+              0.0,
+              0.09999999999999978
+            ],
+            [
+              0.0,
+              0.0,
+              0.2599999999999998
+            ],
+            [
+              0.0,
+              0.0,
+              0.74
+            ],
+            [
+              0.0,
+              0.0,
+              0.9
+            ],
+            [
+              0.0,
+              0.0,
+              0.9
+            ],
+            [
+              0.0,
+              0.0,
+              0.86
+            ],
+            [
+              0.0,
+              0.0,
+              0.040000000000000036
+            ],
+            [
+              0.0,
+              0.0,
+              2.7755575615628914e-17
+            ],
+            [
+              0.0,
+              0.0,
+              2.7755575615628914e-17
+            ],
+            [
+              0.0,
+              0.0,
+              0.06250000000000003
+            ],
+            [
+              0.0,
+              0.0,
+              0.8375
+            ],
+            [
+              0.0,
+              0.0,
+              0.9
+            ],
+            [
+              0.0,
+              0.0,
+              0.9
+            ]
+          ],
+          "robot_velocities": [
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              -0.8
+            ],
+            [
+              0.0,
+              0.0,
+              -0.8
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.6
+            ],
+            [
+              0.0,
+              0.0,
+              1.6
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              -0.8
+            ],
+            [
+              0.0,
+              0.0,
+              -0.8
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "robot_accelerations": [
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              -8.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              8.0
+            ],
+            [
+              0.0,
+              0.0,
+              8.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              -8.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              -8.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              8.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              8.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              -8.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ]
+          ]
+        }
+      ],
+      "source": "evidence/library/Workcell_R_v11_Code_Results.zip::workcell_r_v11/results/locked_v11/test_outcomes.csv",
+      "drawing_limit": "Recorded robot trajectories only. Obstacle future truth is not stored in these trace records."
+    },
+    {
+      "study": "v11",
+      "comparison": [
+        "legacy_wait_retry",
+        "integrated"
+      ],
+      "kind": "representative_loss_rows",
+      "parent": "263338700860219544",
+      "rows": [
+        {
+          "outcome": "completed",
+          "started": "True",
+          "failed": "False",
+          "aborted": "False",
+          "minimum_margin": "0.4870384532285715",
+          "first_violation": "",
+          "first_warning": "",
+          "abort_at": "",
+          "applied_at": "",
+          "returned_home_at": "",
+          "task_end": "4.900049075623846",
+          "actual_start": "1.8166317839227937",
+          "guard_checks": "39",
+          "observations_used": "98",
+          "monitor_checks": "25",
+          "trigger_reason": "no_feasible_start",
+          "planned_speed": "0.8",
+          "attempts": "1",
+          "retries": "0",
+          "home_wait_s": "1.5600000000000005",
+          "deadline": "5.0",
+          "compute_seconds_sum": "0.0942196229916589",
+          "reserved_compute_seconds": "0.78",
+          "compute_watchdogs": "0",
+          "measured_over_budget_events": "0",
+          "evaluation_end": "5.0",
+          "post_horizon_constant_velocity_extension": "False",
+          "actual_actuator_in_catalog": "True",
+          "first_abort_at": "",
+          "first_abort_applied_at": "",
+          "first_abort_reason": "",
+          "retry_search_entries": "0",
+          "actual_reapproaches": "0",
+          "last_search_reason": "",
+          "run": "3203",
+          "stage": "test_nominal",
+          "parent": "263338700860219544",
+          "domain": "nominal",
+          "case": "2",
+          "policy": "legacy_wait_retry",
+          "completed": "True",
+          "loss": "0.529",
+          "terminal_loss": "0.0",
+          "observation_loss": "0.49",
+          "guard_loss": "0.039",
+          "selected_configuration": "legacy_wait_retry",
+          "obstacle_path_sha256": "7e0f6659a0110c57a45685f3df0d2d8951a5bc2bb257bba0e1f81041e76a5294",
+          "selector_seconds": "0.0",
+          "selector_watchdog_triggered": "False",
+          "compute_p95_s": "0.0063254739003241",
+          "compute_max_s": "0.0197584999987157",
+          "departure_plan_revisions": "0",
+          "conditional_retry_candidate_rejections": "0",
+          "departure_plan_retentions": "0",
+          "profile_state_s": "",
+          "profile_schedule_s": "",
+          "profile_guard_s": "",
+          "compute_p99_s": "0.0146831462786576",
+          "selector_override": ""
+        },
+        {
+          "outcome": "safe_abort",
+          "started": "True",
+          "failed": "False",
+          "aborted": "True",
+          "minimum_margin": "0.4870384532285715",
+          "first_violation": "",
+          "first_warning": "2.0366317839227936",
+          "abort_at": "2.0566317839227937",
+          "applied_at": "2.0966317839227937",
+          "returned_home_at": "2.7166317839227943",
+          "task_end": "4.3400490756238455",
+          "actual_start": "1.4566317839227934",
+          "guard_checks": "16",
+          "observations_used": "43",
+          "monitor_checks": "5",
+          "trigger_reason": "clearance_bound",
+          "planned_speed": "0.8",
+          "attempts": "1",
+          "retries": "0",
+          "home_wait_s": "1.2000000000000002",
+          "deadline": "5.0",
+          "compute_seconds_sum": "0.1488978679990396",
+          "reserved_compute_seconds": "0.32",
+          "compute_watchdogs": "0",
+          "measured_over_budget_events": "0",
+          "evaluation_end": "5.0",
+          "post_horizon_constant_velocity_extension": "False",
+          "actual_actuator_in_catalog": "True",
+          "first_abort_at": "2.0566317839227937",
+          "first_abort_applied_at": "2.0966317839227937",
+          "first_abort_reason": "clearance_bound",
+          "retry_search_entries": "0",
+          "actual_reapproaches": "0",
+          "last_search_reason": "start_approved",
+          "run": "3203",
+          "stage": "test_nominal",
+          "parent": "263338700860219544",
+          "domain": "nominal",
+          "case": "2",
+          "policy": "integrated",
+          "completed": "False",
+          "loss": "1.3310000000000002",
+          "terminal_loss": "1.1",
+          "observation_loss": "0.215",
+          "guard_loss": "0.016",
+          "selected_configuration": "integrated",
+          "obstacle_path_sha256": "7e0f6659a0110c57a45685f3df0d2d8951a5bc2bb257bba0e1f81041e76a5294",
+          "selector_seconds": "0.0",
+          "selector_watchdog_triggered": "False",
+          "compute_p95_s": "0.0142203324999172",
+          "compute_max_s": "0.019516285001373",
+          "departure_plan_revisions": "3",
+          "conditional_retry_candidate_rejections": "0",
+          "departure_plan_retentions": "6",
+          "profile_state_s": "0.0081004470030165",
+          "profile_schedule_s": "0.1160925700023653",
+          "profile_guard_s": "0.0242246050001995",
+          "compute_p99_s": "0.0184570945010818",
+          "selector_override": ""
+        }
+      ],
+      "retained_traces": [
+        {
+          "member": "workcell_r_v11/results/locked_v11/run_3203/test_nominal_traces.jsonl.gz",
+          "parent": "263338700860219544",
+          "policy": "integrated",
+          "row": {
+            "outcome": "safe_abort",
+            "started": "True",
+            "failed": "False",
+            "aborted": "True",
+            "minimum_margin": "0.4870384532285715",
+            "first_violation": "",
+            "first_warning": "2.0366317839227936",
+            "abort_at": "2.0566317839227937",
+            "applied_at": "2.0966317839227937",
+            "returned_home_at": "2.7166317839227943",
+            "task_end": "4.3400490756238455",
+            "actual_start": "1.4566317839227934",
+            "guard_checks": "16",
+            "observations_used": "43",
+            "monitor_checks": "5",
+            "trigger_reason": "clearance_bound",
+            "planned_speed": "0.8",
+            "attempts": "1",
+            "retries": "0",
+            "home_wait_s": "1.2000000000000002",
+            "deadline": "5.0",
+            "compute_seconds_sum": "0.1488978679990396",
+            "reserved_compute_seconds": "0.32",
+            "compute_watchdogs": "0",
+            "measured_over_budget_events": "0",
+            "evaluation_end": "5.0",
+            "post_horizon_constant_velocity_extension": "False",
+            "actual_actuator_in_catalog": "True",
+            "first_abort_at": "2.0566317839227937",
+            "first_abort_applied_at": "2.0966317839227937",
+            "first_abort_reason": "clearance_bound",
+            "retry_search_entries": "0",
+            "actual_reapproaches": "0",
+            "last_search_reason": "start_approved",
+            "run": "3203",
+            "stage": "test_nominal",
+            "parent": "263338700860219544",
+            "domain": "nominal",
+            "case": "2",
+            "policy": "integrated",
+            "completed": "False",
+            "loss": "1.3310000000000002",
+            "terminal_loss": "1.1",
+            "observation_loss": "0.215",
+            "guard_loss": "0.016",
+            "selected_configuration": "integrated",
+            "obstacle_path_sha256": "7e0f6659a0110c57a45685f3df0d2d8951a5bc2bb257bba0e1f81041e76a5294",
+            "selector_seconds": "0.0",
+            "selector_watchdog_triggered": "False",
+            "compute_p95_s": "0.0142203324999172",
+            "compute_max_s": "0.019516285001373",
+            "departure_plan_revisions": "3",
+            "conditional_retry_candidate_rejections": "0",
+            "departure_plan_retentions": "6",
+            "profile_state_s": "0.0081004470030165",
+            "profile_schedule_s": "0.1160925700023653",
+            "profile_guard_s": "0.0242246050001995",
+            "compute_p99_s": "0.0184570945010818",
+            "selector_override": ""
+          },
+          "config": {
+            "radius": 0.4,
+            "obstacle_speed_bound": 2.5,
+            "obstacle_acceleration_bound": 8.0,
+            "obstacle_z_bound": 0.08,
+            "home_z": 0.9,
+            "nominal_amax": 8.0,
+            "backup_speed": 1.6,
+            "actuator_models": [
+              [
+                0.04,
+                8.0
+              ]
+            ],
+            "actual_control_delay_s": 0.04,
+            "actual_retreat_amax": 8.0,
+            "horizon": 5.0,
+            "task_deadline": 5.0,
+            "interval_s": 0.1,
+            "planning_budget_s": 0.02,
+            "coarse_step_s": 0.025,
+            "fine_step_s": 0.005,
+            "required_margin": 0.005,
+            "max_refinement_rounds": 3,
+            "max_history": 10,
+            "wait_step_s": 0.1,
+            "candidate_speeds": [
+              0.8,
+              0.6
+            ],
+            "retry_limit": 1,
+            "forecast_margin": 0.05,
+            "forecast_monitor_margin": 0.005,
+            "forecast_probes": [
+              "descent_mid",
+              "work_arrival",
+              "dwell_mid",
+              "dwell_end"
+            ],
+            "shared_map": true,
+            "record_state": false,
+            "enforce_compute_budget": false,
+            "enable_cache": true,
+            "max_capture_age_s": 0.2,
+            "require_motion_consistency": true,
+            "schedule_wait_offsets": [
+              0.0,
+              0.12,
+              0.36,
+              0.6
+            ],
+            "schedule_clearance_penalty": 4.0,
+            "schedule_completion_time_weight": 0.05,
+            "enable_monitor_utility": true,
+            "enable_departure_windows": true,
+            "retain_departure_plan": true,
+            "conditional_retry": true,
+            "phase_speed_profiles": [
+              [
+                0.8,
+                1.0
+              ],
+              [
+                0.6,
+                1.0
+              ]
+            ],
+            "geometry_tightening": true,
+            "monitor_deficit_weight": 4.0,
+            "departure_grid_s": 0.1,
+            "plan_switch_improvement": 0.03,
+            "retry_min_margin_improvement": 0.015,
+            "max_schedule_candidates": 12,
+            "early_reject_catalog": true
+          },
+          "attempt_records": [
+            {
+              "attempt_index": 1,
+              "started_at": 1.4566317839227934,
+              "planned_end_at": 4.3400490756238455,
+              "speed": 0.8,
+              "end_reason": "clearance_bound",
+              "return_speed": 1.0,
+              "opportunity_score_at_start": -0.4,
+              "abort_command_at": 2.0566317839227937,
+              "abort_applied_at": 2.0966317839227937,
+              "returned_home_at": 2.7166317839227943
+            }
+          ],
+          "rejection_events": [
+            {
+              "stage": "home_wait",
+              "at": 0.23663178392279305,
+              "released_at": 0.25663178392279307,
+              "allowed": false,
+              "reason": "scheduled_wait",
+              "lower_margin": null
+            },
+            {
+              "stage": "home_wait",
+              "at": 0.35663178392279304,
+              "released_at": 0.37663178392279306,
+              "allowed": false,
+              "reason": "scheduled_wait",
+              "lower_margin": null
+            },
+            {
+              "stage": "home_wait",
+              "at": 0.47663178392279304,
+              "released_at": 0.49663178392279306,
+              "allowed": false,
+              "reason": "scheduled_wait",
+              "lower_margin": null
+            },
+            {
+              "stage": "home_wait",
+              "at": 0.596631783922793,
+              "released_at": 0.616631783922793,
+              "allowed": false,
+              "reason": "scheduled_wait",
+              "lower_margin": null
+            },
+            {
+              "stage": "home_wait",
+              "at": 0.716631783922793,
+              "released_at": 0.736631783922793,
+              "allowed": false,
+              "reason": "scheduled_wait",
+              "lower_margin": null
+            }
+          ],
+          "robot_knots": [
+            0.0,
+            1.4566317839227934,
+            1.5566317839227934,
+            2.0966317839227937,
+            2.196631783922794,
+            2.396631783922794,
+            2.516631783922794,
+            2.7166317839227943,
+            5.0
+          ],
+          "robot_positions": [
+            [
+              0.0,
+              0.0,
+              0.9
+            ],
+            [
+              0.0,
+              0.0,
+              0.9
+            ],
+            [
+              0.0,
+              0.0,
+              0.86
+            ],
+            [
+              0.0,
+              0.0,
+              0.42799999999999977
+            ],
+            [
+              0.0,
+              0.0,
+              0.3879999999999998
+            ],
+            [
+              0.0,
+              0.0,
+              0.5479999999999998
+            ],
+            [
+              0.0,
+              0.0,
+              0.74
+            ],
+            [
+              0.0,
+              0.0,
+              0.9
+            ],
+            [
+              0.0,
+              0.0,
+              0.9
+            ]
+          ],
+          "robot_velocities": [
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              -0.8
+            ],
+            [
+              0.0,
+              0.0,
+              -0.8
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.6
+            ],
+            [
+              0.0,
+              0.0,
+              1.6
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "robot_accelerations": [
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              -8.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              8.0
+            ],
+            [
+              0.0,
+              0.0,
+              8.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              -8.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ]
+          ]
+        }
+      ],
+      "source": "evidence/library/Workcell_R_v11_Code_Results.zip::workcell_r_v11/results/locked_v11/test_outcomes.csv",
+      "drawing_limit": "Recorded robot trajectories only. Obstacle future truth is not stored in these trace records."
+    },
+    {
+      "study": "v11",
+      "comparison": [
+        "v10_schedule",
+        "integrated"
+      ],
+      "kind": "representative_gain_rows",
+      "parent": "16080765969642149",
+      "rows": [
+        {
+          "outcome": "safe_abort",
+          "started": "True",
+          "failed": "False",
+          "aborted": "True",
+          "minimum_margin": "1.7624010887862442",
+          "first_violation": "",
+          "first_warning": "1.1353396325962817",
+          "abort_at": "2.9753396325962824",
+          "applied_at": "3.0153396325962825",
+          "returned_home_at": "3.815339632596283",
+          "task_end": "4.764894036999149",
+          "actual_start": "0.1953396325962813",
+          "guard_checks": "18",
+          "observations_used": "54",
+          "monitor_checks": "16",
+          "trigger_reason": "clearance_bound",
+          "planned_speed": "0.8",
+          "attempts": "2",
+          "retries": "1",
+          "home_wait_s": "0.0",
+          "deadline": "5.0",
+          "compute_seconds_sum": "0.0238482130025659",
+          "reserved_compute_seconds": "0.36",
+          "compute_watchdogs": "0",
+          "measured_over_budget_events": "0",
+          "evaluation_end": "5.0",
+          "post_horizon_constant_velocity_extension": "False",
+          "actual_actuator_in_catalog": "True",
+          "first_abort_at": "1.1553396325962817",
+          "first_abort_applied_at": "1.1953396325962815",
+          "first_abort_reason": "clearance_bound",
+          "retry_search_entries": "1",
+          "actual_reapproaches": "1",
+          "last_search_reason": "start_approved",
+          "run": "3203",
+          "stage": "test_nominal",
+          "parent": "16080765969642149",
+          "domain": "nominal",
+          "case": "0",
+          "policy": "v10_schedule",
+          "completed": "False",
+          "loss": "1.388",
+          "terminal_loss": "1.1",
+          "observation_loss": "0.27",
+          "guard_loss": "0.018",
+          "selected_configuration": "v10_schedule",
+          "obstacle_path_sha256": "2998e42db0cffde40a4bd24f7ef552850a351f6ea431d0857ed8cfc2533a15c5",
+          "selector_seconds": "0.0",
+          "selector_watchdog_triggered": "False",
+          "compute_p95_s": "0.0023879911004769",
+          "compute_max_s": "0.0032189630001084",
+          "departure_plan_revisions": "0",
+          "conditional_retry_candidate_rejections": "0",
+          "departure_plan_retentions": "0",
+          "profile_state_s": "",
+          "profile_schedule_s": "",
+          "profile_guard_s": "",
+          "compute_p99_s": "0.0030527686201821",
+          "selector_override": ""
+        },
+        {
+          "outcome": "completed",
+          "started": "True",
+          "failed": "False",
+          "aborted": "True",
+          "minimum_margin": "1.7619808164958228",
+          "first_violation": "",
+          "first_warning": "1.1353396325962817",
+          "abort_at": "1.1553396325962817",
+          "applied_at": "1.1953396325962815",
+          "returned_home_at": "1.9953396325962816",
+          "task_end": "4.6848940369991485",
+          "actual_start": "0.1953396325962813",
+          "guard_checks": "32",
+          "observations_used": "88",
+          "monitor_checks": "29",
+          "trigger_reason": "no_feasible_start",
+          "planned_speed": "0.8",
+          "attempts": "2",
+          "retries": "1",
+          "home_wait_s": "0.12",
+          "deadline": "5.0",
+          "compute_seconds_sum": "0.0742570639940822",
+          "reserved_compute_seconds": "0.64",
+          "compute_watchdogs": "0",
+          "measured_over_budget_events": "0",
+          "evaluation_end": "5.0",
+          "post_horizon_constant_velocity_extension": "False",
+          "actual_actuator_in_catalog": "True",
+          "first_abort_at": "1.1553396325962817",
+          "first_abort_applied_at": "1.1953396325962815",
+          "first_abort_reason": "clearance_bound",
+          "retry_search_entries": "1",
+          "actual_reapproaches": "1",
+          "last_search_reason": "start_approved",
+          "run": "3203",
+          "stage": "test_nominal",
+          "parent": "16080765969642149",
+          "domain": "nominal",
+          "case": "0",
+          "policy": "integrated",
+          "completed": "True",
+          "loss": "0.472",
+          "terminal_loss": "0.0",
+          "observation_loss": "0.44",
+          "guard_loss": "0.032",
+          "selected_configuration": "integrated",
+          "obstacle_path_sha256": "2998e42db0cffde40a4bd24f7ef552850a351f6ea431d0857ed8cfc2533a15c5",
+          "selector_seconds": "0.0",
+          "selector_watchdog_triggered": "False",
+          "compute_p95_s": "0.0077691249997769",
+          "compute_max_s": "0.0089654570001584",
+          "departure_plan_revisions": "0",
+          "conditional_retry_candidate_rejections": "9",
+          "departure_plan_retentions": "0",
+          "profile_state_s": "0.0136647229992377",
+          "profile_schedule_s": "0.0178897010009677",
+          "profile_guard_s": "0.04194004999772",
+          "compute_p99_s": "0.0089179336901725",
+          "selector_override": ""
+        }
+      ],
+      "retained_traces": [
+        {
+          "member": "workcell_r_v11/results/locked_v11/run_3203/test_nominal_traces.jsonl.gz",
+          "parent": "16080765969642149",
+          "policy": "integrated",
+          "row": {
+            "outcome": "completed",
+            "started": "True",
+            "failed": "False",
+            "aborted": "True",
+            "minimum_margin": "1.7619808164958228",
+            "first_violation": "",
+            "first_warning": "1.1353396325962817",
+            "abort_at": "1.1553396325962817",
+            "applied_at": "1.1953396325962815",
+            "returned_home_at": "1.9953396325962816",
+            "task_end": "4.6848940369991485",
+            "actual_start": "0.1953396325962813",
+            "guard_checks": "32",
+            "observations_used": "88",
+            "monitor_checks": "29",
+            "trigger_reason": "no_feasible_start",
+            "planned_speed": "0.8",
+            "attempts": "2",
+            "retries": "1",
+            "home_wait_s": "0.12",
+            "deadline": "5.0",
+            "compute_seconds_sum": "0.0742570639940822",
+            "reserved_compute_seconds": "0.64",
+            "compute_watchdogs": "0",
+            "measured_over_budget_events": "0",
+            "evaluation_end": "5.0",
+            "post_horizon_constant_velocity_extension": "False",
+            "actual_actuator_in_catalog": "True",
+            "first_abort_at": "1.1553396325962817",
+            "first_abort_applied_at": "1.1953396325962815",
+            "first_abort_reason": "clearance_bound",
+            "retry_search_entries": "1",
+            "actual_reapproaches": "1",
+            "last_search_reason": "start_approved",
+            "run": "3203",
+            "stage": "test_nominal",
+            "parent": "16080765969642149",
+            "domain": "nominal",
+            "case": "0",
+            "policy": "integrated",
+            "completed": "True",
+            "loss": "0.472",
+            "terminal_loss": "0.0",
+            "observation_loss": "0.44",
+            "guard_loss": "0.032",
+            "selected_configuration": "integrated",
+            "obstacle_path_sha256": "2998e42db0cffde40a4bd24f7ef552850a351f6ea431d0857ed8cfc2533a15c5",
+            "selector_seconds": "0.0",
+            "selector_watchdog_triggered": "False",
+            "compute_p95_s": "0.0077691249997769",
+            "compute_max_s": "0.0089654570001584",
+            "departure_plan_revisions": "0",
+            "conditional_retry_candidate_rejections": "9",
+            "departure_plan_retentions": "0",
+            "profile_state_s": "0.0136647229992377",
+            "profile_schedule_s": "0.0178897010009677",
+            "profile_guard_s": "0.04194004999772",
+            "compute_p99_s": "0.0089179336901725",
+            "selector_override": ""
+          },
+          "config": {
+            "radius": 0.4,
+            "obstacle_speed_bound": 2.5,
+            "obstacle_acceleration_bound": 8.0,
+            "obstacle_z_bound": 0.08,
+            "home_z": 0.9,
+            "nominal_amax": 8.0,
+            "backup_speed": 1.6,
+            "actuator_models": [
+              [
+                0.04,
+                8.0
+              ]
+            ],
+            "actual_control_delay_s": 0.04,
+            "actual_retreat_amax": 8.0,
+            "horizon": 5.0,
+            "task_deadline": 5.0,
+            "interval_s": 0.1,
+            "planning_budget_s": 0.02,
+            "coarse_step_s": 0.025,
+            "fine_step_s": 0.005,
+            "required_margin": 0.005,
+            "max_refinement_rounds": 3,
+            "max_history": 10,
+            "wait_step_s": 0.1,
+            "candidate_speeds": [
+              0.8,
+              0.6
+            ],
+            "retry_limit": 1,
+            "forecast_margin": 0.05,
+            "forecast_monitor_margin": 0.005,
+            "forecast_probes": [
+              "descent_mid",
+              "work_arrival",
+              "dwell_mid",
+              "dwell_end"
+            ],
+            "shared_map": true,
+            "record_state": false,
+            "enforce_compute_budget": false,
+            "enable_cache": true,
+            "max_capture_age_s": 0.2,
+            "require_motion_consistency": true,
+            "schedule_wait_offsets": [
+              0.0,
+              0.12,
+              0.36,
+              0.6
+            ],
+            "schedule_clearance_penalty": 4.0,
+            "schedule_completion_time_weight": 0.05,
+            "enable_monitor_utility": true,
+            "enable_departure_windows": true,
+            "retain_departure_plan": true,
+            "conditional_retry": true,
+            "phase_speed_profiles": [
+              [
+                0.8,
+                1.0
+              ],
+              [
+                0.6,
+                1.0
+              ]
+            ],
+            "geometry_tightening": true,
+            "monitor_deficit_weight": 4.0,
+            "departure_grid_s": 0.1,
+            "plan_switch_improvement": 0.03,
+            "retry_min_margin_improvement": 0.015,
+            "max_schedule_candidates": 12,
+            "early_reject_catalog": true
+          },
+          "attempt_records": [
+            {
+              "attempt_index": 1,
+              "started_at": 0.19533963259628132,
+              "planned_end_at": 2.744894036999148,
+              "speed": 0.8,
+              "end_reason": "clearance_bound",
+              "return_speed": 1.0,
+              "opportunity_score_at_start": 0.09244115543164916,
+              "abort_command_at": 1.1553396325962815,
+              "abort_applied_at": 1.1953396325962815,
+              "returned_home_at": 1.9953396325962816
+            },
+            {
+              "attempt_index": 2,
+              "started_at": 2.1353396325962817,
+              "planned_end_at": 4.6848940369991485,
+              "speed": 0.8,
+              "end_reason": "completed",
+              "return_speed": 1.0,
+              "opportunity_score_at_start": 0.2585577325878258,
+              "abort_command_at": null,
+              "abort_applied_at": null,
+              "returned_home_at": null
+            }
+          ],
+          "rejection_events": [
+            {
+              "stage": "monitor",
+              "at": 1.1353396325962815,
+              "released_at": 1.1553396325962815,
+              "allowed": false,
+              "reason": "clearance_bound",
+              "lower_margin": 0.00042256082316038945
+            },
+            {
+              "stage": "home_wait",
+              "at": 1.9953396325962816,
+              "released_at": 2.0153396325962816,
+              "allowed": false,
+              "reason": "no_feasible_start",
+              "lower_margin": null
+            }
+          ],
+          "robot_knots": [
+            0.0,
+            0.19533963259628132,
+            0.2953396325962813,
+            1.1953396325962815,
+            1.2953396325962816,
+            1.4953396325962816,
+            1.7953396325962816,
+            1.9953396325962816,
+            2.1353396325962817,
+            2.2353396325962818,
+            3.2603396325962817,
+            3.3603396325962818,
+            3.6598940369991486,
+            3.7848940369991486,
+            4.5598940369991485,
+            4.6848940369991485,
+            5.0
+          ],
+          "robot_positions": [
+            [
+              0.0,
+              0.0,
+              0.9
+            ],
+            [
+              0.0,
+              0.0,
+              0.9
+            ],
+            [
+              0.0,
+              0.0,
+              0.86
+            ],
+            [
+              0.0,
+              0.0,
+              0.1399999999999998
+            ],
+            [
+              0.0,
+              0.0,
+              0.09999999999999978
+            ],
+            [
+              0.0,
+              0.0,
+              0.2599999999999998
+            ],
+            [
+              0.0,
+              0.0,
+              0.74
+            ],
+            [
+              0.0,
+              0.0,
+              0.9
+            ],
+            [
+              0.0,
+              0.0,
+              0.9
+            ],
+            [
+              0.0,
+              0.0,
+              0.86
+            ],
+            [
+              0.0,
+              0.0,
+              0.040000000000000036
+            ],
+            [
+              0.0,
+              0.0,
+              2.7755575615628914e-17
+            ],
+            [
+              0.0,
+              0.0,
+              2.7755575615628914e-17
+            ],
+            [
+              0.0,
+              0.0,
+              0.06250000000000003
+            ],
+            [
+              0.0,
+              0.0,
+              0.8375
+            ],
+            [
+              0.0,
+              0.0,
+              0.9
+            ],
+            [
+              0.0,
+              0.0,
+              0.9
+            ]
+          ],
+          "robot_velocities": [
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              -0.8
+            ],
+            [
+              0.0,
+              0.0,
+              -0.8
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.6
+            ],
+            [
+              0.0,
+              0.0,
+              1.6
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              -0.8
+            ],
+            [
+              0.0,
+              0.0,
+              -0.8
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "robot_accelerations": [
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              -8.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              8.0
+            ],
+            [
+              0.0,
+              0.0,
+              8.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              -8.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              -8.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              8.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              8.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              -8.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ]
+          ]
+        }
+      ],
+      "source": "evidence/library/Workcell_R_v11_Code_Results.zip::workcell_r_v11/results/locked_v11/test_outcomes.csv",
+      "drawing_limit": "Recorded robot trajectories only. Obstacle future truth is not stored in these trace records."
+    },
+    {
+      "study": "v11",
+      "comparison": [
+        "legacy_wait_retry",
+        "selected_paired"
+      ],
+      "kind": "representative_gain_rows",
+      "parent": "16080765969642149",
+      "rows": [
+        {
+          "outcome": "safe_abort",
+          "started": "True",
+          "failed": "False",
+          "aborted": "True",
+          "minimum_margin": "1.7624010887862442",
+          "first_violation": "",
+          "first_warning": "1.1353396325962817",
+          "abort_at": "2.9753396325962824",
+          "applied_at": "3.0153396325962825",
+          "returned_home_at": "3.815339632596283",
+          "task_end": "4.764894036999149",
+          "actual_start": "0.1953396325962813",
+          "guard_checks": "18",
+          "observations_used": "54",
+          "monitor_checks": "16",
+          "trigger_reason": "clearance_bound",
+          "planned_speed": "0.8",
+          "attempts": "2",
+          "retries": "1",
+          "home_wait_s": "0.0",
+          "deadline": "5.0",
+          "compute_seconds_sum": "0.0304381010028009",
+          "reserved_compute_seconds": "0.36",
+          "compute_watchdogs": "0",
+          "measured_over_budget_events": "0",
+          "evaluation_end": "5.0",
+          "post_horizon_constant_velocity_extension": "False",
+          "actual_actuator_in_catalog": "True",
+          "first_abort_at": "",
+          "first_abort_applied_at": "",
+          "first_abort_reason": "",
+          "retry_search_entries": "1",
+          "actual_reapproaches": "1",
+          "last_search_reason": "",
+          "run": "3203",
+          "stage": "test_nominal",
+          "parent": "16080765969642149",
+          "domain": "nominal",
+          "case": "0",
+          "policy": "legacy_wait_retry",
+          "completed": "False",
+          "loss": "1.388",
+          "terminal_loss": "1.1",
+          "observation_loss": "0.27",
+          "guard_loss": "0.018",
+          "selected_configuration": "legacy_wait_retry",
+          "obstacle_path_sha256": "2998e42db0cffde40a4bd24f7ef552850a351f6ea431d0857ed8cfc2533a15c5",
+          "selector_seconds": "0.0",
+          "selector_watchdog_triggered": "False",
+          "compute_p95_s": "0.0054674108498147",
+          "compute_max_s": "0.0080988230001821",
+          "departure_plan_revisions": "0",
+          "conditional_retry_candidate_rejections": "0",
+          "departure_plan_retentions": "0",
+          "profile_state_s": "",
+          "profile_schedule_s": "",
+          "profile_guard_s": "",
+          "compute_p99_s": "0.0075725405701086",
+          "selector_override": ""
+        },
+        {
+          "outcome": "completed",
+          "started": "True",
+          "failed": "False",
+          "aborted": "True",
+          "minimum_margin": "1.7619808164958228",
+          "first_violation": "",
+          "first_warning": "1.1353396325962817",
+          "abort_at": "1.1553396325962817",
+          "applied_at": "1.1953396325962815",
+          "returned_home_at": "1.9953396325962816",
+          "task_end": "4.6848940369991485",
+          "actual_start": "0.1953396325962813",
+          "guard_checks": "32",
+          "observations_used": "88",
+          "monitor_checks": "29",
+          "trigger_reason": "no_feasible_start",
+          "planned_speed": "0.8",
+          "attempts": "2",
+          "retries": "1",
+          "home_wait_s": "0.12",
+          "deadline": "5.0",
+          "compute_seconds_sum": "0.0742570639940822",
+          "reserved_compute_seconds": "0.64",
+          "compute_watchdogs": "0",
+          "measured_over_budget_events": "0",
+          "evaluation_end": "5.0",
+          "post_horizon_constant_velocity_extension": "False",
+          "actual_actuator_in_catalog": "True",
+          "first_abort_at": "1.1553396325962817",
+          "first_abort_applied_at": "1.1953396325962815",
+          "first_abort_reason": "clearance_bound",
+          "retry_search_entries": "1",
+          "actual_reapproaches": "1",
+          "last_search_reason": "start_approved",
+          "run": "3203",
+          "stage": "test_nominal",
+          "parent": "16080765969642149",
+          "domain": "nominal",
+          "case": "0",
+          "policy": "selected_paired",
+          "completed": "True",
+          "loss": "0.472",
+          "terminal_loss": "0.0",
+          "observation_loss": "0.44",
+          "guard_loss": "0.032",
+          "selected_configuration": "integrated",
+          "obstacle_path_sha256": "2998e42db0cffde40a4bd24f7ef552850a351f6ea431d0857ed8cfc2533a15c5",
+          "selector_seconds": "0.0129144700003962",
+          "selector_watchdog_triggered": "False",
+          "compute_p95_s": "0.0077691249997769",
+          "compute_max_s": "0.0089654570001584",
+          "departure_plan_revisions": "0",
+          "conditional_retry_candidate_rejections": "9",
+          "departure_plan_retentions": "0",
+          "profile_state_s": "0.0136647229992377",
+          "profile_schedule_s": "0.0178897010009677",
+          "profile_guard_s": "0.04194004999772",
+          "compute_p99_s": "0.0089179336901725",
+          "selector_override": "True"
+        }
+      ],
+      "retained_traces": [],
+      "source": "evidence/library/Workcell_R_v11_Code_Results.zip::workcell_r_v11/results/locked_v11/test_outcomes.csv",
+      "drawing_limit": "Recorded robot trajectories only. Obstacle future truth is not stored in these trace records."
+    },
+    {
+      "study": "v11",
+      "comparison": [
+        "legacy_wait_retry",
+        "selected_paired"
+      ],
+      "kind": "representative_loss_rows",
+      "parent": "395940544945623185",
+      "rows": [
+        {
+          "outcome": "completed",
+          "started": "True",
+          "failed": "False",
+          "aborted": "False",
+          "minimum_margin": "1.968592868824933",
+          "first_violation": "",
+          "first_warning": "",
+          "abort_at": "",
+          "applied_at": "",
+          "returned_home_at": "",
+          "task_end": "3.117162553066786",
+          "actual_start": "0.1483010514390945",
+          "guard_checks": "25",
+          "observations_used": "62",
+          "monitor_checks": "24",
+          "trigger_reason": "",
+          "planned_speed": "0.8",
+          "attempts": "1",
+          "retries": "0",
+          "home_wait_s": "0.0",
+          "deadline": "5.0",
+          "compute_seconds_sum": "0.0305294140034675",
+          "reserved_compute_seconds": "0.5",
+          "compute_watchdogs": "0",
+          "measured_over_budget_events": "0",
+          "evaluation_end": "5.0",
+          "post_horizon_constant_velocity_extension": "False",
+          "actual_actuator_in_catalog": "True",
+          "first_abort_at": "",
+          "first_abort_applied_at": "",
+          "first_abort_reason": "",
+          "retry_search_entries": "0",
+          "actual_reapproaches": "0",
+          "last_search_reason": "",
+          "run": "3301",
+          "stage": "test_joint_shift",
+          "parent": "395940544945623185",
+          "domain": "joint_shift",
+          "case": "0",
+          "policy": "legacy_wait_retry",
+          "completed": "True",
+          "loss": "0.335",
+          "terminal_loss": "0.0",
+          "observation_loss": "0.31",
+          "guard_loss": "0.025",
+          "selected_configuration": "legacy_wait_retry",
+          "obstacle_path_sha256": "5960fe8e49ca3a81e91dce9fe2b3dad07d0eb12fa8f00b19c5c5dcbad6f61d58",
+          "selector_seconds": "0.0",
+          "selector_watchdog_triggered": "False",
+          "compute_p95_s": "0.0011317765998683",
+          "compute_max_s": "0.0082697889993141",
+          "departure_plan_revisions": "0",
+          "conditional_retry_candidate_rejections": "0",
+          "departure_plan_retentions": "0",
+          "profile_state_s": "",
+          "profile_schedule_s": "",
+          "profile_guard_s": "",
+          "compute_p99_s": "0.0065597618794708",
+          "selector_override": ""
+        },
+        {
+          "outcome": "deferred",
+          "started": "False",
+          "failed": "False",
+          "aborted": "False",
+          "minimum_margin": "2.137366871524568",
+          "first_violation": "",
+          "first_warning": "",
+          "abort_at": "",
+          "applied_at": "",
+          "returned_home_at": "",
+          "task_end": "",
+          "actual_start": "",
+          "guard_checks": "0",
+          "observations_used": "0",
+          "monitor_checks": "0",
+          "trigger_reason": "",
+          "planned_speed": "",
+          "attempts": "0",
+          "retries": "0",
+          "home_wait_s": "0.0",
+          "deadline": "5.0",
+          "compute_seconds_sum": "0.0",
+          "reserved_compute_seconds": "0.0",
+          "compute_watchdogs": "0",
+          "measured_over_budget_events": "0",
+          "evaluation_end": "5.0",
+          "post_horizon_constant_velocity_extension": "",
+          "actual_actuator_in_catalog": "",
+          "first_abort_at": "",
+          "first_abort_applied_at": "",
+          "first_abort_reason": "",
+          "retry_search_entries": "0",
+          "actual_reapproaches": "0",
+          "last_search_reason": "",
+          "run": "3301",
+          "stage": "test_joint_shift",
+          "parent": "395940544945623185",
+          "domain": "joint_shift",
+          "case": "0",
+          "policy": "selected_paired",
+          "completed": "False",
+          "loss": "1.0",
+          "terminal_loss": "1.0",
+          "observation_loss": "0.0",
+          "guard_loss": "0.0",
+          "selected_configuration": "defer",
+          "obstacle_path_sha256": "5960fe8e49ca3a81e91dce9fe2b3dad07d0eb12fa8f00b19c5c5dcbad6f61d58",
+          "selector_seconds": "0.0132420459995046",
+          "selector_watchdog_triggered": "False",
+          "compute_p95_s": "0.0",
+          "compute_max_s": "0.0",
+          "departure_plan_revisions": "0",
+          "conditional_retry_candidate_rejections": "0",
+          "departure_plan_retentions": "0",
+          "profile_state_s": "",
+          "profile_schedule_s": "",
+          "profile_guard_s": "",
+          "compute_p99_s": "0.0",
+          "selector_override": "True"
+        }
+      ],
+      "retained_traces": [],
+      "source": "evidence/library/Workcell_R_v11_Code_Results.zip::workcell_r_v11/results/locked_v11/test_outcomes.csv",
+      "drawing_limit": "Recorded robot trajectories only. Obstacle future truth is not stored in these trace records."
+    },
+    {
+      "study": "v11",
+      "comparison": [
+        "integrated",
+        "robust_integrated"
+      ],
+      "kind": "representative_loss_rows",
+      "parent": "16080765969642149",
+      "rows": [
+        {
+          "outcome": "completed",
+          "started": "True",
+          "failed": "False",
+          "aborted": "True",
+          "minimum_margin": "1.7619808164958228",
+          "first_violation": "",
+          "first_warning": "1.1353396325962817",
+          "abort_at": "1.1553396325962817",
+          "applied_at": "1.1953396325962815",
+          "returned_home_at": "1.9953396325962816",
+          "task_end": "4.6848940369991485",
+          "actual_start": "0.1953396325962813",
+          "guard_checks": "32",
+          "observations_used": "88",
+          "monitor_checks": "29",
+          "trigger_reason": "no_feasible_start",
+          "planned_speed": "0.8",
+          "attempts": "2",
+          "retries": "1",
+          "home_wait_s": "0.12",
+          "deadline": "5.0",
+          "compute_seconds_sum": "0.0742570639940822",
+          "reserved_compute_seconds": "0.64",
+          "compute_watchdogs": "0",
+          "measured_over_budget_events": "0",
+          "evaluation_end": "5.0",
+          "post_horizon_constant_velocity_extension": "False",
+          "actual_actuator_in_catalog": "True",
+          "first_abort_at": "1.1553396325962817",
+          "first_abort_applied_at": "1.1953396325962815",
+          "first_abort_reason": "clearance_bound",
+          "retry_search_entries": "1",
+          "actual_reapproaches": "1",
+          "last_search_reason": "start_approved",
+          "run": "3203",
+          "stage": "test_nominal",
+          "parent": "16080765969642149",
+          "domain": "nominal",
+          "case": "0",
+          "policy": "integrated",
+          "completed": "True",
+          "loss": "0.472",
+          "terminal_loss": "0.0",
+          "observation_loss": "0.44",
+          "guard_loss": "0.032",
+          "selected_configuration": "integrated",
+          "obstacle_path_sha256": "2998e42db0cffde40a4bd24f7ef552850a351f6ea431d0857ed8cfc2533a15c5",
+          "selector_seconds": "0.0",
+          "selector_watchdog_triggered": "False",
+          "compute_p95_s": "0.0077691249997769",
+          "compute_max_s": "0.0089654570001584",
+          "departure_plan_revisions": "0",
+          "conditional_retry_candidate_rejections": "9",
+          "departure_plan_retentions": "0",
+          "profile_state_s": "0.0136647229992377",
+          "profile_schedule_s": "0.0178897010009677",
+          "profile_guard_s": "0.04194004999772",
+          "compute_p99_s": "0.0089179336901725",
+          "selector_override": ""
+        },
+        {
+          "outcome": "safe_abort",
+          "started": "True",
+          "failed": "False",
+          "aborted": "True",
+          "minimum_margin": "1.784754867971956",
+          "first_violation": "",
+          "first_warning": "1.0153396325962811",
+          "abort_at": "2.940445595597134",
+          "applied_at": "2.980445595597134",
+          "returned_home_at": "3.5854455955971343",
+          "task_end": "5.0",
+          "actual_start": "0.3153396325962813",
+          "guard_checks": "20",
+          "observations_used": "58",
+          "monitor_checks": "13",
+          "trigger_reason": "clearance_bound",
+          "planned_speed": "0.6",
+          "attempts": "2",
+          "retries": "1",
+          "home_wait_s": "0.5651059630008515",
+          "deadline": "5.0",
+          "compute_seconds_sum": "0.1295865110023442",
+          "reserved_compute_seconds": "0.4",
+          "compute_watchdogs": "0",
+          "measured_over_budget_events": "0",
+          "evaluation_end": "5.0",
+          "post_horizon_constant_velocity_extension": "False",
+          "actual_actuator_in_catalog": "True",
+          "first_abort_at": "1.0353396325962814",
+          "first_abort_applied_at": "1.0753396325962814",
+          "first_abort_reason": "clearance_bound",
+          "retry_search_entries": "1",
+          "actual_reapproaches": "1",
+          "last_search_reason": "start_approved",
+          "run": "3203",
+          "stage": "test_nominal",
+          "parent": "16080765969642149",
+          "domain": "nominal",
+          "case": "0",
+          "policy": "robust_integrated",
+          "completed": "False",
+          "loss": "1.41",
+          "terminal_loss": "1.1",
+          "observation_loss": "0.29",
+          "guard_loss": "0.02",
+          "selected_configuration": "robust_integrated",
+          "obstacle_path_sha256": "2998e42db0cffde40a4bd24f7ef552850a351f6ea431d0857ed8cfc2533a15c5",
+          "selector_seconds": "0.0",
+          "selector_watchdog_triggered": "False",
+          "compute_p95_s": "0.012456435799686",
+          "compute_max_s": "0.0129136289997404",
+          "departure_plan_revisions": "0",
+          "conditional_retry_candidate_rejections": "9",
+          "departure_plan_retentions": "2",
+          "profile_state_s": "0.0094482339991373",
+          "profile_schedule_s": "0.0531984459994419",
+          "profile_guard_s": "0.06561582500035",
+          "compute_p99_s": "0.0128221903597295",
+          "selector_override": ""
+        }
+      ],
+      "retained_traces": [
+        {
+          "member": "workcell_r_v11/results/locked_v11/run_3203/test_nominal_traces.jsonl.gz",
+          "parent": "16080765969642149",
+          "policy": "integrated",
+          "row": {
+            "outcome": "completed",
+            "started": "True",
+            "failed": "False",
+            "aborted": "True",
+            "minimum_margin": "1.7619808164958228",
+            "first_violation": "",
+            "first_warning": "1.1353396325962817",
+            "abort_at": "1.1553396325962817",
+            "applied_at": "1.1953396325962815",
+            "returned_home_at": "1.9953396325962816",
+            "task_end": "4.6848940369991485",
+            "actual_start": "0.1953396325962813",
+            "guard_checks": "32",
+            "observations_used": "88",
+            "monitor_checks": "29",
+            "trigger_reason": "no_feasible_start",
+            "planned_speed": "0.8",
+            "attempts": "2",
+            "retries": "1",
+            "home_wait_s": "0.12",
+            "deadline": "5.0",
+            "compute_seconds_sum": "0.0742570639940822",
+            "reserved_compute_seconds": "0.64",
+            "compute_watchdogs": "0",
+            "measured_over_budget_events": "0",
+            "evaluation_end": "5.0",
+            "post_horizon_constant_velocity_extension": "False",
+            "actual_actuator_in_catalog": "True",
+            "first_abort_at": "1.1553396325962817",
+            "first_abort_applied_at": "1.1953396325962815",
+            "first_abort_reason": "clearance_bound",
+            "retry_search_entries": "1",
+            "actual_reapproaches": "1",
+            "last_search_reason": "start_approved",
+            "run": "3203",
+            "stage": "test_nominal",
+            "parent": "16080765969642149",
+            "domain": "nominal",
+            "case": "0",
+            "policy": "integrated",
+            "completed": "True",
+            "loss": "0.472",
+            "terminal_loss": "0.0",
+            "observation_loss": "0.44",
+            "guard_loss": "0.032",
+            "selected_configuration": "integrated",
+            "obstacle_path_sha256": "2998e42db0cffde40a4bd24f7ef552850a351f6ea431d0857ed8cfc2533a15c5",
+            "selector_seconds": "0.0",
+            "selector_watchdog_triggered": "False",
+            "compute_p95_s": "0.0077691249997769",
+            "compute_max_s": "0.0089654570001584",
+            "departure_plan_revisions": "0",
+            "conditional_retry_candidate_rejections": "9",
+            "departure_plan_retentions": "0",
+            "profile_state_s": "0.0136647229992377",
+            "profile_schedule_s": "0.0178897010009677",
+            "profile_guard_s": "0.04194004999772",
+            "compute_p99_s": "0.0089179336901725",
+            "selector_override": ""
+          },
+          "config": {
+            "radius": 0.4,
+            "obstacle_speed_bound": 2.5,
+            "obstacle_acceleration_bound": 8.0,
+            "obstacle_z_bound": 0.08,
+            "home_z": 0.9,
+            "nominal_amax": 8.0,
+            "backup_speed": 1.6,
+            "actuator_models": [
+              [
+                0.04,
+                8.0
+              ]
+            ],
+            "actual_control_delay_s": 0.04,
+            "actual_retreat_amax": 8.0,
+            "horizon": 5.0,
+            "task_deadline": 5.0,
+            "interval_s": 0.1,
+            "planning_budget_s": 0.02,
+            "coarse_step_s": 0.025,
+            "fine_step_s": 0.005,
+            "required_margin": 0.005,
+            "max_refinement_rounds": 3,
+            "max_history": 10,
+            "wait_step_s": 0.1,
+            "candidate_speeds": [
+              0.8,
+              0.6
+            ],
+            "retry_limit": 1,
+            "forecast_margin": 0.05,
+            "forecast_monitor_margin": 0.005,
+            "forecast_probes": [
+              "descent_mid",
+              "work_arrival",
+              "dwell_mid",
+              "dwell_end"
+            ],
+            "shared_map": true,
+            "record_state": false,
+            "enforce_compute_budget": false,
+            "enable_cache": true,
+            "max_capture_age_s": 0.2,
+            "require_motion_consistency": true,
+            "schedule_wait_offsets": [
+              0.0,
+              0.12,
+              0.36,
+              0.6
+            ],
+            "schedule_clearance_penalty": 4.0,
+            "schedule_completion_time_weight": 0.05,
+            "enable_monitor_utility": true,
+            "enable_departure_windows": true,
+            "retain_departure_plan": true,
+            "conditional_retry": true,
+            "phase_speed_profiles": [
+              [
+                0.8,
+                1.0
+              ],
+              [
+                0.6,
+                1.0
+              ]
+            ],
+            "geometry_tightening": true,
+            "monitor_deficit_weight": 4.0,
+            "departure_grid_s": 0.1,
+            "plan_switch_improvement": 0.03,
+            "retry_min_margin_improvement": 0.015,
+            "max_schedule_candidates": 12,
+            "early_reject_catalog": true
+          },
+          "attempt_records": [
+            {
+              "attempt_index": 1,
+              "started_at": 0.19533963259628132,
+              "planned_end_at": 2.744894036999148,
+              "speed": 0.8,
+              "end_reason": "clearance_bound",
+              "return_speed": 1.0,
+              "opportunity_score_at_start": 0.09244115543164916,
+              "abort_command_at": 1.1553396325962815,
+              "abort_applied_at": 1.1953396325962815,
+              "returned_home_at": 1.9953396325962816
+            },
+            {
+              "attempt_index": 2,
+              "started_at": 2.1353396325962817,
+              "planned_end_at": 4.6848940369991485,
+              "speed": 0.8,
+              "end_reason": "completed",
+              "return_speed": 1.0,
+              "opportunity_score_at_start": 0.2585577325878258,
+              "abort_command_at": null,
+              "abort_applied_at": null,
+              "returned_home_at": null
+            }
+          ],
+          "rejection_events": [
+            {
+              "stage": "monitor",
+              "at": 1.1353396325962815,
+              "released_at": 1.1553396325962815,
+              "allowed": false,
+              "reason": "clearance_bound",
+              "lower_margin": 0.00042256082316038945
+            },
+            {
+              "stage": "home_wait",
+              "at": 1.9953396325962816,
+              "released_at": 2.0153396325962816,
+              "allowed": false,
+              "reason": "no_feasible_start",
+              "lower_margin": null
+            }
+          ],
+          "robot_knots": [
+            0.0,
+            0.19533963259628132,
+            0.2953396325962813,
+            1.1953396325962815,
+            1.2953396325962816,
+            1.4953396325962816,
+            1.7953396325962816,
+            1.9953396325962816,
+            2.1353396325962817,
+            2.2353396325962818,
+            3.2603396325962817,
+            3.3603396325962818,
+            3.6598940369991486,
+            3.7848940369991486,
+            4.5598940369991485,
+            4.6848940369991485,
+            5.0
+          ],
+          "robot_positions": [
+            [
+              0.0,
+              0.0,
+              0.9
+            ],
+            [
+              0.0,
+              0.0,
+              0.9
+            ],
+            [
+              0.0,
+              0.0,
+              0.86
+            ],
+            [
+              0.0,
+              0.0,
+              0.1399999999999998
+            ],
+            [
+              0.0,
+              0.0,
+              0.09999999999999978
+            ],
+            [
+              0.0,
+              0.0,
+              0.2599999999999998
+            ],
+            [
+              0.0,
+              0.0,
+              0.74
+            ],
+            [
+              0.0,
+              0.0,
+              0.9
+            ],
+            [
+              0.0,
+              0.0,
+              0.9
+            ],
+            [
+              0.0,
+              0.0,
+              0.86
+            ],
+            [
+              0.0,
+              0.0,
+              0.040000000000000036
+            ],
+            [
+              0.0,
+              0.0,
+              2.7755575615628914e-17
+            ],
+            [
+              0.0,
+              0.0,
+              2.7755575615628914e-17
+            ],
+            [
+              0.0,
+              0.0,
+              0.06250000000000003
+            ],
+            [
+              0.0,
+              0.0,
+              0.8375
+            ],
+            [
+              0.0,
+              0.0,
+              0.9
+            ],
+            [
+              0.0,
+              0.0,
+              0.9
+            ]
+          ],
+          "robot_velocities": [
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              -0.8
+            ],
+            [
+              0.0,
+              0.0,
+              -0.8
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.6
+            ],
+            [
+              0.0,
+              0.0,
+              1.6
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              -0.8
+            ],
+            [
+              0.0,
+              0.0,
+              -0.8
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "robot_accelerations": [
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              -8.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              8.0
+            ],
+            [
+              0.0,
+              0.0,
+              8.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              -8.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              -8.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              8.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              8.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              -8.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ]
+          ]
+        }
+      ],
+      "source": "evidence/library/Workcell_R_v11_Code_Results.zip::workcell_r_v11/results/locked_v11/test_outcomes.csv",
+      "drawing_limit": "Recorded robot trajectories only. Obstacle future truth is not stored in these trace records."
+    },
+    {
+      "study": "v08",
+      "parent": "80950000",
+      "rows": [
+        {
+          "seed": "809",
+          "split": "nominal",
+          "parent": "80950000",
+          "domain": "nominal",
+          "case": "2",
+          "policy": "adaptive_open_risk",
+          "action": "0",
+          "predicted_risk": "0.0",
+          "outcome": "failed",
+          "started": "True",
+          "failed": "True",
+          "aborted": "False",
+          "minimum_margin": "-0.3088826008934632",
+          "first_violation": "1.7274955993682017",
+          "first_warning": "",
+          "warning_lead_s": "",
+          "guard_checks": "0",
+          "monitor_checks": "0",
+          "observations_used": "0",
+          "abort_at": "",
+          "applied_at": "",
+          "returned_home_at": "",
+          "task_end": "3.102129851186246",
+          "nominal_failed": "True",
+          "trigger_reason": "",
+          "query_cost": "0.0",
+          "loss": "20.0"
+        },
+        {
+          "seed": "809",
+          "split": "nominal",
+          "parent": "80950000",
+          "domain": "nominal",
+          "case": "2",
+          "policy": "adaptive_start_risk",
+          "action": "0",
+          "predicted_risk": "0.0",
+          "outcome": "failed",
+          "started": "True",
+          "failed": "True",
+          "aborted": "False",
+          "minimum_margin": "-0.3088826008934632",
+          "first_violation": "1.7274955993682017",
+          "first_warning": "",
+          "warning_lead_s": "",
+          "guard_checks": "1",
+          "monitor_checks": "0",
+          "observations_used": "1",
+          "abort_at": "",
+          "applied_at": "",
+          "returned_home_at": "",
+          "task_end": "3.102129851186246",
+          "nominal_failed": "True",
+          "trigger_reason": "",
+          "query_cost": "0.0",
+          "loss": "20.006"
+        },
+        {
+          "seed": "809",
+          "split": "nominal",
+          "parent": "80950000",
+          "domain": "nominal",
+          "case": "2",
+          "policy": "adaptive_warning_risk",
+          "action": "0",
+          "predicted_risk": "0.0",
+          "outcome": "failed",
+          "started": "True",
+          "failed": "True",
+          "aborted": "False",
+          "minimum_margin": "-0.3088826008934632",
+          "first_violation": "1.7274955993682017",
+          "first_warning": "1.0554011611609468",
+          "warning_lead_s": "0.6720944382072549",
+          "guard_checks": "31",
+          "monitor_checks": "30",
+          "observations_used": "31",
+          "abort_at": "",
+          "applied_at": "",
+          "returned_home_at": "",
+          "task_end": "3.102129851186246",
+          "nominal_failed": "True",
+          "trigger_reason": "",
+          "query_cost": "0.0",
+          "loss": "20.186"
+        },
+        {
+          "seed": "809",
+          "split": "nominal",
+          "parent": "80950000",
+          "domain": "nominal",
+          "case": "2",
+          "policy": "adaptive_closed_risk",
+          "action": "0",
+          "predicted_risk": "0.0",
+          "outcome": "safe_abort",
+          "started": "True",
+          "failed": "False",
+          "aborted": "True",
+          "minimum_margin": "0.4172036416147089",
+          "first_violation": "",
+          "first_warning": "1.0554011611609468",
+          "warning_lead_s": "0.6720944382072549",
+          "guard_checks": "11",
+          "monitor_checks": "10",
+          "observations_used": "11",
+          "abort_at": "1.0554011611609468",
+          "applied_at": "1.0954011611609469",
+          "returned_home_at": "1.915401161160947",
+          "task_end": "3.102129851186246",
+          "nominal_failed": "True",
+          "trigger_reason": "clearance_bound",
+          "query_cost": "0.0",
+          "loss": "1.166"
+        },
+        {
+          "seed": "809",
+          "split": "nominal",
+          "parent": "80950000",
+          "domain": "nominal",
+          "case": "2",
+          "policy": "reinterpret_closed",
+          "action": "1",
+          "predicted_risk": "0.04530575038732927",
+          "outcome": "safe_abort",
+          "started": "True",
+          "failed": "False",
+          "aborted": "True",
+          "minimum_margin": "0.472142910409296",
+          "first_violation": "",
+          "first_warning": "1.0354011611609468",
+          "warning_lead_s": "0.6920944382072549",
+          "guard_checks": "10",
+          "monitor_checks": "9",
+          "observations_used": "10",
+          "abort_at": "1.0354011611609468",
+          "applied_at": "1.0754011611609469",
+          "returned_home_at": "1.8454011611609469",
+          "task_end": "3.182129851186246",
+          "nominal_failed": "True",
+          "trigger_reason": "clearance_bound",
+          "query_cost": "0.05",
+          "loss": "1.2100000000000002"
+        },
+        {
+          "seed": "809",
+          "split": "nominal",
+          "parent": "80950000",
+          "domain": "nominal",
+          "case": "2",
+          "policy": "fresh_closed",
+          "action": "2",
+          "predicted_risk": "0.39814814814814814",
+          "outcome": "safe_abort",
+          "started": "True",
+          "failed": "False",
+          "aborted": "True",
+          "minimum_margin": "0.35473413685926614",
+          "first_violation": "",
+          "first_warning": "1.255401161160947",
+          "warning_lead_s": "0.47171865855592987",
+          "guard_checks": "8",
+          "monitor_checks": "7",
+          "observations_used": "8",
+          "abort_at": "1.255401161160947",
+          "applied_at": "1.295401161160947",
+          "returned_home_at": "1.9654011611609472",
+          "task_end": "3.602129851186246",
+          "nominal_failed": "True",
+          "trigger_reason": "clearance_bound",
+          "query_cost": "0.3",
+          "loss": "1.4480000000000002"
+        },
+        {
+          "seed": "809",
+          "split": "nominal",
+          "parent": "80950000",
+          "domain": "nominal",
+          "case": "2",
+          "policy": "adaptive_closed_value",
+          "action": "1",
+          "predicted_risk": "0.04530575038732927",
+          "outcome": "safe_abort",
+          "started": "True",
+          "failed": "False",
+          "aborted": "True",
+          "minimum_margin": "0.472142910409296",
+          "first_violation": "",
+          "first_warning": "1.0354011611609468",
+          "warning_lead_s": "0.6920944382072549",
+          "guard_checks": "10",
+          "monitor_checks": "9",
+          "observations_used": "10",
+          "abort_at": "1.0354011611609468",
+          "applied_at": "1.0754011611609469",
+          "returned_home_at": "1.8454011611609469",
+          "task_end": "3.182129851186246",
+          "nominal_failed": "True",
+          "trigger_reason": "clearance_bound",
+          "query_cost": "0.05",
+          "loss": "1.2100000000000002"
+        },
+        {
+          "seed": "809",
+          "split": "nominal",
+          "parent": "80950000",
+          "domain": "nominal",
+          "case": "2",
+          "policy": "adaptive_closed_hazard",
+          "action": "1",
+          "predicted_risk": "0.04530575038732927",
+          "outcome": "safe_abort",
+          "started": "True",
+          "failed": "False",
+          "aborted": "True",
+          "minimum_margin": "0.472142910409296",
+          "first_violation": "",
+          "first_warning": "0.935401161160947",
+          "warning_lead_s": "0.7920944382072548",
+          "guard_checks": "5",
+          "monitor_checks": "4",
+          "observations_used": "5",
+          "abort_at": "0.935401161160947",
+          "applied_at": "0.975401161160947",
+          "returned_home_at": "1.695401161160947",
+          "task_end": "3.182129851186246",
+          "nominal_failed": "True",
+          "trigger_reason": "clearance_bound",
+          "query_cost": "0.05",
+          "loss": "1.18"
+        },
+        {
+          "seed": "809",
+          "split": "nominal",
+          "parent": "80950000",
+          "domain": "nominal",
+          "case": "2",
+          "policy": "always_defer",
+          "action": "3",
+          "predicted_risk": "",
+          "outcome": "deferred",
+          "started": "False",
+          "failed": "False",
+          "aborted": "False",
+          "minimum_margin": "0.472142910409296",
+          "first_violation": "",
+          "first_warning": "",
+          "warning_lead_s": "",
+          "guard_checks": "0",
+          "monitor_checks": "0",
+          "observations_used": "0",
+          "abort_at": "",
+          "applied_at": "",
+          "returned_home_at": "",
+          "task_end": "3.602129851186246",
+          "nominal_failed": "True",
+          "trigger_reason": "",
+          "query_cost": "0.0",
+          "loss": "1.0"
+        }
+      ],
+      "source": "evidence/library/Workcell_R_v08_Experiments_2026-11-25.zip::workcell_r_v08/results/locked_v08/run_809/outcomes_nominal.csv"
+    },
+    {
+      "study": "v11-query",
+      "contrast": {
+        "parent": "7064023747808813148",
+        "domain": "out_of_bounds",
+        "arm": "integrated",
+        "control": "delayed_passive",
+        "treatment": "delayed_onefresh",
+        "identical_trajectory": "False",
+        "completion_difference": "1",
+        "failure_difference": "0",
+        "used_fresh_packet": "True"
+      },
+      "control_row": {
+        "outcome": "safe_abort",
+        "started": "True",
+        "failed": "False",
+        "aborted": "True",
+        "minimum_margin": "0.5245167895147915",
+        "first_violation": "",
+        "first_warning": "1.4581361920420193",
+        "abort_at": "1.4781361920420193",
+        "applied_at": "1.5781361920420194",
+        "returned_home_at": "2.393342926824523",
+        "task_end": "4.1293985410722325",
+        "actual_start": "0.878136192042019",
+        "guard_checks": "8",
+        "observations_used": "26",
+        "monitor_checks": "5",
+        "trigger_reason": "clearance_bound",
+        "planned_speed": "0.6",
+        "attempts": "1",
+        "retries": "0",
+        "home_wait_s": "0.24000000000000002",
+        "deadline": "5.0",
+        "compute_seconds_sum": "0.09551115199974447",
+        "reserved_compute_seconds": "0.16",
+        "compute_watchdogs": "0",
+        "measured_over_budget_events": "0",
+        "evaluation_end": "5.0",
+        "post_horizon_constant_velocity_extension": "False",
+        "actual_actuator_in_catalog": "False",
+        "first_abort_at": "1.4781361920420193",
+        "first_abort_applied_at": "1.5781361920420194",
+        "first_abort_reason": "clearance_bound",
+        "retry_search_entries": "0",
+        "actual_reapproaches": "0",
+        "last_search_reason": "start_approved",
+        "run": "1",
+        "stage": "delayed_passive",
+        "parent": "7064023747808813148",
+        "domain": "out_of_bounds",
+        "case": "1",
+        "policy": "integrated",
+        "completed": "False",
+        "loss": "1.238",
+        "terminal_loss": "1.1",
+        "observation_loss": "0.13",
+        "guard_loss": "0.008",
+        "selected_configuration": "integrated",
+        "obstacle_path_sha256": "ae8441eb46b7d1eb3777edf680ebbe966397b301757e1cd8aff237a3eab556cd",
+        "selector_seconds": "0.0",
+        "selector_watchdog_triggered": "False",
+        "compute_p95_s": "0.01810652730023321",
+        "compute_max_s": "0.01825086100052431",
+        "departure_plan_revisions": "1",
+        "conditional_retry_candidate_rejections": "0",
+        "departure_plan_retentions": "0",
+        "profile_state_s": "0.006062921998818638",
+        "profile_schedule_s": "0.04656406499998411",
+        "profile_guard_s": "0.04219213199939986",
+        "compute_p99_s": "0.01822199426046609",
+        "condition": "delayed_passive",
+        "query_charge": "0.0",
+        "loss_with_query_charge": "1.238",
+        "trajectory_sha256": "13ff7b5c5e5d9d6f94af7c4329058a76b26087ce52de9f6f7fdae54e07f56b93"
+      },
+      "treatment_row": {
+        "outcome": "completed",
+        "started": "True",
+        "failed": "False",
+        "aborted": "False",
+        "minimum_margin": "0.5561792500512612",
+        "first_violation": "",
+        "first_warning": "",
+        "abort_at": "",
+        "applied_at": "",
+        "returned_home_at": "",
+        "task_end": "4.509398541072233",
+        "actual_start": "1.258136192042019",
+        "guard_checks": "34",
+        "observations_used": "88",
+        "monitor_checks": "27",
+        "trigger_reason": "scheduled_wait",
+        "planned_speed": "0.6",
+        "attempts": "1",
+        "retries": "0",
+        "home_wait_s": "0.6200000000000001",
+        "deadline": "5.0",
+        "compute_seconds_sum": "0.18004441900120582",
+        "reserved_compute_seconds": "0.68",
+        "compute_watchdogs": "0",
+        "measured_over_budget_events": "1",
+        "evaluation_end": "5.0",
+        "post_horizon_constant_velocity_extension": "False",
+        "actual_actuator_in_catalog": "False",
+        "first_abort_at": "",
+        "first_abort_applied_at": "",
+        "first_abort_reason": "",
+        "retry_search_entries": "0",
+        "actual_reapproaches": "0",
+        "last_search_reason": "start_approved",
+        "run": "1",
+        "stage": "delayed_onefresh",
+        "parent": "7064023747808813148",
+        "domain": "out_of_bounds",
+        "case": "1",
+        "policy": "integrated",
+        "completed": "True",
+        "loss": "0.474",
+        "terminal_loss": "0.0",
+        "observation_loss": "0.44",
+        "guard_loss": "0.034",
+        "selected_configuration": "integrated",
+        "obstacle_path_sha256": "ae8441eb46b7d1eb3777edf680ebbe966397b301757e1cd8aff237a3eab556cd",
+        "selector_seconds": "0.0",
+        "selector_watchdog_triggered": "False",
+        "compute_p95_s": "0.017079771349381188",
+        "compute_max_s": "0.028823261999605165",
+        "departure_plan_revisions": "1",
+        "conditional_retry_candidate_rejections": "0",
+        "departure_plan_retentions": "4",
+        "profile_state_s": "0.02072049500202411",
+        "profile_schedule_s": "0.1157656629993653",
+        "profile_guard_s": "0.042848179999964486",
+        "compute_p99_s": "0.025034696999509852",
+        "condition": "delayed_onefresh",
+        "query_charge": "0.3",
+        "loss_with_query_charge": "0.774",
+        "trajectory_sha256": "ab0480d661fd93f5f28c7a7e068b09e2bdf2a6913ee3403aa43a277c7b1ad134"
+      }
+    },
+    {
+      "study": "continuation-control",
+      "parent": "10831468134267967551",
+      "domain": "nominal",
+      "arm": "brake_resume",
+      "outcome": "safe_abort",
+      "committed": true,
+      "dwell": 0.3383048229975606,
+      "full_dwell": 0.3383048229975607,
+      "task_finished_at": null,
+      "fallback_command": 3.213900247654025,
+      "brake_hold_permissions": 19,
+      "task_replans": 0,
+      "minimum_clearance_margin": 1.5872874163070794,
+      "raw_file": "E:\\Project11\\Workcell_R\\worktrees\\continuation-control\\experiment_runs\\continuation-control-1841-v1\\pilot\\10831468134267967551.json.gz",
+      "raw_sha256": "e9dbccb070c4a1678d723a9efc55a8813c081975ef62ec3b84342ab5b3254d47",
+      "all_actual_models": [
+        {
+          "delay": 0.04,
+          "amax": 8,
+          "outcome": "safe_abort",
+          "minimum_clearance_margin": 1.5872874163070794
+        },
+        {
+          "delay": 0.1,
+          "amax": 8,
+          "outcome": "safe_abort",
+          "minimum_clearance_margin": 1.5872874163070794
+        },
+        {
+          "delay": 0.04,
+          "amax": 4,
+          "outcome": "safe_abort",
+          "minimum_clearance_margin": 1.5872874163070794
+        },
+        {
+          "delay": 0.1,
+          "amax": 4,
+          "outcome": "safe_abort",
+          "minimum_clearance_margin": 1.5872874163070794
+        }
+      ],
+      "terminal_home": [
+        0,
+        0,
+        0.9
+      ],
+      "realized_backup_minimum_knot_z": 0.5299999999999999
+    },
+    {
+      "study": "continuation-control",
+      "parent": "7112528103557005780",
+      "domain": "out_of_bounds",
+      "arm": "brake_resume",
+      "outcome": "completed",
+      "committed": true,
+      "dwell": 0.5086811169894714,
+      "full_dwell": 0.5086811169894712,
+      "task_finished_at": 4.244005791224498,
+      "fallback_command": null,
+      "brake_hold_permissions": 8,
+      "task_replans": 10,
+      "minimum_clearance_margin": 0.5486139029253561,
+      "raw_file": "E:\\Project11\\Workcell_R\\worktrees\\continuation-control\\experiment_runs\\continuation-control-1841-v1\\pilot\\7112528103557005780.json.gz",
+      "raw_sha256": "11e0c525c8c5fc6e7ff2b2e5fadc5b7476aee5192ed6d43943457ff4ce298020",
+      "all_actual_models": [
+        {
+          "delay": 0.04,
+          "amax": 8,
+          "outcome": "completed",
+          "minimum_clearance_margin": 0.5486139029253561
+        },
+        {
+          "delay": 0.1,
+          "amax": 8,
+          "outcome": "completed",
+          "minimum_clearance_margin": 0.5486139029253561
+        },
+        {
+          "delay": 0.04,
+          "amax": 4,
+          "outcome": "completed",
+          "minimum_clearance_margin": 0.5486139029253561
+        },
+        {
+          "delay": 0.1,
+          "amax": 4,
+          "outcome": "completed",
+          "minimum_clearance_margin": 0.5486139029253561
+        }
+      ],
+      "terminal_home": [
+        0,
+        0,
+        0.8999999999999974
+      ]
+    },
+    {
+      "study": "priority-hindsight",
+      "path": "E:\\Project11\\Workcell_R\\worktrees\\priority-g2\\experiment_runs\\priority-hindsight\\witnesses.json",
+      "sha256": "a7c85ae02e8f2ccfe4e2d03b854d231c216d977ca854c9f997bd5a36b988510e",
+      "row": {
+        "parent": "10991682055634806300",
+        "domain": "nominal",
+        "nominal_witness": {
+          "release": 0.8271910448345039,
+          "profile": [
+            1.6,
+            1.6
+          ],
+          "home": 2.5846755587162806,
+          "margin": 1.9277307512491229
+        },
+        "backup_witness": {
+          "release": 0.8271910448345039,
+          "profile": [
+            1.6,
+            1.6
+          ],
+          "home": 2.5846755587162806,
+          "margin": 1.9277307512491229,
+          "checked": 60,
+          "minimum_retreat_margin": 1.9276938538601711
+        },
+        "profiles_scored": 1,
+        "backup_branches_scored": 60,
+        "perfect_sensor_committed": true
+      }
+    },
+    {
+      "study": "continuation-obstruction",
+      "source": "project_source/experiments/receipts/continuation-control-1841-obstruction.json.gz",
+      "source_sha256": "31827a0473606c7aebe9b6df980f52cd8e56206f8ae9009e7ef121b4b3969e96",
+      "record": {
+        "parent": "10831468134267967551",
+        "domain": "nominal",
+        "inspection": 0.7939002476540247,
+        "release": 0.8139002476540247,
+        "fallback_issue": 0.9339002476540247,
+        "profile": [
+          1.6,
+          1.6
+        ],
+        "full_task_finish": 2.445955070651585,
+        "witness_path": {
+          "knots": [
+            -2.5,
+            -2.45,
+            -2.4,
+            -2.35,
+            -2.3,
+            -2.25,
+            -2.2,
+            -2.15,
+            -2.1,
+            -2.05,
+            -2.0,
+            -1.95,
+            -1.9,
+            -1.85,
+            -1.7999999999999998,
+            -1.75,
+            -1.7,
+            -1.65,
+            -1.6,
+            -1.5499999999999998,
+            -1.5,
+            -1.45,
+            -1.4,
+            -1.3499999999999999,
+            -1.2999999999999998,
+            -1.25,
+            -1.2,
+            -1.15,
+            -1.0999999999999999,
+            -1.0499999999999998,
+            -1.0,
+            -0.95,
+            -0.8999999999999999,
+            -0.8499999999999999,
+            -0.7999999999999998,
+            -0.75,
+            -0.7,
+            -0.6499999999999999,
+            -0.5999999999999999,
+            -0.5499999999999998,
+            -0.5,
+            -0.44999999999999973,
+            -0.3999999999999999,
+            -0.3500000000000001,
+            -0.2999999999999998,
+            -0.25,
+            -0.19999999999999973,
+            -0.1499999999999999,
+            -0.09999999999999964,
+            -0.04999999999999982,
+            0.0,
+            0.050000000000000266,
+            0.10000000000000009,
+            0.15000000000000036,
+            0.20000000000000018,
+            0.25,
+            0.30000000000000027,
+            0.3500000000000001,
+            0.40000000000000036,
+            0.4500000000000002,
+            0.5,
+            0.5500000000000003,
+            0.6000000000000001,
+            0.6500000000000004,
+            0.7000000000000002,
+            0.75,
+            0.7939002476540247,
+            1.0439002476540247,
+            1.2709971043525885,
+            1.5209971043525885,
+            5.0
+          ],
+          "positions": [
+            [
+              1.8780252334334202,
+              0.33906311113677295,
+              -0.02440842730433572
+            ],
+            [
+              1.8780252334334202,
+              0.33906311113677295,
+              -0.02440842730433572
+            ],
+            [
+              1.8780252334334202,
+              0.33906311113677295,
+              -0.02440842730433572
+            ],
+            [
+              1.8780252334334202,
+              0.33906311113677295,
+              -0.02440842730433572
+            ],
+            [
+              1.8780252334334202,
+              0.33906311113677295,
+              -0.02440842730433572
+            ],
+            [
+              1.8780252334334202,
+              0.33906311113677295,
+              -0.02440842730433572
+            ],
+            [
+              1.8780252334334202,
+              0.33906311113677295,
+              -0.02440842730433572
+            ],
+            [
+              1.8780252334334202,
+              0.33906311113677295,
+              -0.02440842730433572
+            ],
+            [
+              1.8780252334334202,
+              0.33906311113677295,
+              -0.02440842730433572
+            ],
+            [
+              1.8780252334334202,
+              0.33906311113677295,
+              -0.02440842730433572
+            ],
+            [
+              1.8780252334334202,
+              0.33906311113677295,
+              -0.02440842730433572
+            ],
+            [
+              1.8780252334334202,
+              0.33906311113677295,
+              -0.02440842730433572
+            ],
+            [
+              1.8780252334334202,
+              0.33906311113677295,
+              -0.02440842730433572
+            ],
+            [
+              1.8780252334334202,
+              0.33906311113677295,
+              -0.02440842730433572
+            ],
+            [
+              1.8780252334334202,
+              0.33906311113677295,
+              -0.02440842730433572
+            ],
+            [
+              1.8780252334334202,
+              0.33906311113677295,
+              -0.02440842730433572
+            ],
+            [
+              1.8780252334334202,
+              0.33906311113677295,
+              -0.02440842730433572
+            ],
+            [
+              1.8780252334334202,
+              0.33906311113677295,
+              -0.02440842730433572
+            ],
+            [
+              1.8780252334334202,
+              0.33906311113677295,
+              -0.02440842730433572
+            ],
+            [
+              1.8780252334334202,
+              0.33906311113677295,
+              -0.02440842730433572
+            ],
+            [
+              1.8780252334334202,
+              0.33906311113677295,
+              -0.02440842730433572
+            ],
+            [
+              1.8780252334334202,
+              0.33906311113677295,
+              -0.02440842730433572
+            ],
+            [
+              1.8780252334334202,
+              0.33906311113677295,
+              -0.02440842730433572
+            ],
+            [
+              1.8780252334334202,
+              0.33906311113677295,
+              -0.02440842730433572
+            ],
+            [
+              1.8780252334334202,
+              0.33906311113677295,
+              -0.02440842730433572
+            ],
+            [
+              1.8780252334334202,
+              0.33906311113677295,
+              -0.02440842730433572
+            ],
+            [
+              1.8780252334334202,
+              0.33906311113677295,
+              -0.02440842730433572
+            ],
+            [
+              1.8780252334334202,
+              0.33906311113677295,
+              -0.02440842730433572
+            ],
+            [
+              1.8780252334334202,
+              0.33906311113677295,
+              -0.02440842730433572
+            ],
+            [
+              1.8780252334334202,
+              0.33906311113677295,
+              -0.02440842730433572
+            ],
+            [
+              1.8780252334334202,
+              0.33906311113677295,
+              -0.02440842730433572
+            ],
+            [
+              1.8780252334334202,
+              0.33906311113677295,
+              -0.02440842730433572
+            ],
+            [
+              1.8780252334334202,
+              0.33906311113677295,
+              -0.02440842730433572
+            ],
+            [
+              1.8780252334334202,
+              0.33906311113677295,
+              -0.02440842730433572
+            ],
+            [
+              1.8780252334334202,
+              0.33906311113677295,
+              -0.02440842730433572
+            ],
+            [
+              1.8780252334334202,
+              0.33906311113677295,
+              -0.02440842730433572
+            ],
+            [
+              1.8780252334334202,
+              0.33906311113677295,
+              -0.02440842730433572
+            ],
+            [
+              1.8780252334334202,
+              0.33906311113677295,
+              -0.02440842730433572
+            ],
+            [
+              1.8780252334334202,
+              0.33906311113677295,
+              -0.02440842730433572
+            ],
+            [
+              1.8780252334334202,
+              0.33906311113677295,
+              -0.02440842730433572
+            ],
+            [
+              1.8780252334334202,
+              0.33906311113677295,
+              -0.02440842730433572
+            ],
+            [
+              1.8780252334334202,
+              0.33906311113677295,
+              -0.02440842730433572
+            ],
+            [
+              1.8780252334334202,
+              0.33906311113677295,
+              -0.02440842730433572
+            ],
+            [
+              1.8780252334334202,
+              0.33906311113677295,
+              -0.02440842730433572
+            ],
+            [
+              1.8780252334334202,
+              0.33906311113677295,
+              -0.02440842730433572
+            ],
+            [
+              1.8780252334334202,
+              0.33906311113677295,
+              -0.02440842730433572
+            ],
+            [
+              1.8780252334334202,
+              0.33906311113677295,
+              -0.02440842730433572
+            ],
+            [
+              1.8780252334334202,
+              0.33906311113677295,
+              -0.02440842730433572
+            ],
+            [
+              1.8780252334334202,
+              0.33906311113677295,
+              -0.02440842730433572
+            ],
+            [
+              1.8780252334334202,
+              0.33906311113677295,
+              -0.02440842730433572
+            ],
+            [
+              1.8780252334334202,
+              0.33906311113677295,
+              -0.02440842730433572
+            ],
+            [
+              1.8780252334334202,
+              0.33906311113677295,
+              -0.02440842730433572
+            ],
+            [
+              1.8780252334334202,
+              0.33906311113677295,
+              -0.02440842730433572
+            ],
+            [
+              1.8780252334334202,
+              0.33906311113677295,
+              -0.02440842730433572
+            ],
+            [
+              1.8780252334334202,
+              0.33906311113677295,
+              -0.02440842730433572
+            ],
+            [
+              1.8780252334334202,
+              0.33906311113677295,
+              -0.02440842730433572
+            ],
+            [
+              1.8780252334334202,
+              0.33906311113677295,
+              -0.02440842730433572
+            ],
+            [
+              1.8780252334334202,
+              0.33906311113677295,
+              -0.02440842730433572
+            ],
+            [
+              1.8780252334334202,
+              0.33906311113677295,
+              -0.02440842730433572
+            ],
+            [
+              1.8780252334334202,
+              0.33906311113677295,
+              -0.02440842730433572
+            ],
+            [
+              1.8780252334334202,
+              0.33906311113677295,
+              -0.02440842730433572
+            ],
+            [
+              1.8780252334334202,
+              0.33906311113677295,
+              -0.02440842730433572
+            ],
+            [
+              1.8780252334334202,
+              0.33906311113677295,
+              -0.02440842730433572
+            ],
+            [
+              1.8780252334334202,
+              0.33906311113677295,
+              -0.02440842730433572
+            ],
+            [
+              1.8780252334334202,
+              0.33906311113677295,
+              -0.02440842730433572
+            ],
+            [
+              1.8780252334334202,
+              0.33906311113677295,
+              -0.02440842730433572
+            ],
+            [
+              1.8780252334334202,
+              0.33906311113677295,
+              -0.02440842730433572
+            ],
+            [
+              1.3859801677760337,
+              0.25022813287810314,
+              -0.02440842730433572
+            ],
+            [
+              0.49204506565738637,
+              0.08883497825866979,
+              -0.02440842730433572
+            ],
+            [
+              -0.0,
+              -0.0,
+              -0.02440842730433572
+            ],
+            [
+              -0.0,
+              -0.0,
+              -0.02440842730433572
+            ]
+          ],
+          "velocities": [
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              -3.936360525259091,
+              -0.7106798260693583,
+              0.0
+            ],
+            [
+              -3.936360525259091,
+              -0.7106798260693583,
+              0.0
+            ],
+            [
+              -0.0,
+              -0.0,
+              0.0
+            ],
+            [
+              -0.0,
+              -0.0,
+              0.0
+            ]
+          ],
+          "accelerations": [
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              -15.745442101036364,
+              -2.8427193042774332,
+              0.0
+            ],
+            [
+              -0.0,
+              -0.0,
+              0.0
+            ],
+            [
+              15.745442101036364,
+              2.8427193042774332,
+              0.0
+            ],
+            [
+              -0.0,
+              -0.0,
+              0.0
+            ]
+          ]
+        },
+        "task_path": {
+          "knots": [
+            0.0,
+            0.09390024765402465,
+            0.16890024765402464,
+            0.7105669143206914,
+            0.7855669143206914,
+            0.8139002476540247,
+            1.0139002476540246,
+            1.1451502476540245,
+            1.3451502476540245,
+            1.683455070651585,
+            1.883455070651585,
+            2.245955070651585,
+            2.445955070651585,
+            5.0
+          ],
+          "positions": [
+            [
+              0.0,
+              0.0,
+              0.9
+            ],
+            [
+              0.0,
+              0.0,
+              0.9
+            ],
+            [
+              0.0,
+              0.0,
+              0.8775000000000001
+            ],
+            [
+              0.0,
+              0.0,
+              0.5525
+            ],
+            [
+              0.0,
+              0.0,
+              0.5299999999999999
+            ],
+            [
+              0.0,
+              0.0,
+              0.5299999999999999
+            ],
+            [
+              0.0,
+              0.0,
+              0.3699999999999999
+            ],
+            [
+              0.0,
+              0.0,
+              0.16000000000000003
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.16000000000000003
+            ],
+            [
+              0.0,
+              0.0,
+              0.74
+            ],
+            [
+              0.0,
+              0.0,
+              0.9
+            ],
+            [
+              0.0,
+              0.0,
+              0.9
+            ]
+          ],
+          "velocities": [
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              -0.6
+            ],
+            [
+              0.0,
+              0.0,
+              -0.6
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              -1.6
+            ],
+            [
+              0.0,
+              0.0,
+              -1.6
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.6
+            ],
+            [
+              0.0,
+              0.0,
+              1.6
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "accelerations": [
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              -8.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              8.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              -8.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              8.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              8.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              -8.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ]
+          ]
+        },
+        "observed_packets": 18,
+        "sensor_support_misses": 0,
+        "witness_proof": {
+          "prefix_position_error": 0.0,
+          "prefix_velocity_error": 0.0,
+          "maximum_speed": 4.0,
+          "maximum_acceleration": 16.0,
+          "maximum_absolute_z": 0.02440842730433572,
+          "origin_rest_at": 1.5209971043525885
+        },
+        "models": [
+          {
+            "delay": 0.04,
+            "amax": 8.0,
+            "minimum_margin": 0.1814560631033455,
+            "failed": false,
+            "first_violation": null
+          },
+          {
+            "delay": 0.1,
+            "amax": 8.0,
+            "minimum_margin": -0.0712569559528155,
+            "failed": true,
+            "first_violation": 1.3190483443136
+          },
+          {
+            "delay": 0.04,
+            "amax": 4.0,
+            "minimum_margin": -0.10932607427823293,
+            "failed": true,
+            "first_violation": 1.3231616843264
+          },
+          {
+            "delay": 0.1,
+            "amax": 4.0,
+            "minimum_margin": -0.3514429482570124,
+            "failed": true,
+            "first_violation": 1.2995748418546655
+          }
+        ],
+        "unsafe_for_some_catalog_model": true
+      },
+      "drawing_limit": "Adversarial admissible continuation, not the originally realized future."
+    }
+  ]
+}

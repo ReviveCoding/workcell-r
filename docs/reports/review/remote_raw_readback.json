@@ -1,0 +1,395 @@
+{
+  "continuation": {
+    "known_parents": 16,
+    "known_brake_holds": 241,
+    "max_abs_hold_release_vz": 0,
+    "hold_release_z_range": [
+      0.5299999999999999,
+      0.5299999999999999
+    ],
+    "examples": [
+      {
+        "parent": "10831468134267967551",
+        "domain": "nominal",
+        "arm": "brake_resume",
+        "outcome": "safe_abort",
+        "committed": true,
+        "dwell": 0.3383048229975606,
+        "full_dwell": 0.3383048229975607,
+        "task_finished_at": null,
+        "fallback_command": 3.213900247654025,
+        "brake_hold_permissions": 19,
+        "task_replans": 0,
+        "minimum_clearance_margin": 1.5872874163070794,
+        "raw_file": "E:\\Project11\\Workcell_R\\worktrees\\continuation-control\\experiment_runs\\continuation-control-1841-v1\\pilot\\10831468134267967551.json.gz",
+        "raw_sha256": "e9dbccb070c4a1678d723a9efc55a8813c081975ef62ec3b84342ab5b3254d47",
+        "all_actual_models": [
+          {
+            "delay": 0.04,
+            "amax": 8,
+            "outcome": "safe_abort",
+            "minimum_clearance_margin": 1.5872874163070794
+          },
+          {
+            "delay": 0.1,
+            "amax": 8,
+            "outcome": "safe_abort",
+            "minimum_clearance_margin": 1.5872874163070794
+          },
+          {
+            "delay": 0.04,
+            "amax": 4,
+            "outcome": "safe_abort",
+            "minimum_clearance_margin": 1.5872874163070794
+          },
+          {
+            "delay": 0.1,
+            "amax": 4,
+            "outcome": "safe_abort",
+            "minimum_clearance_margin": 1.5872874163070794
+          }
+        ],
+        "terminal_home": [
+          0,
+          0,
+          0.9
+        ],
+        "realized_backup_minimum_knot_z": 0.5299999999999999
+      },
+      {
+        "parent": "7112528103557005780",
+        "domain": "out_of_bounds",
+        "arm": "brake_resume",
+        "outcome": "completed",
+        "committed": true,
+        "dwell": 0.5086811169894714,
+        "full_dwell": 0.5086811169894712,
+        "task_finished_at": 4.244005791224498,
+        "fallback_command": null,
+        "brake_hold_permissions": 8,
+        "task_replans": 10,
+        "minimum_clearance_margin": 0.5486139029253561,
+        "raw_file": "E:\\Project11\\Workcell_R\\worktrees\\continuation-control\\experiment_runs\\continuation-control-1841-v1\\pilot\\7112528103557005780.json.gz",
+        "raw_sha256": "11e0c525c8c5fc6e7ff2b2e5fadc5b7476aee5192ed6d43943457ff4ce298020",
+        "all_actual_models": [
+          {
+            "delay": 0.04,
+            "amax": 8,
+            "outcome": "completed",
+            "minimum_clearance_margin": 0.5486139029253561
+          },
+          {
+            "delay": 0.1,
+            "amax": 8,
+            "outcome": "completed",
+            "minimum_clearance_margin": 0.5486139029253561
+          },
+          {
+            "delay": 0.04,
+            "amax": 4,
+            "outcome": "completed",
+            "minimum_clearance_margin": 0.5486139029253561
+          },
+          {
+            "delay": 0.1,
+            "amax": 4,
+            "outcome": "completed",
+            "minimum_clearance_margin": 0.5486139029253561
+          }
+        ],
+        "terminal_home": [
+          0,
+          0,
+          0.8999999999999974
+        ]
+      }
+    ]
+  },
+  "actuator": {
+    "path": "E:\\Project11\\Workcell_R\\repo\\experiment_runs\\actuator-full-episode\\study-v2\\development\\rows.csv",
+    "sha256": "53d81be5b47f2bc5ca559eabcd0f8dca7181e7b65a68900e3f57e69df97d959b",
+    "rows": 3600,
+    "parents": 600,
+    "groups": [
+      {
+        "policy": "F0_global_reference",
+        "arm": "FAST_AUTH",
+        "population": "known",
+        "parents": 400,
+        "completed": 0,
+        "failed": 0
+      },
+      {
+        "policy": "F0_global_reference",
+        "arm": "GLOBAL",
+        "population": "known",
+        "parents": 400,
+        "completed": 0,
+        "failed": 0
+      },
+      {
+        "policy": "F0_global_reference",
+        "arm": "PARTIAL_AUTH",
+        "population": "known",
+        "parents": 400,
+        "completed": 0,
+        "failed": 0
+      },
+      {
+        "policy": "FEXP_expanded_library",
+        "arm": "FAST_AUTH",
+        "population": "known",
+        "parents": 400,
+        "completed": 0,
+        "failed": 0
+      },
+      {
+        "policy": "FEXP_expanded_library",
+        "arm": "GLOBAL",
+        "population": "known",
+        "parents": 400,
+        "completed": 0,
+        "failed": 0
+      },
+      {
+        "policy": "FEXP_expanded_library",
+        "arm": "PARTIAL_AUTH",
+        "population": "known",
+        "parents": 400,
+        "completed": 0,
+        "failed": 0
+      },
+      {
+        "policy": "F0_global_reference",
+        "arm": "FAST_AUTH",
+        "population": "out_of_bounds",
+        "parents": 200,
+        "completed": 14,
+        "failed": 0
+      },
+      {
+        "policy": "F0_global_reference",
+        "arm": "GLOBAL",
+        "population": "out_of_bounds",
+        "parents": 200,
+        "completed": 5,
+        "failed": 0
+      },
+      {
+        "policy": "F0_global_reference",
+        "arm": "PARTIAL_AUTH",
+        "population": "out_of_bounds",
+        "parents": 200,
+        "completed": 10,
+        "failed": 0
+      },
+      {
+        "policy": "FEXP_expanded_library",
+        "arm": "FAST_AUTH",
+        "population": "out_of_bounds",
+        "parents": 200,
+        "completed": 19,
+        "failed": 0
+      },
+      {
+        "policy": "FEXP_expanded_library",
+        "arm": "GLOBAL",
+        "population": "out_of_bounds",
+        "parents": 200,
+        "completed": 6,
+        "failed": 0
+      },
+      {
+        "policy": "FEXP_expanded_library",
+        "arm": "PARTIAL_AUTH",
+        "population": "out_of_bounds",
+        "parents": 200,
+        "completed": 14,
+        "failed": 0
+      }
+    ]
+  },
+  "priority_lock": {
+    "path": "E:\\Project11\\Workcell_R\\worktrees\\priority-g2\\experiment_runs\\priority-g2-pinned\\source-lock.json",
+    "sha256": "8ca64f10c4fb2517ed3f54ee980bf72de3bbb51f55566b6d6672f0ad04641be7",
+    "keys": [
+      "experiments/PRIORITY_G2_PROTOCOL.md",
+      "experiments/run_priority_g2.py",
+      "experiments/actuator_study_protocol.py",
+      "src/workcell_r_v08/audit_checks.py",
+      "src/workcell_r_v08/build_report.py",
+      "src/workcell_r_v08/certification.py",
+      "src/workcell_r_v08/environment.py",
+      "src/workcell_r_v08/experiment.py",
+      "src/workcell_r_v08/package_results.py",
+      "src/workcell_r_v08/physics.py",
+      "src/workcell_r_v08/pose_replay.py",
+      "src/workcell_r_v08/risk_policy.py",
+      "src/workcell_r_v08/runtime.py",
+      "src/workcell_r_v08/test_audit_checks.py",
+      "src/workcell_r_v08/test_environment.py",
+      "src/workcell_r_v08/test_pose_replay.py",
+      "src/workcell_r_v08/test_risk_policy.py",
+      "src/workcell_r_v08/test_runtime.py",
+      "src/workcell_r_v08/verify_results.py",
+      "src/workcell_r_v10/__init__.py",
+      "src/workcell_r_v10/analyze.py",
+      "src/workcell_r_v10/certification.py",
+      "src/workcell_r_v10/contracts.py",
+      "src/workcell_r_v10/contracts_demo.py",
+      "src/workcell_r_v10/controller.py",
+      "src/workcell_r_v10/regression_study.py",
+      "src/workcell_r_v10/runtime_study.py",
+      "src/workcell_r_v10/selection.py",
+      "src/workcell_r_v10/state_bounds.py",
+      "src/workcell_r_v10/study.py",
+      "src/workcell_r_v10/verify.py",
+      "src/workcell_r_v12/__init__.py",
+      "src/workcell_r_v12/actuator_episode.py",
+      "src/workcell_r_v12/actuator_qualification.py",
+      "src/workcell_r_v12/analyze.py",
+      "src/workcell_r_v12/candidate_library.py",
+      "src/workcell_r_v12/certification_extension.py",
+      "src/workcell_r_v12/contracts.py",
+      "src/workcell_r_v12/controller.py",
+      "src/workcell_r_v12/diagnose_g2_v12.py",
+      "src/workcell_r_v12/feasibility_quick_v12.py",
+      "src/workcell_r_v12/feasibility_v12.py",
+      "src/workcell_r_v12/g2_backup_capability_sweep.py",
+      "src/workcell_r_v12/g2_box_direct.py",
+      "src/workcell_r_v12/g2_box_guard_diagnostic.py",
+      "src/workcell_r_v12/g2_control_search.py",
+      "src/workcell_r_v12/g2_dual_envelope.py",
+      "src/workcell_r_v12/g2_extended_factorial.py",
+      "src/workcell_r_v12/g2_formal_qualified.py",
+      "src/workcell_r_v12/g2_qualification_factorial.py",
+      "src/workcell_r_v12/g2_sensing_geometry.py",
+      "src/workcell_r_v12/geometry.py",
+      "src/workcell_r_v12/global_viability.py",
+      "src/workcell_r_v12/global_viability_episode.py",
+      "src/workcell_r_v12/hindsight_feasibility_v12.py",
+      "src/workcell_r_v12/margin_attribution.py",
+      "src/workcell_r_v12/planning.py",
+      "src/workcell_r_v12/priority_control.py",
+      "src/workcell_r_v12/query_study.py",
+      "src/workcell_r_v12/querying.py",
+      "src/workcell_r_v12/reproduce.py",
+      "src/workcell_r_v12/run_s01_regression.py",
+      "src/workcell_r_v12/runtime_study.py",
+      "src/workcell_r_v12/selection.py",
+      "src/workcell_r_v12/specialty.py",
+      "src/workcell_r_v12/specialty_bridge.py",
+      "src/workcell_r_v12/state_bounds.py",
+      "src/workcell_r_v12/study.py",
+      "src/workcell_r_v12/supervisor.py",
+      "src/workcell_r_v12/verify.py",
+      "src/workcell_r_v12/verify_g2_extended.py",
+      "src/workcell_r_v12/verify_query.py"
+    ],
+    "scalars": {
+      "experiments/PRIORITY_G2_PROTOCOL.md": "c7a0d2fd9264d154ebfd117830a6354a842a2f715e42fa5924eae6c4645269e2",
+      "experiments/run_priority_g2.py": "4fd670f59bfad4f95731ba4f8b643be502a0ac78d0888a2f77463d0769ca3043",
+      "experiments/actuator_study_protocol.py": "2e790dfe79063e732ae4457c06f848cf5f36e9255f3f6a1c5daebb29ae737d1b",
+      "src/workcell_r_v08/audit_checks.py": "43bf51de39555f7d7075784502dced0e671461d897ba1aab5d9282641c1283bc",
+      "src/workcell_r_v08/build_report.py": "3ff2f385a4d1c78ae3e43697f7b95a0a73a683359542367c5439c79ddb87d056",
+      "src/workcell_r_v08/certification.py": "eef81a97c1d2f397d64e5db34f9b3a8f7554e4fb9755650a98d4b43be301eb9d",
+      "src/workcell_r_v08/environment.py": "651cd8858b97457ecc0656ae14a1123d20075c1e3f075d445790cf77c92d83ee",
+      "src/workcell_r_v08/experiment.py": "0add14458bf818ab0e909f5ffd19ccafabdfd74db6b1756cd9ec36f1081252e1",
+      "src/workcell_r_v08/package_results.py": "49242066fb08bd890cd96f26f59b5fb632000ecad9abc0a1960115e93405e161",
+      "src/workcell_r_v08/physics.py": "14506f85ccbe09ee16b721e901212a469a955627e2fa2a24c718bd006da0dd97",
+      "src/workcell_r_v08/pose_replay.py": "9057fb91d7f34d6cce214ad7d934c11a5697d5fcd6466e7b54a376c2db52de62",
+      "src/workcell_r_v08/risk_policy.py": "d07183c12da6c739be949b6dcdf735bd32bf8d72ac143be8a4288a1ee1836fe2",
+      "src/workcell_r_v08/runtime.py": "9bca11894733456edff45e12e49a4805faa04b6f173c023447d9254ba37245da",
+      "src/workcell_r_v08/test_audit_checks.py": "1649fc5ed53e696f048cc20d9a7fd0f6aa87847127e1401e4531a0aaa6ceebc1",
+      "src/workcell_r_v08/test_environment.py": "09eb8708cf630710e83b373323e7336fe2b0add95d6aff6f753ddabf09232c9e",
+      "src/workcell_r_v08/test_pose_replay.py": "e189280c9c3ecc89552188b4cae6a8cb46df7cabfbdb9afd174e774ec97d3dca",
+      "src/workcell_r_v08/test_risk_policy.py": "e5e260cb3836bdd8991c0ea7e00f963911510d8fbff532d95ac461d0095f3400",
+      "src/workcell_r_v08/test_runtime.py": "c8e426aba17880024b6f03bc21d706409f21d9e8608280c2b78c2c157c2eed3a",
+      "src/workcell_r_v08/verify_results.py": "1ec1e37c94e23769b63bdcac2232f3235979dbb7e89180de9f99441325c197f3",
+      "src/workcell_r_v10/__init__.py": "574f7ec8fdc1a04b94127e3ea7b7a31c12495a3a48a038fc6c63c5d0f52ad340",
+      "src/workcell_r_v10/analyze.py": "50ab8de5056af581cdefe5a09260ef2c7f551d17d451056c30b09e348d8a75e0",
+      "src/workcell_r_v10/certification.py": "e7070de469b9649cc74d9349594fc6ad00cde454af63cb0a988e9f70813aa3a7",
+      "src/workcell_r_v10/contracts.py": "b48b4387c397f9af97ec1c6de446f35eead954e4857414a6f9858433a0fdd17e",
+      "src/workcell_r_v10/contracts_demo.py": "bdcc59d161b408d933f20060ab944a2a38325899ca97be4326bcc4c656eab76f",
+      "src/workcell_r_v10/controller.py": "76a3d2ff4543f4b3fb8e509a61b3fc5234790401fefeeb46c8afdca2fad9c5e9",
+      "src/workcell_r_v10/regression_study.py": "4f6acd60c77a5eb2f2e6f75ce5224320fbe633d329034c692cc3301e98c69657",
+      "src/workcell_r_v10/runtime_study.py": "e2b4983902ef0384cf449939d28c6ecce56fca9f5eded2f4f61ed6112aae9e80",
+      "src/workcell_r_v10/selection.py": "9c7d7465afd2b3d9582639ebb02b687cd8ae08986d70356b093255368a78cc36",
+      "src/workcell_r_v10/state_bounds.py": "55c4185989babd063382a374975a8f6b9b5a56d6ab1a00a17a092918e0f82c34",
+      "src/workcell_r_v10/study.py": "f998ab6223e919865a61834f01f670b36b26f78a4eb03ba69986cc3893f48b1f",
+      "src/workcell_r_v10/verify.py": "f5d05f4ff11c105ac48fe7e292ae5696e580886a7e5cb27aa5fcd2838e3c35be",
+      "src/workcell_r_v12/__init__.py": "3d73be57ad23dbc769b03e66a4355b9f55bb3dbbaed9df59e6242b551ca052dd",
+      "src/workcell_r_v12/actuator_episode.py": "5da54c18fa417d83cfc63e8385decc3ad8dc39c1fc5bfb84898f3545845b2703",
+      "src/workcell_r_v12/actuator_qualification.py": "385fe8ac32103a57bcaf68993f661de38ddc03a9c6523116e192ae8142ba48fe",
+      "src/workcell_r_v12/analyze.py": "591d2e32b94d7acfcf12078b8c673c3c2d3bfba4b4ed214ae3efa2f0200a3fa4",
+      "src/workcell_r_v12/candidate_library.py": "ba88befe44f98a56ef0525d9e29c38604e6c47b6cc472aa232659e8fe8703fc9",
+      "src/workcell_r_v12/certification_extension.py": "d174c2e754d5cfd97a33a6bb3de65919cfd9321393e3bec0d8e15525f035540e",
+      "src/workcell_r_v12/contracts.py": "dba64dfeb0f9c3e6dbcae4c3182f831e881f1b0d086673437b828444bbc0ac72",
+      "src/workcell_r_v12/controller.py": "30fff77fc6fc2e67a6d417f1e84f44f3653efc244d7443ef34ccef38ba19f3d8",
+      "src/workcell_r_v12/diagnose_g2_v12.py": "629a249945dfcabed185ce4f0d530ed543412f558e7c2d3a106cf2fb4b7e94d4",
+      "src/workcell_r_v12/feasibility_quick_v12.py": "659e78ab1940ca547804836f1d1fc925a826e3e2b9de06eebaa12ee391b737c1",
+      "src/workcell_r_v12/feasibility_v12.py": "0b94d58b97b26909baa453e19c6b54a8d7cc5893e1f4bcf7ec73e47d9902b65d",
+      "src/workcell_r_v12/g2_backup_capability_sweep.py": "0e2b19f69e1d9fdde74913b424e107f69f2088de654aed55bff3dd97f3de9d7c",
+      "src/workcell_r_v12/g2_box_direct.py": "b441ceb2559728d388b28424b1d53a7620750b85fc228e75611671433540ebd0",
+      "src/workcell_r_v12/g2_box_guard_diagnostic.py": "4857ce4fba14ee4cdb56f6456c7b47ee573210954d5d9d6ea72a4a073fa951ea",
+      "src/workcell_r_v12/g2_control_search.py": "799796d0a597a0f26c510d3c3d658d4ff3ecf2cb67da582423920fb0f9686b44",
+      "src/workcell_r_v12/g2_dual_envelope.py": "beae6e111ea6b9fe5daf67768be28eedb88a85881263f55e8d29d1c87fdfed4a",
+      "src/workcell_r_v12/g2_extended_factorial.py": "9c02c3df0a7e7b354240488adde5778696ae96040e27c06c8c03b67aade6d26f",
+      "src/workcell_r_v12/g2_formal_qualified.py": "a79a16d01d813ca4ac7ae9030c8f353d06c564db0b23dea685fbbf4ca759f8f8",
+      "src/workcell_r_v12/g2_qualification_factorial.py": "1cdc7051d66e95746bca4c6300944549250e442760c455da3c998fb661ed8922",
+      "src/workcell_r_v12/g2_sensing_geometry.py": "bc4b60a120f5e7a0a0fb2d8a78e48efd43129a7cc2718636e00bc2393ab5985f",
+      "src/workcell_r_v12/geometry.py": "c1b0a64d0ce7e6841477706af6e7d37d76ffe33c989dd6da62eb112ab495a383",
+      "src/workcell_r_v12/global_viability.py": "e945657857344aa69828719bbfac359638bdc04c297903237ca2a733f7423fbd",
+      "src/workcell_r_v12/global_viability_episode.py": "697f9184c7e18bd1feb44cd8b73109211358a4281c030a542fbae82a0c1a1700",
+      "src/workcell_r_v12/hindsight_feasibility_v12.py": "044afcdb61ffe9f99a65295ab43321724ccc43f1ea6da7da235b9174297fbb31",
+      "src/workcell_r_v12/margin_attribution.py": "218edc9af4b52391b9878c81dfd6e160f34198653e706c1d96d901eb6972cbeb",
+      "src/workcell_r_v12/planning.py": "d8cb02a5ed32d427b5314252cebc13e4d9a44a78c766bc74247edefae07aed8c",
+      "src/workcell_r_v12/priority_control.py": "e5646f2696499d6d5d248f8c244c6c335aec35619097ade17a435b0d9e11c555",
+      "src/workcell_r_v12/query_study.py": "932f5250916b2a99673f9e1d9e28e3e981169e357653159e9d129c1f1dfa8a53",
+      "src/workcell_r_v12/querying.py": "f161e54ffbe1196a5b107da168bfe5d79cd3bef6250a83a4252aa5af03f8fad8",
+      "src/workcell_r_v12/reproduce.py": "31f32d788c689a6e194a40161607a7bd2fe9583e1d2bd0d5ca1fc035131b841f",
+      "src/workcell_r_v12/run_s01_regression.py": "e1fa4baeb8448c3788c2d52a494946f8fa5d83cb582f5b7bc56ad352bb05aa5a",
+      "src/workcell_r_v12/runtime_study.py": "28df39558bf331f046531c0c73bc93dc21a20855207e91dcb343b181b28ff961",
+      "src/workcell_r_v12/selection.py": "92e66e557dabb148c318138a57bc3a35a55d87f4395683aaee9617eb72f00a3f",
+      "src/workcell_r_v12/specialty.py": "c79ffc1c0bd81c7fe5d8381a72035781b66ee43ef371d7ba3b4c5cff6b28265d",
+      "src/workcell_r_v12/specialty_bridge.py": "cf805ceae711330afa616c059d66bc095abeaf618b24a9bedf9b79ef194139b0",
+      "src/workcell_r_v12/state_bounds.py": "502f24f917440b818d1d656b9dbfc13fd11023f48fe84ee6fa307877290d0f77",
+      "src/workcell_r_v12/study.py": "0819700116bb1b02ae49dd2710efacd49943f717639045b8100fc04323ea8a71",
+      "src/workcell_r_v12/supervisor.py": "a14d91be6fe68038c415f0f8df912f9a2523a32bf52344ea70cac9424a5afc91",
+      "src/workcell_r_v12/verify.py": "3ea6a5200373c704bb3a7f93c90da4062ab56ff679264e8e2f70ce6b13555de4",
+      "src/workcell_r_v12/verify_g2_extended.py": "7ef4a5badfdeead1920da22efe68ccc3b2177bc538c1761ec101f2609b2382a7",
+      "src/workcell_r_v12/verify_query.py": "3c3bf722197aa87b992ef8c53781c8d43be1fcc38252e4ef9b31ae32bb1411d5"
+    }
+  },
+  "hindsight_example": {
+    "path": "E:\\Project11\\Workcell_R\\worktrees\\priority-g2\\experiment_runs\\priority-hindsight\\witnesses.json",
+    "sha256": "a7c85ae02e8f2ccfe4e2d03b854d231c216d977ca854c9f997bd5a36b988510e",
+    "row": {
+      "parent": "10991682055634806300",
+      "domain": "nominal",
+      "nominal_witness": {
+        "release": 0.8271910448345039,
+        "profile": [
+          1.6,
+          1.6
+        ],
+        "home": 2.5846755587162806,
+        "margin": 1.9277307512491229
+      },
+      "backup_witness": {
+        "release": 0.8271910448345039,
+        "profile": [
+          1.6,
+          1.6
+        ],
+        "home": 2.5846755587162806,
+        "margin": 1.9277307512491229,
+        "checked": 60,
+        "minimum_retreat_margin": 1.9276938538601711
+      },
+      "profiles_scored": 1,
+      "backup_branches_scored": 60,
+      "perfect_sensor_committed": true
+    }
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "source_path": "E:\\Project11\\Workcell_R\\releases\\v0.12.2\\published_release_receipt.json",
+  "access": "read-only remote file read",
+  "note": "Parsed JSON readback. This local serialization is not a byte-for-byte copy of the original file.",
+  "record": {
+    "status": "PASS",
+    "release_id": 463930888,
+    "release_url": "https://github.com/ReviveCoding/workcell-r/releases/tag/v0.12.2",
+    "tag": "v0.12.2",
+    "source_commit": "92991b9f044c79bc12691cf5df63274d834cdb90",
+    "annotated_tag_object": "5a50aee84b246c1b6817407ac0f32b2cd5ba5c19",
+    "published_at": "2026-11-30T20:53:14Z",
+    "prerelease": true,
+    "draft": false,
+    "all_server_asset_digests_match": true,
+    "assets": [
+      {
+        "name": "workcell-r-v0.12.2-source.zip",
+        "bytes": 3232889,
+        "sha256": "29e19e4c034815b015bc421c740d6e1222b5d4580f80e3d741e74c10f9d48c14",
+        "url": "https://github.com/ReviveCoding/workcell-r/releases/download/v0.12.2/workcell-r-v0.12.2-source.zip",
+        "github_digest": "sha256:29e19e4c034815b015bc421c740d6e1222b5d4580f80e3d741e74c10f9d48c14",
+        "asset_id": 814406353
+      },
+      {
+        "name": "workcell-r-v0.12.2-validation.zip",
+        "bytes": 56677,
+        "sha256": "d31bdad3ca0549e1d2f62a46927230c6d9b2579186d36ac822d730aee1d6797d",
+        "url": "https://github.com/ReviveCoding/workcell-r/releases/download/v0.12.2/workcell-r-v0.12.2-validation.zip",
+        "github_digest": "sha256:d31bdad3ca0549e1d2f62a46927230c6d9b2579186d36ac822d730aee1d6797d",
+        "asset_id": 814406347
+      },
+      {
+        "name": "source_manifest.json",
+        "bytes": 97907,
+        "sha256": "94a3a56c41345a979bc463fcfb12b29d665d37f885f79d037bb996429dd6b614",
+        "url": "https://github.com/ReviveCoding/workcell-r/releases/download/v0.12.2/source_manifest.json",
+        "github_digest": "sha256:94a3a56c41345a979bc463fcfb12b29d665d37f885f79d037bb996429dd6b614",
+        "asset_id": 814406351
+      },
+      {
+        "name": "portability_validation.json",
+        "bytes": 22639,
+        "sha256": "3ef83731580d089c57943022190033a53da6434fa78277ad3399dddf4ca2a439",
+        "url": "https://github.com/ReviveCoding/workcell-r/releases/download/v0.12.2/portability_validation.json",
+        "github_digest": "sha256:3ef83731580d089c57943022190033a53da6434fa78277ad3399dddf4ca2a439",
+        "asset_id": 814406346
+      },
+      {
+        "name": "PORTABLE_PACKAGE_SHA256.txt",
+        "bytes": 199,
+        "sha256": "f68a234a0ed4670005ecf2aa8dcbbba5372b8be0e5a5f5cf3d10c44f9722b861",
+        "url": "https://github.com/ReviveCoding/workcell-r/releases/download/v0.12.2/PORTABLE_PACKAGE_SHA256.txt",
+        "github_digest": "sha256:f68a234a0ed4670005ecf2aa8dcbbba5372b8be0e5a5f5cf3d10c44f9722b861",
+        "asset_id": 814406354
+      },
+      {
+        "name": "SHA256SUMS.txt",
+        "bytes": 471,
+        "sha256": "2ec4eb0d0e1efedee3279cea65b856fa42f2e3e8b5045b12380fdab6d0600b53",
+        "url": "https://github.com/ReviveCoding/workcell-r/releases/download/v0.12.2/SHA256SUMS.txt",
+        "github_digest": "sha256:2ec4eb0d0e1efedee3279cea65b856fa42f2e3e8b5045b12380fdab6d0600b53",
+        "asset_id": 814406476
+      }
+    ],
+    "description": "Research software for workcell motion supervision, RGB-D pose freshness, and reproducible evaluation of physical and timing assumptions.",
+    "topics": [
+      "benchmarking",
+      "cpp",
+      "motion-planning",
+      "python",
+      "reproducible-research",
+      "rgb-d",
+      "robotics",
+      "runtime-assurance",
+      "uncertainty-quantification",
+      "visual-slam"
+    ],
+    "private": true,
+    "portable_archive_sha256": "c40d1e95e7e39d51bd8610a64bc5a96fd27d060dbfffe555b6f3fc5165a76072",
+    "final_publication_readback_utc": "2026-11-30T20:55:07Z",
+    "published_asset_urls_verified": true
+  }
+}

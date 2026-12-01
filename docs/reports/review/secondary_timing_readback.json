@@ -1,0 +1,1354 @@
+{
+  "schema": "workcell-r-secondary-timing-readback-v1",
+  "readback_date_utc": "2026-11-30",
+  "scope": "보존된 원본 JSON 읽기, SHA-256 계산, 저장된 관측치 산술 재계산. 새 벤치마크, 테스트, 제어 실행 없음.",
+  "source_mutated": false,
+  "hash_semantics": {
+    "file_sha256": "원본 파일 바이트 전체의 SHA-256.",
+    "b2_receipt_replay_sha256": "timing-qualification-v1.json의 phases.<phase>.replay_batches.<variant>.sha256은 파싱된 JSON을 sort_keys=True, separators=(',', ':')로 직렬화한 UTF-8 바이트의 SHA-256. 원본 파일 바이트 hash와 별도로 검증했다."
+  },
+  "requested_claims": [
+    {
+      "id": "priority_prepared_pinned",
+      "status": "verified_from_summary_and_raw_rows",
+      "summary_index": 1,
+      "metric": "각 decision wall time의 pooled p95",
+      "independent_parents": 12,
+      "decisions_per_arm": 309,
+      "domains": [
+        "nominal",
+        "joint_shift"
+      ],
+      "seed_namespace": 1610,
+      "method": "parent별 packet/prepared 순서 교대; 각각 309개 저장된 execution.wall에서 선형 보간 p95 재계산.",
+      "comparison": {
+        "baseline": 878.1904200324786,
+        "optimized": 455.88845999445755,
+        "unit": "ms",
+        "absolute_reduction": 422.3019600380211,
+        "relative_reduction_percent": 48.087743888438546,
+        "baseline_over_optimized": 1.9263273741194398
+      },
+      "source_fields": [
+        "/decisions/packet/p95",
+        "/decisions/prepared/p95",
+        "/parents",
+        "/release_and_path_mismatches",
+        "/rank_mismatches"
+      ],
+      "bounded_claim": "12개 synthetic parent의 309개 decision에서 prepared 평가의 p95 wall time이 48.09% 감소했고 저장된 release/path 및 ranking mismatch는 0이다.",
+      "limitations": [
+        "309개 decision은 309개 독립 parent가 아니다.",
+        "비교 지표는 parent별 p95의 평균이 아니라 decision을 모은 p95다.",
+        "20 ms 초과 decision은 packet 286/309, prepared 276/309로 남았다.",
+        "로봇 dispatch 또는 hard real-time qualification 근거가 아니다.",
+        "priority-timing 폴더의 Python 3.11.9 이전 실행은 다른 수치이므로 pinned 결과와 섞지 않는다."
+      ]
+    },
+    {
+      "id": "priority_prefix",
+      "status": "verified_from_summary_and_raw_rows",
+      "summary_index": 2,
+      "metric": "각 decision wall time의 pooled p95",
+      "independent_parents": 12,
+      "decisions_per_arm": 307,
+      "domains": [
+        "nominal",
+        "joint_shift"
+      ],
+      "seed_namespace": 1613,
+      "method": "baseline/prepared/prefix의 실행 순서를 parent별 순환; 저장된 records.wall_ms를 arm별로 모아 선형 보간 p95 재계산.",
+      "comparisons": {
+        "baseline_to_prepared": {
+          "baseline": 1054.0042500244454,
+          "optimized": 540.6464999658056,
+          "unit": "ms",
+          "absolute_reduction": 513.3577500586398,
+          "relative_reduction_percent": 48.70547249185509,
+          "baseline_over_optimized": 1.9495257068918568
+        },
+        "prepared_to_prefix": {
+          "baseline": 540.6464999658056,
+          "optimized": 445.6725100055337,
+          "unit": "ms",
+          "absolute_reduction": 94.97398996027187,
+          "relative_reduction_percent": 17.566744622646908,
+          "baseline_over_optimized": 1.2131026433716825
+        },
+        "baseline_to_prefix": {
+          "baseline": 1054.0042500244454,
+          "optimized": 445.6725100055337,
+          "unit": "ms",
+          "absolute_reduction": 608.3317400189117,
+          "relative_reduction_percent": 57.71625114460428,
+          "baseline_over_optimized": 2.3649747883515597
+        }
+      },
+      "source_fields": [
+        "/timing/baseline/p95",
+        "/timing/prepared/p95",
+        "/timing/prefix/p95",
+        "/trace_or_path_mismatch",
+        "/counts"
+      ],
+      "bounded_claim": "12개 synthetic parent의 307개 decision에서 prefix denial 재사용까지 적용한 p95는 baseline 대비 57.72%, prepared 대비 17.57% 감소했다. trace/path mismatch 0, margin 허용오차 1e-10, geometry denial 재사용 1,578회를 기록했다.",
+      "limitations": [
+        "새로운 안전성 보장 또는 실물 처리량 성과가 아니다.",
+        "세 arm 모두 294/307 decision이 20 ms를 초과했다.",
+        "prepared pinned 실험과 seed namespace 및 decision 수가 다르므로 두 실험의 개선률을 이어 곱하지 않는다.",
+        "원본 summary에 host/Python 식별자가 없어 그 환경을 별도 pinned summary 값으로 대체하지 않았다."
+      ]
+    },
+    {
+      "id": "independent_software_watchdog",
+      "status": "verified_from_summary_and_raw_rows",
+      "summary_index": 3,
+      "independent_parents": 12,
+      "domains": [
+        "nominal",
+        "joint_shift"
+      ],
+      "seed_namespace": 1614,
+      "deadline_ms": 20,
+      "metric": "20 ms deadline을 넘은 fallback 통지 시각의 lateness p95",
+      "comparison": {
+        "baseline": 122.259125,
+        "optimized": 14.608505,
+        "unit": "ms",
+        "absolute_reduction": 107.65062,
+        "relative_reduction_percent": 88.05119454273863,
+        "baseline_over_optimized": 8.369037420324668
+      },
+      "source_fields": [
+        "/synchronous_lateness_ms/p95",
+        "/software_dispatch_lateness_ms/p95",
+        "/fired",
+        "/missed",
+        "/timely_permits"
+      ],
+      "bounded_claim": "12개 planning job에서 동기 완료 대기의 deadline 초과 p95 122.259125 ms와 비교하여 독립 software observer의 fallback 통지 lateness p95는 14.608505 ms였다. 12/12 fired, 0 missed.",
+      "limitations": [
+        "14.608505 ms는 전체 응답시간이 아니라 20 ms 기한 이후의 지연이다. 동일 표본 p95 통지시각은 시작 후 34.608505 ms다.",
+        "physical actuator dispatch나 외부 acknowledgment는 측정하지 않았다.",
+        "12/12 planner가 기한을 넘었고 timely_permits=0이다.",
+        "동기 lateness는 같은 job의 planner 완료시각으로 산출한 비교값이다. 실제 로봇을 두 방식으로 별도 구동한 실험이 아니다."
+      ]
+    },
+    {
+      "id": "b2_confirmation_batch_and_equivalence",
+      "status": "verified_from_receipt_and_16_saved_batch_jsons",
+      "receipt_path": "E:\\Project11\\Workcell_R\\worktrees\\timing\\experiments\\receipts\\timing-qualification-v1.json",
+      "metric": "2-worker 전체 replay batch wall seconds",
+      "independent_confirmation_parents": 24,
+      "total_unique_parents_across_phases": 66,
+      "comparison": {
+        "baseline": 19.20120089990087,
+        "optimized": 18.065442000050098,
+        "unit": "s",
+        "absolute_reduction": 1.1357588998507708,
+        "relative_reduction_percent": 5.91504096942517,
+        "baseline_over_optimized": 1.0628691454019017
+      },
+      "source_fields": [
+        "/phases/confirmation/replay_batches/reference/seconds",
+        "/phases/confirmation/replay_batches/optimized/seconds",
+        "/seeds/unique",
+        "/decision/status"
+      ],
+      "bounded_claim": "고정 Windows host의 held-out confirmation 24-parent replay batch에서 2-worker wall time이 19.201201 s에서 18.065442 s로 5.915% 감소했다. smoke/pilot/development/confirmation 총 66개 parent의 네 변형 정규화 behavior digest는 저장된 JSON에서 모두 일치했다.",
+      "timed_scope": "Git archive와 source 임시 추출 이후부터 2개 subprocess 생성, module import, episode 생성/실행, JSON 결과 수집 완료까지.",
+      "equivalence_scope": "실행시간 관련 WALL_RESULT 및 WALL_TRACE 필드를 제외하고 fixture session UUID를 seed로 고정한 behavior payload. 결과·trace·guard verdict 등 동작 필드를 비교하며 wall timing 동등성을 뜻하지 않는다.",
+      "limitations": [
+        "각 phase/variant의 저장된 batch 시간 1개씩인 개발 보조 비교이며 반복 측정 신뢰구간은 없다.",
+        "확인 단계에서 guard 단독 17.044556599925272 s 및 planning 단독 17.34415449993685 s가 combined optimized 18.065442000050098 s보다 빨랐다. combined가 모든 조건에서 최선이라는 주장 불가.",
+        "TIMING_QUALIFICATION_FAILED이고 qualified_ms=null이다. T20/T10/T5 실물 timing 자격을 주장할 수 없다.",
+        "66은 네 단계 합집합의 독립 seed 수다. 네 변형을 실행했다고 264개 독립 parent로 늘리지 않는다.",
+        "보존된 behavior digest의 일치와 canonical batch hash를 다시 대조했다. 압축 audit body의 전면 재검증이나 원 verifier 재실행은 수행하지 않았다."
+      ]
+    }
+  ],
+  "priority_original_records": [
+    {
+      "path_windows": "E:\\Project11\\Workcell_R\\worktrees\\priority-g2\\experiment_runs\\priority-timing\\summary.json",
+      "sha256": "fc1b5973470009284e93eb943e2c24c544280c86b123b7a4a1d09e5ba7d02f84",
+      "bytes": 2234,
+      "parsed": {
+        "physical_dispatch_measured": false,
+        "host": "Windows-10-10.0.26300-SP0",
+        "python": "3.11.9",
+        "parents": 12,
+        "release_and_path_mismatches": 0,
+        "rank_mismatches": 0,
+        "max_allowed_margin_error": 1e-10,
+        "decisions": {
+          "prepared": {
+            "n": 309,
+            "p50": 297.5501000182703,
+            "p95": 437.3728199861944,
+            "p99": 492.85462809260946,
+            "maximum": 509.0701000299305,
+            "over20": 272
+          },
+          "packet": {
+            "n": 309,
+            "p50": 511.6274000611156,
+            "p95": 908.7789000011979,
+            "p99": 1006.9651599973446,
+            "maximum": 1107.4808000121266,
+            "over20": 283
+          }
+        },
+        "ranking": {
+          "prepared": {
+            "n": 24,
+            "p50": 113.7618,
+            "p95": 165.63201499999994,
+            "p99": 172.131177,
+            "maximum": 172.5475,
+            "over20": 24
+          },
+          "packet": {
+            "n": 24,
+            "p50": 114.0055,
+            "p95": 159.99851999999993,
+            "p99": 165.278706,
+            "maximum": 165.7428,
+            "over20": 24
+          }
+        },
+        "watchdog": {
+          "forced_45ms": {
+            "n": 12,
+            "fired": 12,
+            "missed": 0,
+            "early_or_dispatch_race": 0,
+            "async_late": {
+              "n": 12,
+              "p50": 7.38375,
+              "p95": 14.486599999999997,
+              "p99": 15.459880000000002,
+              "maximum": 15.7032,
+              "over20": 0
+            },
+            "synchronous_late": {
+              "n": 12,
+              "p50": 25.6027,
+              "p95": 25.839775,
+              "p99": 25.856275,
+              "maximum": 25.8604,
+              "over20": 12
+            }
+          },
+          "fresh_ranking": {
+            "n": 12,
+            "fired": 12,
+            "missed": 0,
+            "early_or_dispatch_race": 0,
+            "async_late": {
+              "n": 12,
+              "p50": 9.3144,
+              "p95": 14.039344999999999,
+              "p99": 14.397549,
+              "maximum": 14.4871,
+              "over20": 0
+            },
+            "synchronous_late": {
+              "n": 12,
+              "p50": 72.41739999999999,
+              "p95": 83.580895,
+              "p99": 85.831539,
+              "maximum": 86.3942,
+              "over20": 12
+            }
+          },
+          "timely_3ms": {
+            "n": 12,
+            "fired": 0,
+            "missed": 0,
+            "early_or_dispatch_race": 0,
+            "async_late": null,
+            "synchronous_late": null
+          }
+        }
+      },
+      "raw_record": {
+        "path_windows": "E:\\Project11\\Workcell_R\\worktrees\\priority-g2\\experiment_runs\\priority-timing\\timing-rows.json",
+        "sha256": "c49d9b77ccaec67ee7b90446a450afcae5213f742aec4f46dd79d70d14e150a6",
+        "bytes": 70578
+      }
+    },
+    {
+      "path_windows": "E:\\Project11\\Workcell_R\\worktrees\\priority-g2\\experiment_runs\\priority-timing-pinned\\summary.json",
+      "sha256": "637237170a9a799a1c807e694fa5527ea3abf1167745285c634be6bc6e32df56",
+      "bytes": 2230,
+      "parsed": {
+        "physical_dispatch_measured": false,
+        "host": "Windows-11-10.0.26300-SP0",
+        "python": "3.13.14",
+        "parents": 12,
+        "release_and_path_mismatches": 0,
+        "rank_mismatches": 0,
+        "max_allowed_margin_error": 1e-10,
+        "decisions": {
+          "prepared": {
+            "n": 309,
+            "p50": 301.76669999491423,
+            "p95": 455.88845999445755,
+            "p99": 496.4864960219712,
+            "maximum": 563.1279000081122,
+            "over20": 276
+          },
+          "packet": {
+            "n": 309,
+            "p50": 506.9423000095412,
+            "p95": 878.1904200324786,
+            "p99": 964.0389559743927,
+            "maximum": 1082.3381999507546,
+            "over20": 286
+          }
+        },
+        "ranking": {
+          "prepared": {
+            "n": 24,
+            "p50": 103.7059,
+            "p95": 136.15589,
+            "p99": 160.139391,
+            "maximum": 167.269,
+            "over20": 24
+          },
+          "packet": {
+            "n": 24,
+            "p50": 105.1559,
+            "p95": 153.990475,
+            "p99": 172.02010199999998,
+            "maximum": 177.3176,
+            "over20": 24
+          }
+        },
+        "watchdog": {
+          "forced_45ms": {
+            "n": 12,
+            "fired": 12,
+            "missed": 0,
+            "early_or_dispatch_race": 0,
+            "async_late": {
+              "n": 12,
+              "p50": 8.97565,
+              "p95": 14.540225,
+              "p99": 15.023565,
+              "maximum": 15.1444,
+              "over20": 0
+            },
+            "synchronous_late": {
+              "n": 12,
+              "p50": 25.7136,
+              "p95": 25.94267,
+              "p99": 25.947333999999998,
+              "maximum": 25.9485,
+              "over20": 12
+            }
+          },
+          "fresh_ranking": {
+            "n": 12,
+            "fired": 12,
+            "missed": 0,
+            "early_or_dispatch_race": 0,
+            "async_late": {
+              "n": 12,
+              "p50": 7.1949000000000005,
+              "p95": 12.787015,
+              "p99": 12.970363,
+              "maximum": 13.0162,
+              "over20": 0
+            },
+            "synchronous_late": {
+              "n": 12,
+              "p50": 101.23679999999999,
+              "p95": 125.37921999999999,
+              "p99": 127.801684,
+              "maximum": 128.4073,
+              "over20": 12
+            }
+          },
+          "timely_3ms": {
+            "n": 12,
+            "fired": 0,
+            "missed": 0,
+            "early_or_dispatch_race": 0,
+            "async_late": null,
+            "synchronous_late": null
+          }
+        }
+      },
+      "raw_record": {
+        "path_windows": "E:\\Project11\\Workcell_R\\worktrees\\priority-g2\\experiment_runs\\priority-timing-pinned\\timing-rows.json",
+        "sha256": "93f9f6fb5fe0cb7688dff6061c0a29633ebcf80124c16e15716bc24107f2b816",
+        "bytes": 70625
+      }
+    },
+    {
+      "path_windows": "E:\\Project11\\Workcell_R\\worktrees\\priority-g2\\experiment_runs\\priority-prefix\\summary.json",
+      "sha256": "5506893f4e6c2897da5cdaec1823295e1ca22f4fec80c79c0c2b32faaede36c6",
+      "bytes": 798,
+      "parsed": {
+        "parents": 12,
+        "trace_or_path_mismatch": 0,
+        "max_margin_tolerance": 1e-10,
+        "counts": {
+          "guard_calls": 1241,
+          "geometry_denials_reused": 1578
+        },
+        "timing": {
+          "baseline": {
+            "n": 307,
+            "p50": 663.3289000019431,
+            "p95": 1054.0042500244454,
+            "p99": 1203.3598839771003,
+            "maximum": 1391.8238999322057,
+            "over20": 294
+          },
+          "prepared": {
+            "n": 307,
+            "p50": 361.1797000048682,
+            "p95": 540.6464999658056,
+            "p99": 594.3521160259843,
+            "maximum": 668.5768999159336,
+            "over20": 294
+          },
+          "prefix": {
+            "n": 307,
+            "p50": 323.51889996789396,
+            "p95": 445.6725100055337,
+            "p99": 484.34189203893766,
+            "maximum": 511.51219999883324,
+            "over20": 294
+          }
+        }
+      },
+      "raw_record": {
+        "path_windows": "E:\\Project11\\Workcell_R\\worktrees\\priority-g2\\experiment_runs\\priority-prefix\\records.json",
+        "sha256": "3d7a8b98d8d625c5e96748ea23796af842f56dfeedf2c5d8f242fd05810135c9",
+        "bytes": 58764
+      }
+    },
+    {
+      "path_windows": "E:\\Project11\\Workcell_R\\worktrees\\priority-g2\\experiment_runs\\priority-deadline\\summary.json",
+      "sha256": "460951306294ded974e01d111fcd8b5b04b09b13a7133050fb6f99adc96de1e4",
+      "bytes": 664,
+      "parsed": {
+        "software_only": true,
+        "parents": 12,
+        "fired": 12,
+        "late_planner": 12,
+        "missed": 0,
+        "modeled_permits": 12,
+        "timely_permits": 0,
+        "planner_ms": {
+          "n": 12,
+          "p50": 131.31725,
+          "p95": 142.25912499999998,
+          "p99": 147.58158500000002,
+          "maximum": 148.9122,
+          "over20": 12
+        },
+        "software_dispatch_lateness_ms": {
+          "n": 12,
+          "p50": 7.38355,
+          "p95": 14.608505,
+          "p99": 14.857941,
+          "maximum": 14.9203,
+          "over20": 0
+        },
+        "synchronous_lateness_ms": {
+          "n": 12,
+          "p50": 111.31725,
+          "p95": 122.259125,
+          "p99": 127.58158500000002,
+          "maximum": 128.9122,
+          "over20": 12
+        }
+      },
+      "raw_record": {
+        "path_windows": "E:\\Project11\\Workcell_R\\worktrees\\priority-g2\\experiment_runs\\priority-deadline\\records.json",
+        "sha256": "0ba46d4e4c7bd4b3064ec9e1877a356d2bf24c97f27d24e167166d1f1a4e3865",
+        "bytes": 3428
+      }
+    }
+  ],
+  "priority_raw_p95_recomputation": [
+    {
+      "directory": "priority-timing-pinned",
+      "metric": "p95 linear interpolation, ms",
+      "groups": {
+        "packet": {
+          "rows": 309,
+          "unique_parents": 12,
+          "p95_recomputed": 878.1904200324786,
+          "p95_summary": 878.1904200324786
+        },
+        "prepared": {
+          "rows": 309,
+          "unique_parents": 12,
+          "p95_recomputed": 455.88845999445755,
+          "p95_summary": 455.88845999445755
+        }
+      }
+    },
+    {
+      "directory": "priority-prefix",
+      "metric": "p95 linear interpolation, ms",
+      "groups": {
+        "baseline": {
+          "rows": 307,
+          "unique_parents": 12,
+          "p95_recomputed": 1054.0042500244454,
+          "p95_summary": 1054.0042500244454
+        },
+        "prepared": {
+          "rows": 307,
+          "unique_parents": 12,
+          "p95_recomputed": 540.6464999658056,
+          "p95_summary": 540.6464999658056
+        },
+        "prefix": {
+          "rows": 307,
+          "unique_parents": 12,
+          "p95_recomputed": 445.6725100055337,
+          "p95_summary": 445.6725100055337
+        }
+      }
+    },
+    {
+      "directory": "priority-deadline",
+      "metric": "p95 linear interpolation, ms",
+      "groups": {
+        "planner_ms": {
+          "rows": 12,
+          "p95_recomputed": 142.25912499999998,
+          "p95_summary": 142.25912499999998
+        },
+        "software_dispatch_lateness_ms": {
+          "rows": 12,
+          "p95_recomputed": 14.608505,
+          "p95_summary": 14.608505
+        },
+        "synchronous_lateness_ms": {
+          "rows": 12,
+          "p95_recomputed": 122.259125,
+          "p95_summary": 122.259125
+        }
+      },
+      "unique_parents": 12,
+      "first_record": {
+        "kind": "sensor_to_dispatch",
+        "planner_ms": 148.9122,
+        "late_planner": true,
+        "action": "fallback",
+        "async_late_ms": 8.3842,
+        "synchronous_late_ms": 128.9122,
+        "parent": 0,
+        "candidates": 12,
+        "guards": 1,
+        "model_permission": true
+      }
+    }
+  ],
+  "b2_receipt_readback": {
+    "receipt_path_windows": "E:\\Project11\\Workcell_R\\worktrees\\timing\\experiments\\receipts\\timing-qualification-v1.json",
+    "receipt_file_sha256": "b8d441a0240f6b564c465291b58b633a695ee8726ae542b0c8d8e8883816d081",
+    "receipt_bytes": 79801,
+    "source_commit": "8c427b4c02a73c54c8888aeb6330b613bb07434e",
+    "environment": {
+      "cpu": "13th Gen Intel(R) Core(TM) i9-13900HX",
+      "os": "Windows-11-10.0.26300-SP0",
+      "python": "3.13.14 (tags/v3.13.14:fd17997, Jun 10 2026, 13:03:48) [MSC v.1944 64 bit (AMD64)]",
+      "affinity_mask": 4,
+      "priority": 32,
+      "workers": 1,
+      "pythonhashseed": 0,
+      "threads": {
+        "OPENBLAS_NUM_THREADS": "1",
+        "OMP_NUM_THREADS": "1",
+        "MKL_NUM_THREADS": "1",
+        "NUMEXPR_NUM_THREADS": "1"
+      }
+    },
+    "seeds": {
+      "unique": 66,
+      "historical": 2989,
+      "overlap": 0,
+      "namespaces": {
+        "smoke": 1430,
+        "pilot": 1431,
+        "development": 1432,
+        "confirmation": 1433
+      }
+    },
+    "evidence_class": "registered synthetic host timing development and held-out confirmation",
+    "decision": {
+      "levels": {
+        "T20": {
+          "status": "TIMING_LEVEL_FAILED",
+          "reasons": [
+            "observed planning reservation exceedance",
+            "monitor scheduling/dispatch support incomplete or deadline missed",
+            "missing or late forced fallback",
+            "no independent watchdog or physical timing attestation"
+          ]
+        },
+        "T10": {
+          "status": "TIMING_LEVEL_FAILED",
+          "reasons": [
+            "observed planning reservation exceedance",
+            "monitor scheduling/dispatch support incomplete or deadline missed",
+            "missing or late forced fallback",
+            "no independent watchdog or physical timing attestation"
+          ]
+        },
+        "T5": {
+          "status": "TIMING_LEVEL_FAILED",
+          "reasons": [
+            "observed planning reservation exceedance",
+            "monitor scheduling/dispatch support incomplete or deadline missed",
+            "missing or late forced fallback",
+            "no independent watchdog or physical timing attestation"
+          ]
+        }
+      },
+      "status": "TIMING_QUALIFICATION_FAILED",
+      "qualified_ms": null,
+      "model_ms": 20
+    },
+    "limitations": [
+      "Synthetic deadline probes preserve the B2 20/100 simulated clock.",
+      "Single pinned Windows host; package imports and episode creation precede the first cold decision.",
+      "No temperature telemetry, external dispatch acknowledgement or independently scheduled watchdog.",
+      "Forced watchdog uses the enforced T20 path without the reserved-time-only B2 adapter.",
+      "Throughput and forced-overrun evidence does not authorize a physical reservation."
+    ],
+    "phases": {
+      "smoke": {
+        "keys": [
+          "analysis",
+          "completed_manifest",
+          "roster_sha256",
+          "replay_batches"
+        ],
+        "fields": {
+          "replay_batches": {
+            "reference": {
+              "workers": 2,
+              "seconds": 7.4146683000726625,
+              "sha256": "2c62f8ddb8cf54a33a1284094b4a5a902a3cad0c21690eb0840a57a9340a4a36"
+            },
+            "planning": {
+              "workers": 2,
+              "seconds": 7.046622500056401,
+              "sha256": "4731d99ba90ceb008f832128c42c2d2cfae6773e0e493065f38e4f5c4ec2dbc0"
+            },
+            "guard": {
+              "workers": 2,
+              "seconds": 7.123431099927984,
+              "sha256": "780205a9797eb7e47ae552bdbe220899b0e6c67c41489484778998e8148823f3"
+            },
+            "optimized": {
+              "workers": 2,
+              "seconds": 6.3654075000667945,
+              "sha256": "f00d97ccfe70ec72f4668bd778c660de5f8d8c364f84c357fc99b3601a9515ca"
+            }
+          }
+        }
+      },
+      "pilot": {
+        "keys": [
+          "analysis",
+          "completed_manifest",
+          "roster_sha256",
+          "replay_batches"
+        ],
+        "fields": {
+          "replay_batches": {
+            "reference": {
+              "workers": 2,
+              "seconds": 10.66929800005164,
+              "sha256": "36ef8e915bcc2d28c65422eabfe03fd365bc5273a632b4a06be975e3f7ce647b"
+            },
+            "planning": {
+              "workers": 2,
+              "seconds": 9.168909200001508,
+              "sha256": "a4faa3a883fdf5dfbfb011caac01c69ebb7ff3c39c5d030378e9fe972cc06468"
+            },
+            "guard": {
+              "workers": 2,
+              "seconds": 8.954436700092629,
+              "sha256": "d9fc40658a0db203d0bd5a3c0d39538b50ea4c0b51611411470aa6d90345564b"
+            },
+            "optimized": {
+              "workers": 2,
+              "seconds": 9.325642899959348,
+              "sha256": "6eb917f3ae99bc8d4d4a5b0c42490420183ac8c932470ff261395035071aabc7"
+            }
+          }
+        }
+      },
+      "development": {
+        "keys": [
+          "analysis",
+          "completed_manifest",
+          "roster_sha256",
+          "replay_batches"
+        ],
+        "fields": {
+          "replay_batches": {
+            "reference": {
+              "workers": 2,
+              "seconds": 23.795639700023457,
+              "sha256": "551a44cb06d94d12980e7d531c51667972c17f59a571547902d4383731e7a786"
+            },
+            "planning": {
+              "workers": 2,
+              "seconds": 20.381936499965377,
+              "sha256": "775176ec5516d7dbdaf7bcaa209670ce2fd88b2ab810975b744806a0e7faeb96"
+            },
+            "guard": {
+              "workers": 2,
+              "seconds": 18.487568899989128,
+              "sha256": "e5d7eadc0222d143e99e7016e6165639f8cefa47b2bd6e2a313ee1c43045b840"
+            },
+            "optimized": {
+              "workers": 2,
+              "seconds": 17.672809400013648,
+              "sha256": "aca56e5270d092d9b09be5e0dc77233a94c226ad1b19ac91154483a0bdc3f3ab"
+            }
+          }
+        }
+      },
+      "confirmation": {
+        "keys": [
+          "analysis",
+          "completed_manifest",
+          "roster_sha256",
+          "replay_batches"
+        ],
+        "fields": {
+          "replay_batches": {
+            "reference": {
+              "workers": 2,
+              "seconds": 19.20120089990087,
+              "sha256": "b422dcaec5045634e05e353f6d99a622ba64d2f3efb670cdab80f2ef6046c543"
+            },
+            "planning": {
+              "workers": 2,
+              "seconds": 17.34415449993685,
+              "sha256": "1d3b581040a8b0d07a40804cea6419336e797d8c69a66ff1f42bf0faa89ea53f"
+            },
+            "guard": {
+              "workers": 2,
+              "seconds": 17.044556599925272,
+              "sha256": "6335ac718b3010843cacff8f372c886db45b26d1e2581a8f121815e23a2f8130"
+            },
+            "optimized": {
+              "workers": 2,
+              "seconds": 18.065442000050098,
+              "sha256": "72852e58ce025899d01de2c51d7905e9127c2a8f2b5380d837c3ed3152460d9e"
+            }
+          }
+        }
+      }
+    },
+    "phase_denominators": {
+      "smoke": {
+        "independent_parents": 6,
+        "completed": 0,
+        "safe_abort": 6,
+        "failed": 0,
+        "load_fraction_range": [
+          0.30651340996168586,
+          0.46307692307692305
+        ],
+        "policies": {
+          "F0": {
+            "parents": 3,
+            "outcomes": {
+              "safe_abort": 3
+            },
+            "started": 3,
+            "observations": 118,
+            "guards": 35
+          },
+          "FEXP": {
+            "parents": 3,
+            "outcomes": {
+              "safe_abort": 3
+            },
+            "started": 3,
+            "observations": 149,
+            "guards": 53
+          }
+        }
+      },
+      "pilot": {
+        "independent_parents": 12,
+        "completed": 2,
+        "safe_abort": 10,
+        "failed": 0,
+        "load_fraction_range": [
+          0.2620560747663552,
+          0.4088431253785585
+        ],
+        "policies": {
+          "F0": {
+            "parents": 6,
+            "outcomes": {
+              "safe_abort": 5,
+              "completed": 1
+            },
+            "started": 6,
+            "observations": 293,
+            "guards": 101
+          },
+          "FEXP": {
+            "parents": 6,
+            "outcomes": {
+              "safe_abort": 5,
+              "completed": 1
+            },
+            "started": 6,
+            "observations": 310,
+            "guards": 110
+          }
+        }
+      },
+      "development": {
+        "independent_parents": 24,
+        "completed": 1,
+        "safe_abort": 23,
+        "failed": 0,
+        "load_fraction_range": [
+          0.21269440941572093,
+          0.5130251114761792
+        ],
+        "policies": {
+          "F0": {
+            "parents": 12,
+            "outcomes": {
+              "safe_abort": 12
+            },
+            "started": 12,
+            "observations": 502,
+            "guards": 168
+          },
+          "FEXP": {
+            "parents": 12,
+            "outcomes": {
+              "safe_abort": 11,
+              "completed": 1
+            },
+            "started": 12,
+            "observations": 597,
+            "guards": 207
+          }
+        }
+      },
+      "confirmation": {
+        "independent_parents": 24,
+        "completed": 0,
+        "safe_abort": 24,
+        "failed": 0,
+        "load_fraction_range": [
+          0.16031969910672306,
+          0.40427509293680297
+        ],
+        "policies": {
+          "F0": {
+            "parents": 12,
+            "outcomes": {
+              "safe_abort": 12
+            },
+            "started": 12,
+            "observations": 473,
+            "guards": 149
+          },
+          "FEXP": {
+            "parents": 12,
+            "outcomes": {
+              "safe_abort": 12
+            },
+            "started": 12,
+            "observations": 536,
+            "guards": 178
+          }
+        }
+      }
+    },
+    "confirmation_raw_records": [
+      {
+        "path_windows": "E:\\Project11\\Workcell_R\\worktrees\\timing\\experiment_runs\\timing-qualification\\v1\\registered-1430\\confirmation\\throughput\\reference.json",
+        "bytes": 2382,
+        "sha256": "58638b67191c178bd1e62a301f6c5cc8ced9e44daf42d17f8da87dd2183ddbd8",
+        "parsed": {
+          "variant": "reference",
+          "workers": 2,
+          "seconds": 19.20120089990087,
+          "digests": {
+            "14860619576055368632": "516c574b0f86eb6703082fbedd6fde3b77334870ae3601069b36ae0ca3949352",
+            "542980187304370350": "306d41b4c11473b61e4abae2dfdcd74f241577fe4ba34ccc0fa594b0b78db80b",
+            "8448706431106210800": "e0900dec97946d04fa04deb4186decdc35c87a72a8ed790f70b51d6a356b13b5",
+            "148130712260132943": "dbe60d833450e0b751f118b76257074985439a1c1cff5df48dde78fa65ed2444",
+            "17187461041631146634": "230a04e30a47110cbf8ef577cc00610d5ab2c10a610383208c377d7dcf755f0e",
+            "12662854680827266922": "9b21d57ee740b3e83bd181e8e9d2eaa16112affe1a13c7bb33d0fc825801ccc8",
+            "17590685042079032847": "c830111cc56d2cd11b0d5ef512957ae745f85dc986d0296389dbbf9b76705b8b",
+            "14270486821637822164": "28ec478469bdac8ad1106c3f539ce97041c371f74b482d36fa537648173602b6",
+            "7508044509726506171": "0d1e7ed95482f1532439719343c5a7d1876b36708ca41a841b03a736bd77dcdd",
+            "8448144158098249128": "62b6fa4592ca6fc7ece71f55ebe3b1c7927d53f3abd7d89987a3bfe3ba25b8a9",
+            "2749642368402950229": "0b04f39ab293520f0b72c5626db3cb8d5227074e09b1da6dc780dfc9e8e3c830",
+            "301266588332194068": "3b1304e2ad972d66642c15d289e02ab63621736bbccdf5253e00983209e20d52",
+            "15337211500522923388": "a4753b7608ad43fd97d231304b11aedd1eeee5f1c66eaa68684cdeb752d02349",
+            "4971523054878235332": "267c8334d387005b0a878099d05f5fb1452372b726ac5468d01534c9a3475604",
+            "2726659372250361491": "934c0b99689f18ffef31f96fa61bfd9815330155a75994d248a3743dfc1cc126",
+            "1976629351955523313": "06a71ee59e5839bd9921be19a2befd585c30e9f9c2abf18af546621d992e01de",
+            "4837544096167106663": "5d609a73880a91d68825099cf31a056929c872b562fe2579fc3053b67621448c",
+            "4451459700489019070": "109a18ddaa837e48085b55119a62a98e15cd8e5ccd96c6a9b5368e7bbc7f6aee",
+            "17986794038005970953": "bf83b028e8a3934730afb3221bde217ac0a1ddb1c8a56a54fd776a5dc468a06d",
+            "11846860609926241289": "4854beb0a2a23b64111ee6407e528cef96a7e6ceba254e066e73b816914bf4a8",
+            "7559119447374519742": "209851c74084368d389bfcf44b57fa4cfe632b5ea35abee356854049c4b8ea81",
+            "9249564674042776778": "914d79dad20447efab2a936a64040145598b72608c7a85f678a8a39c2031087a",
+            "3929256070705625757": "bc9708c2944ea7077520bec3196f3b6a82ddb39b6a6ad7ed812a4d4713d080c6",
+            "16509143362996442099": "9c75a8bab9fa84fb7164770c8d1759447812fcd131d92b9d066b932396ee8d8e"
+          }
+        }
+      },
+      {
+        "path_windows": "E:\\Project11\\Workcell_R\\worktrees\\timing\\experiment_runs\\timing-qualification\\v1\\registered-1430\\confirmation\\throughput\\optimized.json",
+        "bytes": 2383,
+        "sha256": "7eb4820912d6f1dcf93b070c797de8ee3362fe52084a2e64f2dc21b9db722c11",
+        "parsed": {
+          "variant": "optimized",
+          "workers": 2,
+          "seconds": 18.065442000050098,
+          "digests": {
+            "14860619576055368632": "516c574b0f86eb6703082fbedd6fde3b77334870ae3601069b36ae0ca3949352",
+            "542980187304370350": "306d41b4c11473b61e4abae2dfdcd74f241577fe4ba34ccc0fa594b0b78db80b",
+            "8448706431106210800": "e0900dec97946d04fa04deb4186decdc35c87a72a8ed790f70b51d6a356b13b5",
+            "148130712260132943": "dbe60d833450e0b751f118b76257074985439a1c1cff5df48dde78fa65ed2444",
+            "17187461041631146634": "230a04e30a47110cbf8ef577cc00610d5ab2c10a610383208c377d7dcf755f0e",
+            "12662854680827266922": "9b21d57ee740b3e83bd181e8e9d2eaa16112affe1a13c7bb33d0fc825801ccc8",
+            "17590685042079032847": "c830111cc56d2cd11b0d5ef512957ae745f85dc986d0296389dbbf9b76705b8b",
+            "14270486821637822164": "28ec478469bdac8ad1106c3f539ce97041c371f74b482d36fa537648173602b6",
+            "7508044509726506171": "0d1e7ed95482f1532439719343c5a7d1876b36708ca41a841b03a736bd77dcdd",
+            "8448144158098249128": "62b6fa4592ca6fc7ece71f55ebe3b1c7927d53f3abd7d89987a3bfe3ba25b8a9",
+            "2749642368402950229": "0b04f39ab293520f0b72c5626db3cb8d5227074e09b1da6dc780dfc9e8e3c830",
+            "301266588332194068": "3b1304e2ad972d66642c15d289e02ab63621736bbccdf5253e00983209e20d52",
+            "15337211500522923388": "a4753b7608ad43fd97d231304b11aedd1eeee5f1c66eaa68684cdeb752d02349",
+            "4971523054878235332": "267c8334d387005b0a878099d05f5fb1452372b726ac5468d01534c9a3475604",
+            "2726659372250361491": "934c0b99689f18ffef31f96fa61bfd9815330155a75994d248a3743dfc1cc126",
+            "1976629351955523313": "06a71ee59e5839bd9921be19a2befd585c30e9f9c2abf18af546621d992e01de",
+            "4837544096167106663": "5d609a73880a91d68825099cf31a056929c872b562fe2579fc3053b67621448c",
+            "4451459700489019070": "109a18ddaa837e48085b55119a62a98e15cd8e5ccd96c6a9b5368e7bbc7f6aee",
+            "17986794038005970953": "bf83b028e8a3934730afb3221bde217ac0a1ddb1c8a56a54fd776a5dc468a06d",
+            "11846860609926241289": "4854beb0a2a23b64111ee6407e528cef96a7e6ceba254e066e73b816914bf4a8",
+            "7559119447374519742": "209851c74084368d389bfcf44b57fa4cfe632b5ea35abee356854049c4b8ea81",
+            "9249564674042776778": "914d79dad20447efab2a936a64040145598b72608c7a85f678a8a39c2031087a",
+            "3929256070705625757": "bc9708c2944ea7077520bec3196f3b6a82ddb39b6a6ad7ed812a4d4713d080c6",
+            "16509143362996442099": "9c75a8bab9fa84fb7164770c8d1759447812fcd131d92b9d066b932396ee8d8e"
+          }
+        }
+      }
+    ],
+    "sixteen_raw_batch_comparisons": [
+      {
+        "phase": "smoke",
+        "variant": "reference",
+        "path_windows": "E:\\Project11\\Workcell_R\\worktrees\\timing\\experiment_runs\\timing-qualification\\v1\\registered-1430\\smoke\\throughput\\reference.json",
+        "file_sha256": "49aa1e9b6347b6c22267006e99658d4e33a941f32c7c00ea604479d667f87044",
+        "lf_normalized_sha256": "49aa1e9b6347b6c22267006e99658d4e33a941f32c7c00ea604479d667f87044",
+        "parsed_canonical_sha256": "2c62f8ddb8cf54a33a1284094b4a5a902a3cad0c21690eb0840a57a9340a4a36",
+        "receipt_sha256": "2c62f8ddb8cf54a33a1284094b4a5a902a3cad0c21690eb0840a57a9340a4a36",
+        "parents": 6,
+        "mismatches_against_reference": 0,
+        "same_parent_set": true,
+        "seconds": 7.4146683000726625,
+        "workers": 2
+      },
+      {
+        "phase": "smoke",
+        "variant": "planning",
+        "path_windows": "E:\\Project11\\Workcell_R\\worktrees\\timing\\experiment_runs\\timing-qualification\\v1\\registered-1430\\smoke\\throughput\\planning.json",
+        "file_sha256": "7e79c320294d276629245fb0608f117ed25c0c2cd4c395757b4d961cd56a008f",
+        "lf_normalized_sha256": "7e79c320294d276629245fb0608f117ed25c0c2cd4c395757b4d961cd56a008f",
+        "parsed_canonical_sha256": "4731d99ba90ceb008f832128c42c2d2cfae6773e0e493065f38e4f5c4ec2dbc0",
+        "receipt_sha256": "4731d99ba90ceb008f832128c42c2d2cfae6773e0e493065f38e4f5c4ec2dbc0",
+        "parents": 6,
+        "mismatches_against_reference": 0,
+        "same_parent_set": true,
+        "seconds": 7.046622500056401,
+        "workers": 2
+      },
+      {
+        "phase": "smoke",
+        "variant": "guard",
+        "path_windows": "E:\\Project11\\Workcell_R\\worktrees\\timing\\experiment_runs\\timing-qualification\\v1\\registered-1430\\smoke\\throughput\\guard.json",
+        "file_sha256": "6166d1ca32cf056196e89b599d36fb048c54954dbc4e23d08d3b4c5777791683",
+        "lf_normalized_sha256": "6166d1ca32cf056196e89b599d36fb048c54954dbc4e23d08d3b4c5777791683",
+        "parsed_canonical_sha256": "780205a9797eb7e47ae552bdbe220899b0e6c67c41489484778998e8148823f3",
+        "receipt_sha256": "780205a9797eb7e47ae552bdbe220899b0e6c67c41489484778998e8148823f3",
+        "parents": 6,
+        "mismatches_against_reference": 0,
+        "same_parent_set": true,
+        "seconds": 7.123431099927984,
+        "workers": 2
+      },
+      {
+        "phase": "smoke",
+        "variant": "optimized",
+        "path_windows": "E:\\Project11\\Workcell_R\\worktrees\\timing\\experiment_runs\\timing-qualification\\v1\\registered-1430\\smoke\\throughput\\optimized.json",
+        "file_sha256": "53b5534f2beb5e472762834dc6c25addf20d0dc2fe30b1073c211399f474bc8d",
+        "lf_normalized_sha256": "53b5534f2beb5e472762834dc6c25addf20d0dc2fe30b1073c211399f474bc8d",
+        "parsed_canonical_sha256": "f00d97ccfe70ec72f4668bd778c660de5f8d8c364f84c357fc99b3601a9515ca",
+        "receipt_sha256": "f00d97ccfe70ec72f4668bd778c660de5f8d8c364f84c357fc99b3601a9515ca",
+        "parents": 6,
+        "mismatches_against_reference": 0,
+        "same_parent_set": true,
+        "seconds": 6.3654075000667945,
+        "workers": 2
+      },
+      {
+        "phase": "pilot",
+        "variant": "reference",
+        "path_windows": "E:\\Project11\\Workcell_R\\worktrees\\timing\\experiment_runs\\timing-qualification\\v1\\registered-1430\\pilot\\throughput\\reference.json",
+        "file_sha256": "24fa215827804d8dd7c6c848bab6f0aa3bb62531a15be0588cd99421063b9c53",
+        "lf_normalized_sha256": "24fa215827804d8dd7c6c848bab6f0aa3bb62531a15be0588cd99421063b9c53",
+        "parsed_canonical_sha256": "36ef8e915bcc2d28c65422eabfe03fd365bc5273a632b4a06be975e3f7ce647b",
+        "receipt_sha256": "36ef8e915bcc2d28c65422eabfe03fd365bc5273a632b4a06be975e3f7ce647b",
+        "parents": 12,
+        "mismatches_against_reference": 0,
+        "same_parent_set": true,
+        "seconds": 10.66929800005164,
+        "workers": 2
+      },
+      {
+        "phase": "pilot",
+        "variant": "planning",
+        "path_windows": "E:\\Project11\\Workcell_R\\worktrees\\timing\\experiment_runs\\timing-qualification\\v1\\registered-1430\\pilot\\throughput\\planning.json",
+        "file_sha256": "d40d846e2857e5eb69bfc21a8e418e3fbd99a1cc7a395b59dd576f52bffaee66",
+        "lf_normalized_sha256": "d40d846e2857e5eb69bfc21a8e418e3fbd99a1cc7a395b59dd576f52bffaee66",
+        "parsed_canonical_sha256": "a4faa3a883fdf5dfbfb011caac01c69ebb7ff3c39c5d030378e9fe972cc06468",
+        "receipt_sha256": "a4faa3a883fdf5dfbfb011caac01c69ebb7ff3c39c5d030378e9fe972cc06468",
+        "parents": 12,
+        "mismatches_against_reference": 0,
+        "same_parent_set": true,
+        "seconds": 9.168909200001508,
+        "workers": 2
+      },
+      {
+        "phase": "pilot",
+        "variant": "guard",
+        "path_windows": "E:\\Project11\\Workcell_R\\worktrees\\timing\\experiment_runs\\timing-qualification\\v1\\registered-1430\\pilot\\throughput\\guard.json",
+        "file_sha256": "d1138156b9d157b8cf742d9f0f81ac7c0852c872d400bf1eeb1aa8408c5e46d0",
+        "lf_normalized_sha256": "d1138156b9d157b8cf742d9f0f81ac7c0852c872d400bf1eeb1aa8408c5e46d0",
+        "parsed_canonical_sha256": "d9fc40658a0db203d0bd5a3c0d39538b50ea4c0b51611411470aa6d90345564b",
+        "receipt_sha256": "d9fc40658a0db203d0bd5a3c0d39538b50ea4c0b51611411470aa6d90345564b",
+        "parents": 12,
+        "mismatches_against_reference": 0,
+        "same_parent_set": true,
+        "seconds": 8.954436700092629,
+        "workers": 2
+      },
+      {
+        "phase": "pilot",
+        "variant": "optimized",
+        "path_windows": "E:\\Project11\\Workcell_R\\worktrees\\timing\\experiment_runs\\timing-qualification\\v1\\registered-1430\\pilot\\throughput\\optimized.json",
+        "file_sha256": "c6145583d6fe4143c236914791b88e8c5557aed092b976b2388be629ffc46e79",
+        "lf_normalized_sha256": "c6145583d6fe4143c236914791b88e8c5557aed092b976b2388be629ffc46e79",
+        "parsed_canonical_sha256": "6eb917f3ae99bc8d4d4a5b0c42490420183ac8c932470ff261395035071aabc7",
+        "receipt_sha256": "6eb917f3ae99bc8d4d4a5b0c42490420183ac8c932470ff261395035071aabc7",
+        "parents": 12,
+        "mismatches_against_reference": 0,
+        "same_parent_set": true,
+        "seconds": 9.325642899959348,
+        "workers": 2
+      },
+      {
+        "phase": "development",
+        "variant": "reference",
+        "path_windows": "E:\\Project11\\Workcell_R\\worktrees\\timing\\experiment_runs\\timing-qualification\\v1\\registered-1430\\development\\throughput\\reference.json",
+        "file_sha256": "20b5735a66ed3bb8da35deb9067cf1dd5ced037644443347b32b7ec5ad37df13",
+        "lf_normalized_sha256": "20b5735a66ed3bb8da35deb9067cf1dd5ced037644443347b32b7ec5ad37df13",
+        "parsed_canonical_sha256": "551a44cb06d94d12980e7d531c51667972c17f59a571547902d4383731e7a786",
+        "receipt_sha256": "551a44cb06d94d12980e7d531c51667972c17f59a571547902d4383731e7a786",
+        "parents": 24,
+        "mismatches_against_reference": 0,
+        "same_parent_set": true,
+        "seconds": 23.795639700023457,
+        "workers": 2
+      },
+      {
+        "phase": "development",
+        "variant": "planning",
+        "path_windows": "E:\\Project11\\Workcell_R\\worktrees\\timing\\experiment_runs\\timing-qualification\\v1\\registered-1430\\development\\throughput\\planning.json",
+        "file_sha256": "0c47a320f0c2ca30887d06e684139909347f06d401d1dcaab379f6cb0b93083e",
+        "lf_normalized_sha256": "0c47a320f0c2ca30887d06e684139909347f06d401d1dcaab379f6cb0b93083e",
+        "parsed_canonical_sha256": "775176ec5516d7dbdaf7bcaa209670ce2fd88b2ab810975b744806a0e7faeb96",
+        "receipt_sha256": "775176ec5516d7dbdaf7bcaa209670ce2fd88b2ab810975b744806a0e7faeb96",
+        "parents": 24,
+        "mismatches_against_reference": 0,
+        "same_parent_set": true,
+        "seconds": 20.381936499965377,
+        "workers": 2
+      },
+      {
+        "phase": "development",
+        "variant": "guard",
+        "path_windows": "E:\\Project11\\Workcell_R\\worktrees\\timing\\experiment_runs\\timing-qualification\\v1\\registered-1430\\development\\throughput\\guard.json",
+        "file_sha256": "6437afeb9aa3df34373bc06918be1cb2aff58637631892ae78bd2d6ce25583b8",
+        "lf_normalized_sha256": "6437afeb9aa3df34373bc06918be1cb2aff58637631892ae78bd2d6ce25583b8",
+        "parsed_canonical_sha256": "e5d7eadc0222d143e99e7016e6165639f8cefa47b2bd6e2a313ee1c43045b840",
+        "receipt_sha256": "e5d7eadc0222d143e99e7016e6165639f8cefa47b2bd6e2a313ee1c43045b840",
+        "parents": 24,
+        "mismatches_against_reference": 0,
+        "same_parent_set": true,
+        "seconds": 18.487568899989128,
+        "workers": 2
+      },
+      {
+        "phase": "development",
+        "variant": "optimized",
+        "path_windows": "E:\\Project11\\Workcell_R\\worktrees\\timing\\experiment_runs\\timing-qualification\\v1\\registered-1430\\development\\throughput\\optimized.json",
+        "file_sha256": "bc30f0312a2fcc08847a8ceab894099028207e5276bdfb581d55f7e444efacc6",
+        "lf_normalized_sha256": "bc30f0312a2fcc08847a8ceab894099028207e5276bdfb581d55f7e444efacc6",
+        "parsed_canonical_sha256": "aca56e5270d092d9b09be5e0dc77233a94c226ad1b19ac91154483a0bdc3f3ab",
+        "receipt_sha256": "aca56e5270d092d9b09be5e0dc77233a94c226ad1b19ac91154483a0bdc3f3ab",
+        "parents": 24,
+        "mismatches_against_reference": 0,
+        "same_parent_set": true,
+        "seconds": 17.672809400013648,
+        "workers": 2
+      },
+      {
+        "phase": "confirmation",
+        "variant": "reference",
+        "path_windows": "E:\\Project11\\Workcell_R\\worktrees\\timing\\experiment_runs\\timing-qualification\\v1\\registered-1430\\confirmation\\throughput\\reference.json",
+        "file_sha256": "58638b67191c178bd1e62a301f6c5cc8ced9e44daf42d17f8da87dd2183ddbd8",
+        "lf_normalized_sha256": "58638b67191c178bd1e62a301f6c5cc8ced9e44daf42d17f8da87dd2183ddbd8",
+        "parsed_canonical_sha256": "b422dcaec5045634e05e353f6d99a622ba64d2f3efb670cdab80f2ef6046c543",
+        "receipt_sha256": "b422dcaec5045634e05e353f6d99a622ba64d2f3efb670cdab80f2ef6046c543",
+        "parents": 24,
+        "mismatches_against_reference": 0,
+        "same_parent_set": true,
+        "seconds": 19.20120089990087,
+        "workers": 2
+      },
+      {
+        "phase": "confirmation",
+        "variant": "planning",
+        "path_windows": "E:\\Project11\\Workcell_R\\worktrees\\timing\\experiment_runs\\timing-qualification\\v1\\registered-1430\\confirmation\\throughput\\planning.json",
+        "file_sha256": "4ac4c8cdf562574d218c3c0f6ded4c393d7b5903aa4dc102e453a6546a12770f",
+        "lf_normalized_sha256": "4ac4c8cdf562574d218c3c0f6ded4c393d7b5903aa4dc102e453a6546a12770f",
+        "parsed_canonical_sha256": "1d3b581040a8b0d07a40804cea6419336e797d8c69a66ff1f42bf0faa89ea53f",
+        "receipt_sha256": "1d3b581040a8b0d07a40804cea6419336e797d8c69a66ff1f42bf0faa89ea53f",
+        "parents": 24,
+        "mismatches_against_reference": 0,
+        "same_parent_set": true,
+        "seconds": 17.34415449993685,
+        "workers": 2
+      },
+      {
+        "phase": "confirmation",
+        "variant": "guard",
+        "path_windows": "E:\\Project11\\Workcell_R\\worktrees\\timing\\experiment_runs\\timing-qualification\\v1\\registered-1430\\confirmation\\throughput\\guard.json",
+        "file_sha256": "bd73441bd149127352fa45ced35e943d73ddf165cc0291b7aaf1aa1ce3ee4016",
+        "lf_normalized_sha256": "bd73441bd149127352fa45ced35e943d73ddf165cc0291b7aaf1aa1ce3ee4016",
+        "parsed_canonical_sha256": "6335ac718b3010843cacff8f372c886db45b26d1e2581a8f121815e23a2f8130",
+        "receipt_sha256": "6335ac718b3010843cacff8f372c886db45b26d1e2581a8f121815e23a2f8130",
+        "parents": 24,
+        "mismatches_against_reference": 0,
+        "same_parent_set": true,
+        "seconds": 17.044556599925272,
+        "workers": 2
+      },
+      {
+        "phase": "confirmation",
+        "variant": "optimized",
+        "path_windows": "E:\\Project11\\Workcell_R\\worktrees\\timing\\experiment_runs\\timing-qualification\\v1\\registered-1430\\confirmation\\throughput\\optimized.json",
+        "file_sha256": "7eb4820912d6f1dcf93b070c797de8ee3362fe52084a2e64f2dc21b9db722c11",
+        "lf_normalized_sha256": "7eb4820912d6f1dcf93b070c797de8ee3362fe52084a2e64f2dc21b9db722c11",
+        "parsed_canonical_sha256": "72852e58ce025899d01de2c51d7905e9127c2a8f2b5380d837c3ed3152460d9e",
+        "receipt_sha256": "72852e58ce025899d01de2c51d7905e9127c2a8f2b5380d837c3ed3152460d9e",
+        "parents": 24,
+        "mismatches_against_reference": 0,
+        "same_parent_set": true,
+        "seconds": 18.065442000050098,
+        "workers": 2
+      }
+    ],
+    "unique_seed_readback": {
+      "reference_seed_counts": {
+        "smoke": 6,
+        "pilot": 12,
+        "development": 24,
+        "confirmation": 24
+      },
+      "sum": 66,
+      "union_count": 66,
+      "cross_phase_duplicate_count": 0
+    },
+    "source_semantics_lines": [
+      {
+        "path": "experiments/verify_timing_qualification.py",
+        "line": 9,
+        "text": "    baseline_snapshot,digest,lock,read_json,roster,seed_audit,sha256,write_json)"
+      },
+      {
+        "path": "experiments/verify_timing_qualification.py",
+        "line": 18,
+        "text": "    require((launch[\"task\"],launch[\"source\"],launch[\"environment\"])==(task,digest(source),digest(environment)),"
+      },
+      {
+        "path": "experiments/verify_timing_qualification.py",
+        "line": 19,
+        "text": "            \"Launch identity mismatch\")"
+      },
+      {
+        "path": "experiments/verify_timing_qualification.py",
+        "line": 20,
+        "text": "    require(launch[\"behavior_digest\"]==digest(body),\"Behavior payload mismatch\")"
+      },
+      {
+        "path": "experiments/verify_timing_qualification.py",
+        "line": 22,
+        "text": "            launch[\"observations\"]==body[\"observations_used\"] and launch[\"guards\"]==body[\"guard_checks\"],\"Outcome mismatch\")"
+      },
+      {
+        "path": "experiments/verify_timing_qualification.py",
+        "line": 26,
+        "text": "                and row[\"margin\"]==trace[\"lower_margin\"],\"Timing trace mismatch\")"
+      },
+      {
+        "path": "experiments/verify_timing_qualification.py",
+        "line": 46,
+        "text": "        require(registration==dict(source=source,tasks=tasks,seeds=seeds,baseline=digest(before)),\"Registration mismatch\")"
+      },
+      {
+        "path": "experiments/verify_timing_qualification.py",
+        "line": 50,
+        "text": "        require(completion==dict(source=digest(source),baseline=digest(before),"
+      },
+      {
+        "path": "experiments/verify_timing_qualification.py",
+        "line": 51,
+        "text": "                launches={k:sha256(folder/k) for k in expected}),\"Launch hash mismatch\")"
+      },
+      {
+        "path": "experiments/verify_timing_qualification.py",
+        "line": 56,
+        "text": "            require(sha256(path)==launch[\"audit_sha256\"],\"Archive hash mismatch\")"
+      },
+      {
+        "path": "experiments/verify_timing_qualification.py",
+        "line": 59,
+        "text": "            physical[str(t[\"seed\"])]=launch[\"behavior_digest\"]"
+      },
+      {
+        "path": "experiments/verify_timing_qualification.py",
+        "line": 63,
+        "text": "            require(batch[\"variant\"]==variant and batch[\"workers\"]==2 and batch[\"digests\"]==physical,"
+      },
+      {
+        "path": "experiments/verify_timing_qualification.py",
+        "line": 64,
+        "text": "                    f\"Behavior replay mismatch {phase}/{variant}\")"
+      },
+      {
+        "path": "experiments/verify_timing_qualification.py",
+        "line": 65,
+        "text": "            batches[variant]=dict(workers=batch[\"workers\"],seconds=batch[\"seconds\"],sha256=digest(batch))"
+      },
+      {
+        "path": "experiments/verify_timing_qualification.py",
+        "line": 71,
+        "text": "        phases[phase]=dict(analysis=analysis,completed_manifest=sha256(folder/\"complete.json\"),"
+      },
+      {
+        "path": "experiments/verify_timing_qualification.py",
+        "line": 72,
+        "text": "                           roster_sha256=digest(tasks),replay_batches=batches)"
+      },
+      {
+        "path": "experiments/verify_timing_qualification.py",
+        "line": 75,
+        "text": "                frozen_files=len(before),baseline_before_after=digest(before),phases=phases,"
+      },
+      {
+        "path": "experiments/verify_timing_qualification.py",
+        "line": 89,
+        "text": "        require(all(receipt.get(k)==v for k,v in result.items()),\"Tracked receipt mismatch\")"
+      },
+      {
+        "path": "experiments/verify_timing_qualification.py",
+        "line": 91,
+        "text": "            require(record[\"exit_code\"]==0 and sha256(OUT/\"validation\"/(name+\".log\"))==record[\"sha256\"],"
+      },
+      {
+        "path": "experiments/verify_timing_qualification.py",
+        "line": 92,
+        "text": "                    \"Validation log mismatch\")"
+      },
+      {
+        "path": "experiments/timing_replay.py",
+        "line": 14,
+        "text": "from timing_qualification import BASE, ROOT, digest, roster"
+      },
+      {
+        "path": "experiments/timing_replay.py",
+        "line": 16,
+        "text": "WALL_RESULT = {\"raw_compute_times_s\",\"compute_times_s\",\"compute_seconds_sum\","
+      },
+      {
+        "path": "experiments/timing_replay.py",
+        "line": 17,
+        "text": "               \"measured_over_budget_events\",\"planning_stage_seconds\"}"
+      },
+      {
+        "path": "experiments/timing_replay.py",
+        "line": 62,
+        "text": "        return {str(t[\"seed\"]):digest(roll(t,deferred=variant==\"optimized\")[1]) for t in tasks}"
+      },
+      {
+        "path": "experiments/timing_replay.py",
+        "line": 96,
+        "text": "    return dict(variant=variant, workers=workers, seconds=perf_counter()-begin,"
+      },
+      {
+        "path": "experiments/timing_replay.py",
+        "line": 97,
+        "text": "                digests={k:v for group in groups for k,v in group.items()})"
+      }
+    ],
+    "source_file_hashes": [
+      {
+        "path_windows": "E:\\Project11\\Workcell_R\\worktrees\\timing\\experiments\\timing_replay.py",
+        "sha256": "9c201c65a5144f75fb117fb811a1aebb1b9502690750f1018cc203c429e23f17"
+      },
+      {
+        "path_windows": "E:\\Project11\\Workcell_R\\worktrees\\timing\\experiments\\timing_qualification.py",
+        "sha256": "66ee07f106af49dfcadbc3942d2f0462018b4a5491c1e85a63cea8a5144c9055"
+      }
+    ]
+  },
+  "source_reference_paths": [
+    {
+      "path": "project_source/experiments/test_priority_timing.py",
+      "purpose": "stats, 12-parent 교대순서, signature/margin parity, 20 ms multiprocessing observer 정의"
+    },
+    {
+      "path": "project_source/experiments/priority_prefix.py",
+      "purpose": "공통 prefix denial cache, 12-parent 3-arm 순환, signature/outcome/margin 비교 정의"
+    },
+    {
+      "path": "project_source/experiments/priority_deadline.py",
+      "purpose": "완전 fresh planning update, guard, permit revalidation, software lateness 집계"
+    }
+  ],
+  "unresolved_requested_items": [],
+  "caution": "최초 three priority 항목은 raw 저장값과 현재 소스 의미를 확인한 역사적 개발 성과다. 요약 파일에 없는 source registration 또는 환경 정보를 새로 만들어 채우지 않았다. 이 성능 수치들은 native SLAM 60-run freshness 결과와 다른 시스템 계층·분모이므로 합산하거나 동일한 개선률로 연결하지 않는다."
+}
