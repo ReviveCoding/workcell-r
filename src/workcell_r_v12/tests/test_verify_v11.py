@@ -2,7 +2,7 @@ import unittest
 import numpy as np
 from workcell_r_v08.physics import nominal_robot,PiecewiseTrajectory,motion_duration,retreat_robot
 from workcell_r_v08.audit_checks import independent_clearance
-from workcell_r_v11.verify import Audit,_dwell_check,_audit_mechanical_completion
+from workcell_r_v12.verify import Audit,_dwell_check,_audit_mechanical_completion
 
 
 def failed_then_mechanically_complete():
