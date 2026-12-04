@@ -79,7 +79,7 @@ Run the following commands from the repository root in the pinned Python environ
 python -m pytest -q src/workcell_r_v12/tests/test_global_viability.py
 python experiments/verify_global_viability.py
 python experiments/verify_global_viability.py --raw experiment_runs/global-viability-v2/verified-study
-python experiments/run_global_viability.py --output experiment_runs/global-viability-v2/reproduction
+python experiments/resume_global_viability.py --output experiment_runs/global-viability-v2/reproduction
 python workcell.py test
 python workcell.py preflight
 python workcell.py verify-baseline
@@ -90,3 +90,5 @@ The focused verifier regenerates deterministic certificates from the seeds. Supp
 The initial run remains under `experiment_runs/global-viability-v2/study`. Its decimal verifier encountered an integer zero when both distance components vanished. The corrected run added the original-ball witness audit and repeated the same seeds and physical decisions under a new source lock. Only `verified-study` contributes to the tables above.
 
 Validation passed 11 focused tests and the full suite of 173 tests plus 9 subtests. Preflight passed, and baseline verification passed 28 checks over 31 files. Four deliberately altered certificates with recomputed digests were rejected for a missing inspection, excessive crossing distance, fabricated ball slack, and a missing actuator branch. The first sandboxed full-suite invocation encountered a Windows temporary-directory access error in an existing test. The complete rerun with access to that directory passed.
+
+Use the same command with `--resume` to continue an interrupted run created with this runner. Completed parents are validated against the run protocol and their compressed-file hashes. The original `run_global_viability.py` remains available to replay the frozen release.
