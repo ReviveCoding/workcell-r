@@ -2,7 +2,6 @@
 import argparse,json,sys
 from collections import deque
 from pathlib import Path
-import cv2
 import numpy as np
 from scipy.spatial.transform import Rotation
 
@@ -18,6 +17,7 @@ def camera(path):
     return K,D,rows['DepthMapFactor']
 
 def track(frames,K,D,strategy,blackout):
+    import cv2
     matcher=cv2.BFMatcher(cv2.NORM_HAMMING);previous=None;keys=deque(maxlen=3)
     outputs=[]
     for frame in frames:
@@ -70,6 +70,7 @@ def grade(data,truth,gap,origin):
              first_scored_recovery_s=rec,workcell_frame_evidence=None)
 
 def main(peer,dataset,out):
+    import cv2
     cv2.setNumThreads(1)
     sys.path.insert(0,str(peer/'src'))
     from workcell_r_v12.real_slam.associations import build_associations
