@@ -1,8 +1,8 @@
 # Workcell-R
 
-[한국어 시작 안내](START_HERE_KO.md) ·
+[Getting started in Korean](START_HERE_KO.md) ·
 [Releases](https://github.com/ReviveCoding/workcell-r/releases) ·
-[Moving to another computer](docs/PORTABLE_WORKSPACE_KO.md)
+[Moving to another computer (Korean)](docs/PORTABLE_WORKSPACE_KO.md)
 
 Workcell-R studies how motion uncertainty, actuator response, sensor freshness,
 and computation deadlines affect task completion in a simulated workcell. It
