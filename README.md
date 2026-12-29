@@ -13,6 +13,11 @@ protocols, frozen benchmark results, numerical kernels, and verification
 receipts. Physical assumptions, task outcomes, and computation measurements
 are reported separately.
 
+- Across 12 paired TUM RGB-D replay conditions, asynchronous FIFO increased fresh, valid pose availability from 64.27% to 94.31%.
+- On 12 held-out synthetic scenarios, CPU optimization reduced controller p95 time by 33.61% and preserved all 311 paired decisions. At 143.77 ms, p95 still exceeded the 20 ms budget.
+
+Both reference policies completed 0 of 400 tasks in the frozen global simulation. [Study conditions and results](#current-evidence)
+
 ## Technical reports
 
 The [report index](docs/reports/README.md) provides the English comprehensive technical report and resume brief, with their supporting references and publication checksums.
