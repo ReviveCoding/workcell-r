@@ -1,22 +1,16 @@
 # Workcell-R
 
-[Getting started in Korean](START_HERE_KO.md) ·
-[Releases](https://github.com/ReviveCoding/workcell-r/releases) ·
-[Moving to another computer (Korean)](docs/PORTABLE_WORKSPACE_KO.md)
-
-Workcell-R studies how motion uncertainty, actuator response, sensor freshness,
-and computation deadlines affect task completion in a simulated workcell. It
-also evaluates online pose publication through native ORB-SLAM3 RGB-D replay.
-
-The repository contains controller implementations, registered experiment
-protocols, frozen benchmark results, numerical kernels, and verification
-receipts. Physical assumptions, task outcomes, and computation measurements
-are reported separately.
+Workcell-R measures how quickly a robot can use a fresh pose estimate and how motion uncertainty, actuator response and computation deadlines affect task completion. The pose study replays TUM RGB-D recordings through native ORB-SLAM3. Controller timing and task completion come from separate simulations.
 
 - Across 12 paired TUM RGB-D replay conditions, asynchronous FIFO increased fresh, valid pose availability from 64.27% to 94.31%.
 - On 12 held-out synthetic scenarios, CPU optimization reduced controller p95 time by 33.61% and preserved all 311 paired decisions. At 143.77 ms, p95 still exceeded the 20 ms budget.
 
 Both reference policies completed 0 of 400 tasks in the frozen global simulation. [Study conditions and results](#current-evidence)
+
+The repository contains controller implementations, registered experiment
+protocols, frozen benchmark results, numerical kernels, and verification
+receipts. Physical assumptions, task outcomes, and computation measurements
+are reported separately.
 
 ## Technical reports
 
@@ -77,6 +71,10 @@ Their scope is documented in [baseline facts](docs/BASELINE_FACTS.md) and
 [claim boundaries](docs/CLAIM_BOUNDARIES.md).
 
 ## Quick start
+
+[Getting started in Korean](START_HERE_KO.md) ·
+[Releases](https://github.com/ReviveCoding/workcell-r/releases) ·
+[Moving to another computer (Korean)](docs/PORTABLE_WORKSPACE_KO.md)
 
 Run these commands from the repository root in a new virtual environment.
 The package accepts Python 3.12 and 3.13; current CI and the Windows transfer
